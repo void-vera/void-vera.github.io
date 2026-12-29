@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T12:58:27+08:00",
+  "updated_at": "2026-12-29T12:58:56+08:00",
   "total": 55,
   "live_count": 1,
   "avg_kb": 16.1,
@@ -226,7 +226,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": null
+      "onload_ms": 361.4
     },
     {
       "id": "bases-calendar-heatmap",
@@ -274,7 +274,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 5,
-      "onload_ms": null
+      "onload_ms": 374
     },
     {
       "id": "bases-dependency-matrix",
@@ -299,7 +299,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": null
+      "onload_ms": 368.4
     },
     {
       "id": "bases-duplicate-finder",
@@ -323,7 +323,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": null
+      "onload_ms": 350.6
     },
     {
       "id": "bases-formula-benchmarker",
@@ -348,7 +348,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": null
+      "onload_ms": 351.2
     },
     {
       "id": "bases-formula-inspector",
@@ -373,7 +373,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 5,
-      "onload_ms": null
+      "onload_ms": 360.5
     },
     {
       "id": "bases-gantt-timeline",
@@ -398,7 +398,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": null
+      "onload_ms": 365.6
     },
     {
       "id": "bases-invoice-ledger",
@@ -423,7 +423,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": null
+      "onload_ms": 372.6
     },
     {
       "id": "bases-json-exporter",
