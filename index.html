@@ -27,12 +27,20 @@
     --vv-dark-text: #F5F5F7;
     --vv-dark-text-sec: #A1A1A6;
     --vv-border: #D2D2D7;
+    --vv-border-subtle: #E5E5EA;
     --vv-dark-border: #333336;
     --vv-accent: #0071E3;
     --vv-accent-hover: #0077ED;
     --vv-accent-dark: #2997FF;
     --vv-success: #1D8A4E;
     --vv-success-bg: rgba(29, 138, 78, 0.12);
+    --space-1: 8px;
+    --space-2: 16px;
+    --space-3: 24px;
+    --space-4: 32px;
+    --space-6: 48px;
+    --space-8: 64px;
+    --space-10: 80px;
     --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
     --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
     --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
@@ -301,20 +309,22 @@
   }
 
   .bento-3 {
-    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px;
+    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-3);
   }
   .bento-card {
-    background: #FFFFFF; border-radius: var(--r-card); overflow: hidden;
+    background: #FFFFFF; border: 1px solid var(--vv-border-subtle);
+    border-radius: var(--r-card); overflow: hidden;
     display: flex; flex-direction: column; justify-content: space-between;
-    transition: transform 160ms ease, box-shadow 160ms ease;
+    transition: transform 160ms ease, box-shadow 160ms ease, border-color 160ms ease;
   }
   .bento-card:hover {
     transform: translateY(-2px);
-    box-shadow: 0 14px 32px rgba(0, 0, 0, 0.06);
+    border-color: var(--vv-border);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.06);
   }
   .bento-img-wrap {
     width: 100%; aspect-ratio: 1200 / 760; background: #111214;
-    overflow: hidden; border-bottom: 1px solid #ECECEF;
+    overflow: hidden; border-bottom: 1px solid var(--vv-border-subtle);
   }
   .bento-img {
     display: block; width: 100%; height: 100%; object-fit: cover;
@@ -322,8 +332,8 @@
   }
   .bento-card:hover .bento-img { transform: scale(1.02); }
   .bento-body {
-    padding: 20px 22px 22px; flex: 1 1 auto;
-    display: flex; flex-direction: column; justify-content: space-between; gap: 14px;
+    padding: var(--space-3); flex: 1 1 auto;
+    display: flex; flex-direction: column; justify-content: space-between; gap: var(--space-2);
   }
   .bento-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
   .kb-chip {
@@ -346,7 +356,7 @@
   .bento-card p { margin: 0; font-size: 14px; color: var(--vv-text-sec); }
   .bento-foot {
     display: flex; align-items: center; justify-content: space-between;
-    padding-top: 14px; border-top: 1px solid #ECECEF; font-size: 13px;
+    padding-top: var(--space-2); border-top: 1px solid var(--vv-border-subtle); font-size: 13px;
   }
   .bento-link {
     color: var(--vv-accent); font-weight: 500; text-decoration: none;
@@ -355,10 +365,11 @@
   .bento-link:hover { text-decoration: underline; }
 
   /* Band 4: Pure White Starter Vaults */
-  .vaults-band { background: var(--vv-bg); padding: 88px 0; }
+  .vaults-band { background: var(--vv-bg); padding: var(--space-10) 0; }
   .vault-tile {
-    background: var(--vv-surface); border-radius: var(--r-card); padding: 28px;
-    display: flex; flex-direction: column; justify-content: space-between; gap: 20px;
+    background: var(--vv-surface); border: 1px solid var(--vv-border-subtle);
+    border-radius: var(--r-card); padding: var(--space-3);
+    display: flex; flex-direction: column; justify-content: space-between; gap: var(--space-3);
   }
   .v-price { font-size: 32px; font-weight: 700; letter-spacing: -0.03em; }
   .v-term { font-size: 13px; color: var(--vv-text-sec); margin-left: 6px; }

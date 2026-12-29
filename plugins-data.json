@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T09:49:08+08:00",
+  "updated_at": "2026-12-29T09:52:30+08:00",
   "total": 39,
   "live_count": 1,
   "avg_kb": 12.8,
@@ -52,7 +52,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 68.6
+      "onload_ms": 146.1
     },
     {
       "id": "academic-doi-enricher",
@@ -77,7 +77,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": null
+      "onload_ms": 1032.7
     },
     {
       "id": "attachment-dedup-cleaner",
@@ -101,7 +101,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": null
+      "onload_ms": 1052.3
     },
     {
       "id": "bases-calendar-heatmap",
@@ -125,7 +125,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": null
+      "onload_ms": 1356.7
     },
     {
       "id": "bases-conditional-rules",
@@ -149,7 +149,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 5,
-      "onload_ms": null
+      "onload_ms": 1225.9
     },
     {
       "id": "bases-duplicate-finder",

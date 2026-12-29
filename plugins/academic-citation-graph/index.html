@@ -47,14 +47,14 @@
   .pill-primary:hover { background: var(--vv-accent-hover); }
   .pill-ghost { background: var(--vv-surface); color: var(--vv-text); border-color: var(--vv-border); }
   .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin: 20px 0 32px; align-items: center; }
-  .kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin: 24px 0 36px; }
-  .kpi { background: var(--vv-surface); border-radius: 14px; padding: 18px 20px; }
+  .kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin: 24px 0 32px; }
+  .kpi { background: var(--vv-surface); border: 1px solid #E5E5EA; border-radius: 14px; padding: 16px 24px; }
   .kpi-v { font-family: var(--font-display); font-size: 24px; font-weight: 700; font-variant-numeric: tabular-nums; }
   .kpi-l { font-size: 12px; color: var(--vv-text-sec); margin-top: 4px; }
-  .hero-img { width: 100%; border-radius: var(--r-card); display: block; aspect-ratio: 1200 / 760; object-fit: cover; border: 1px solid var(--vv-border); margin: 24px 0 36px; background: #111214; }
-  .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
-  .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
-  .card { background: var(--vv-surface); border-radius: var(--r-card); padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; }
+  .hero-img { width: 100%; border-radius: var(--r-card); display: block; aspect-ratio: 1200 / 760; object-fit: cover; border: 1px solid #E5E5EA; margin: 24px 0 32px; background: #111214; }
+  .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+  .card { background: var(--vv-surface); border: 1px solid #E5E5EA; border-radius: var(--r-card); padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; }
   .card p { margin: 0; font-size: 14px; color: var(--vv-text-sec); }
   .code-box { background: #111214; color: #F5F5F7; border-radius: 12px; padding: 18px 20px; font-family: var(--font-mono); font-size: 13px; overflow-x: auto; line-height: 1.6; }
   .chip-ok { display: inline-block; padding: 3px 10px; border-radius: 999px; font-family: var(--font-mono); font-size: 11px; font-weight: 600; background: var(--vv-success-bg); color: var(--vv-success); }
@@ -102,7 +102,7 @@
   </div>
   <div class="kpis">
     <div class="kpi"><div class="kpi-v">18.4 KB</div><div class="kpi-l">Minified main.js</div></div>
-    <div class="kpi"><div class="kpi-v">68.6 ms</div><div class="kpi-l">Obsidian v1.16.2 cold load</div></div>
+    <div class="kpi"><div class="kpi-v">146.1 ms</div><div class="kpi-l">Obsidian v1.16.2 cold load</div></div>
     <div class="kpi"><div class="kpi-v">100/100</div><div class="kpi-l">Code depth audit (86 assertions)</div></div>
     <div class="kpi"><div class="kpi-v">Mobile + Desktop</div><div class="kpi-l">0 Node built-ins · 0 telemetry</div></div>
   </div>
