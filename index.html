@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Void Vera Vault Tools for Obsidian</title>
+<style>
+  :root {
+    --bg: #fafafa;
+    --card: #ffffff;
+    --text: #111827;
+    --muted: #4b5563;
+    --border: #e5e7eb;
+    --accent: #111827;
+    --accent-fg: #ffffff;
+    --ok: #15803d;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0b0e14;
+      --card: #131822;
+      --text: #f3f5f8;
+      --muted: #98a2b3;
+      --border: rgba(255,255,255,0.10);
+      --accent: #38bdf8;
+      --accent-fg: #0b0e14;
+      --ok: #4ade80;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 0;
+    background: var(--bg); color: var(--text);
+    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.55;
+  }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 32px 24px 80px; }
+  nav {
+    display: flex; align-items: center; justify-content: space-between;
+    padding-bottom: 24px; border-bottom: 1px solid var(--border);
+  }
+  .brand { font-weight: 700; font-size: 16px; letter-spacing: -0.01em; }
+  .nav-links { display: flex; gap: 16px; align-items: center; }
+  .nav-links a { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 500; }
+  .hero { padding: 56px 0 40px; max-width: 760px; }
+  h1 { margin: 0 0 16px; font-size: clamp(32px, 5vw, 46px); line-height: 1.12; letter-spacing: -0.03em; }
+  .lead { font-size: 18px; color: var(--muted); margin: 0 0 28px; }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-height: 48px; padding: 0 22px; border-radius: 10px;
+    font-size: 15px; font-weight: 600; text-decoration: none;
+    border: 1px solid var(--border); color: var(--text); background: var(--card);
+  }
+  .btn-primary { background: var(--accent); color: var(--accent-fg); border-color: var(--accent); }
+  .stats {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 16px; margin: 24px 0 56px;
+  }
+  .stat { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px 20px; }
+  .stat-v { font-size: 24px; font-weight: 700; font-variant-numeric: tabular-nums; }
+  .stat-l { font-size: 13px; color: var(--muted); margin-top: 4px; }
+  h2 { font-size: 24px; letter-spacing: -0.02em; margin: 48px 0 16px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+  .card {
+    background: var(--card); border: 1px solid var(--border); border-radius: 14px;
+    padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px;
+  }
+  .card h3 { margin: 0 0 8px; font-size: 18px; }
+  .card p { margin: 0; font-size: 14px; color: var(--muted); }
+  .meta { font-size: 12px; font-weight: 600; color: var(--ok); font-variant-numeric: tabular-nums; }
+  .price { font-size: 22px; font-weight: 700; font-variant-numeric: tabular-nums; }
+  footer {
+    margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--border);
+    font-size: 13px; color: var(--muted); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
+  }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <div class="brand">Void Vera Studio</div>
+    <div class="nav-links">
+      <a href="#plugins">Free Plugins</a>
+      <a href="#vaults">Starter Vaults</a>
+      <a href="https://github.com/sponsors/void-vera">GitHub Sponsors</a>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <h1>Fast, local-first plugins and starter vaults for Obsidian.</h1>
+    <p class="lead">Open-source MIT plugins tested in real Obsidian desktop builds with zero telemetry, full mobile support, and sub-25 KB bundles. Pair them with ready-to-use Bases, Canvas, and academic starter vaults.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="#vaults">Browse Starter Vaults</a>
+      <a class="btn" href="https://github.com/void-vera">View GitHub Catalog</a>
+      <a class="btn" href="https://github.com/sponsors/void-vera">Sponsor on GitHub</a>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div class="stat"><div class="stat-v">100%</div><div class="stat-l">Local-first with zero telemetry</div></div>
+    <div class="stat"><div class="stat-v">&lt; 24 KB</div><div class="stat-l">Minified bundle size per plugin</div></div>
+    <div class="stat"><div class="stat-v">Mobile + Desktop</div><div class="stat-l">Zero Node built-in dependencies</div></div>
+    <div class="stat"><div class="stat-v">MIT</div><div class="stat-l">Open-source community plugins</div></div>
+  </section>
+
+  <h2 id="plugins">Flagship Open-Source Plugins (Week 1 Release)</h2>
+  <section class="grid">
+    <article class="card">
+      <div>
+        <div class="meta">18.0 KB · Mobile + Desktop · MIT</div>
+        <h3>Bases Milestone Roadmap</h3>
+        <p>Render interactive horizontal milestone roadmaps from Obsidian Bases start and due date properties, track schedule slack, and spot overdue deliverables.</p>
+      </div>
+      <a class="btn" href="https://github.com/void-vera/bases-milestone-roadmap">View Repository</a>
+    </article>
+
+    <article class="card">
+      <div>
+        <div class="meta">17.9 KB · Mobile + Desktop · MIT</div>
+        <h3>Bases Formula Inspector</h3>
+        <p>Audit, explain, and validate Obsidian Bases filter expressions and formula fields across a vault, catching circular references before they break views.</p>
+      </div>
+      <a class="btn" href="https://github.com/void-vera/bases-formula-inspector">View Repository</a>
+    </article>
+
+    <article class="card">
+      <div>
+        <div class="meta">18.4 KB · Mobile + Desktop · MIT</div>
+        <h3>Academic Citation Graph</h3>
+        <p>Map internal Pandoc citekeys and wikilink citations across literature notes to surface foundational papers, citation hubs, and uncited drafts.</p>
+      </div>
+      <a class="btn" href="https://github.com/void-vera/academic-citation-graph">View Repository</a>
+    </article>
+  </section>
+
+  <h2 id="vaults">Companion Starter Vault Packs</h2>
+  <section class="grid">
+    <article class="card">
+      <div>
+        <div class="price">$29</div>
+        <h3>Obsidian Bases Command OS</h3>
+        <p>Pre-built project, CRM, and milestone .base views with typed YAML templates designed for Bases Milestone Roadmap, Rollup Aggregator, and Quick Capture Form.</p>
+      </div>
+      <a class="btn btn-primary" href="#checkout-bases-os">Get Bases Command OS</a>
+    </article>
+
+    <article class="card">
+      <div>
+        <div class="price">$29</div>
+        <h3>Academic Research Citation Vault</h3>
+        <p>Structured literature review vault with CSL-YAML templates, reading queue Bases views, and BibTeX workflows for PhD candidates and researchers.</p>
+      </div>
+      <a class="btn btn-primary" href="#checkout-academic">Get Academic Vault</a>
+    </article>
+
+    <article class="card">
+      <div>
+        <div class="price">$19</div>
+        <h3>Canvas Visual Thinking Studio</h3>
+        <p>Grouped Canvas architecture templates paired with linear Markdown outlines and Mermaid bridge workflows for system designers.</p>
+      </div>
+      <a class="btn btn-primary" href="#checkout-canvas">Get Canvas Studio</a>
+    </article>
+  </section>
+
+  <footer>
+    <span>Void Vera Studio · Independent Obsidian Plugins and Starter Vaults</span>
+    <span><a href="https://github.com/void-vera">GitHub</a> · <a href="https://github.com/sponsors/void-vera">Sponsors</a></span>
+  </footer>
+</div>
+</body>
+</html>
