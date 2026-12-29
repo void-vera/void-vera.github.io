@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-29T12:58:56+08:00",
+  "updated_at": "2026-12-29T13:37:33+08:00",
   "total": 55,
   "live_count": 1,
-  "avg_kb": 16.1,
+  "avg_kb": 16.9,
   "plugins": [
     {
       "id": "bases-milestone-roadmap",
@@ -27,7 +27,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": null
+      "onload_ms": 312.9
     },
     {
       "id": "academic-abbreviations-index",
@@ -52,7 +52,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 45.6
+      "onload_ms": 1066
     },
     {
       "id": "academic-citation-graph",
@@ -77,7 +77,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 304.4
+      "onload_ms": 339
     },
     {
       "id": "academic-doi-enricher",
@@ -102,7 +102,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": 322.6
+      "onload_ms": 330.8
     },
     {
       "id": "academic-literature-matrix",
@@ -127,7 +127,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 334.2
+      "onload_ms": 293.6
     },
     {
       "id": "academic-manuscript-linter",
@@ -152,7 +152,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 17,
-      "onload_ms": 334.1
+      "onload_ms": 347.2
     },
     {
       "id": "academic-zotero-note-tidy",
@@ -177,7 +177,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 8,
-      "onload_ms": 351.6
+      "onload_ms": 873.3
     },
     {
       "id": "attachment-dedup-cleaner",
@@ -201,7 +201,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": 347.5
+      "onload_ms": 320
     },
     {
       "id": "bases-csv-sync-bridge",
@@ -226,7 +226,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 361.4
+      "onload_ms": 346.3
     },
     {
       "id": "bases-calendar-heatmap",
@@ -250,7 +250,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": 345.5
+      "onload_ms": 277.8
     },
     {
       "id": "bases-conditional-rules",
@@ -274,7 +274,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 5,
-      "onload_ms": 374
+      "onload_ms": 317
     },
     {
       "id": "bases-dependency-matrix",
@@ -299,7 +299,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 368.4
+      "onload_ms": 209
     },
     {
       "id": "bases-duplicate-finder",
@@ -323,7 +323,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": 350.6
+      "onload_ms": 424.1
     },
     {
       "id": "bases-formula-benchmarker",
@@ -348,7 +348,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 351.2
+      "onload_ms": 286.1
     },
     {
       "id": "bases-formula-inspector",
@@ -373,7 +373,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 5,
-      "onload_ms": 360.5
+      "onload_ms": 305.3
     },
     {
       "id": "bases-gantt-timeline",
@@ -398,7 +398,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 365.6
+      "onload_ms": 303.5
     },
     {
       "id": "bases-invoice-ledger",
@@ -423,7 +423,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 372.6
+      "onload_ms": 297.3
     },
     {
       "id": "bases-json-exporter",
@@ -448,7 +448,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 3,
-      "onload_ms": null
+      "onload_ms": 315.6
     },
     {
       "id": "bases-kanban-sync",
@@ -473,7 +473,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 5,
-      "onload_ms": null
+      "onload_ms": 358.1
     },
     {
       "id": "bases-okr-tracker",
@@ -498,7 +498,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": null
+      "onload_ms": 364.4
     },
     {
       "id": "bases-progress-bars",
@@ -522,7 +522,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": null
+      "onload_ms": 295
     },
     {
       "id": "bases-quick-capture-form",
@@ -547,7 +547,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": null
+      "onload_ms": 311.3
     },
     {
       "id": "bases-relation-graph",
@@ -572,7 +572,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": null
+      "onload_ms": 692.1
     },
     {
       "id": "bases-rollup-aggregator",
@@ -597,7 +597,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": null
+      "onload_ms": 314.6
     },
     {
       "id": "bases-schema-migrator",
@@ -622,7 +622,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": null
+      "onload_ms": 318.5
     },
     {
       "id": "bases-split-pivot",
@@ -646,7 +646,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": null
+      "onload_ms": 257.1
     },
     {
       "id": "bases-template-seeder",
@@ -671,7 +671,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": null
+      "onload_ms": 275
     },
     {
       "id": "bibtex-citekey-resolver",
@@ -696,7 +696,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 3,
-      "onload_ms": null
+      "onload_ms": 240.9
     },
     {
       "id": "callout-style-gallery",
@@ -721,7 +721,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 8,
-      "onload_ms": null
+      "onload_ms": 256
     },
     {
       "id": "canvas-diff-viewer",
@@ -746,7 +746,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 107.9
     },
     {
       "id": "canvas-edge-auditor",
@@ -770,7 +770,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 2,
-      "onload_ms": null
+      "onload_ms": 244.9
     },
     {
       "id": "canvas-mermaid-bridge",
@@ -795,7 +795,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": null
+      "onload_ms": 43.4
     },
     {
       "id": "canvas-outline-sync",
@@ -819,7 +819,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": null
+      "onload_ms": 243.8
     },
     {
       "id": "canvas-presentation-notes",
@@ -844,7 +844,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": null
+      "onload_ms": 231.4
     },
     {
       "id": "canvas-search-jump",
@@ -869,7 +869,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": null
+      "onload_ms": 200.6
     },
     {
       "id": "canvas-slide-presenter",
@@ -894,7 +894,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 8,
-      "onload_ms": null
+      "onload_ms": 189.6
     },
     {
       "id": "canvas-smart-align",
@@ -919,7 +919,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 3,
-      "onload_ms": null
+      "onload_ms": 239.9
     },
     {
       "id": "codeblock-fence-auditor",
@@ -927,7 +927,7 @@
       "version": "1.0.0",
       "minAppVersion": "1.6.0",
       "cat": "hygiene",
-      "kb": 9.0,
+      "kb": 24.5,
       "live": false,
       "status": "72h Queue",
       "url": "/plugins/codeblock-fence-auditor/",
@@ -935,15 +935,16 @@
       "release_url": "https://github.com/void-vera",
       "img": "assets/previews/codeblock-fence-auditor.png",
       "desc": "Audit Markdown fenced code blocks for unclosed fences, missing languages, mismatched markers, and trailing header whitespace, and normalize fences locally.",
-      "score": 92,
-      "expects": 57,
+      "score": 100,
+      "expects": 116,
       "commands": [
         "Audit fenced code blocks in active note",
-        "Normalize code block fences"
+        "Normalize code block fences",
+        "Audit folder code block fences"
       ],
-      "cmd_count": 2,
-      "settings_count": 2,
-      "onload_ms": null
+      "cmd_count": 3,
+      "settings_count": 7,
+      "onload_ms": 1196
     },
     {
       "id": "daily-rollup-digest",
@@ -968,7 +969,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 3,
-      "onload_ms": null
+      "onload_ms": 1010.2
     },
     {
       "id": "focus-reading-telemetry",
@@ -992,7 +993,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": null
+      "onload_ms": 744.7
     },
     {
       "id": "footnote-renumber-tidy",
@@ -1000,7 +1001,7 @@
       "version": "1.0.0",
       "minAppVersion": "1.6.0",
       "cat": "hygiene",
-      "kb": 10.5,
+      "kb": 26.8,
       "live": false,
       "status": "72h Queue",
       "url": "/plugins/footnote-renumber-tidy/",
@@ -1008,15 +1009,16 @@
       "release_url": "https://github.com/void-vera",
       "img": "assets/previews/footnote-renumber-tidy.png",
       "desc": "Renumber Markdown footnotes in order of appearance, tidy definitions to the bottom, and audit orphaned references or unused definitions.",
-      "score": 92,
-      "expects": 38,
+      "score": 100,
+      "expects": 103,
       "commands": [
         "Renumber footnotes in active note",
-        "Audit orphaned footnotes"
+        "Audit orphaned footnotes",
+        "Preview footnote renumbering diff"
       ],
-      "cmd_count": 2,
-      "settings_count": 2,
-      "onload_ms": null
+      "cmd_count": 3,
+      "settings_count": 6,
+      "onload_ms": 658.5
     },
     {
       "id": "frontmatter-schema-lint",
@@ -1041,7 +1043,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 4,
-      "onload_ms": null
+      "onload_ms": 1610.1
     },
     {
       "id": "heading-hierarchy-linter",
@@ -1067,7 +1069,7 @@
       ],
       "cmd_count": 4,
       "settings_count": 8,
-      "onload_ms": null
+      "onload_ms": 300.4
     },
     {
       "id": "vault-link-rot-guard",
@@ -1091,7 +1093,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": null
+      "onload_ms": 207.2
     },
     {
       "id": "markdown-footnote-inspector",
@@ -1117,7 +1119,7 @@
       ],
       "cmd_count": 4,
       "settings_count": 7,
-      "onload_ms": null
+      "onload_ms": 3030.9
     },
     {
       "id": "markdown-table-formulas",
@@ -1141,7 +1143,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": null
+      "onload_ms": 559
     },
     {
       "id": "pdf-annotation-harvester",
@@ -1165,7 +1167,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 4,
-      "onload_ms": null
+      "onload_ms": 1563.5
     },
     {
       "id": "property-bulk-refactor",
@@ -1189,7 +1191,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 6,
-      "onload_ms": null
+      "onload_ms": 563.4
     },
     {
       "id": "reading-queue-scheduler",
@@ -1214,7 +1216,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": null
+      "onload_ms": 446.3
     },
     {
       "id": "task-deadline-radar",
@@ -1238,7 +1240,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": null
+      "onload_ms": 511.3
     },
     {
       "id": "vault-diff-snapshots",
@@ -1246,7 +1248,7 @@
       "version": "1.0.0",
       "minAppVersion": "1.6.0",
       "cat": "hygiene",
-      "kb": 11.6,
+      "kb": 23.3,
       "live": false,
       "status": "72h Queue",
       "url": "/plugins/vault-diff-snapshots/",
@@ -1254,15 +1256,16 @@
       "release_url": "https://github.com/void-vera",
       "img": "assets/previews/vault-diff-snapshots.png",
       "desc": "Capture lightweight local snapshots of active notes and inspect line diffs without Git.",
-      "score": 92,
-      "expects": 53,
+      "score": 100,
+      "expects": 117,
       "commands": [
         "Capture snapshot of active note",
-        "Show diff against latest snapshot"
+        "Show diff against latest snapshot",
+        "Compare note against saved snapshot"
       ],
-      "cmd_count": 2,
-      "settings_count": 2,
-      "onload_ms": null
+      "cmd_count": 3,
+      "settings_count": 8,
+      "onload_ms": 705.6
     },
     {
       "id": "vault-frontmatter-presets",
@@ -1287,7 +1290,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": null
+      "onload_ms": 860.8
     },
     {
       "id": "vault-orphan-media-radar",
