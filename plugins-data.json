@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T21:37:32+08:00",
+  "updated_at": "2026-12-29T21:46:18+08:00",
   "total": 61,
   "live_count": 1,
   "avg_kb": 19.3,
@@ -879,7 +879,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 503.6
     },
     {
       "id": "canvas-edge-auditor",
@@ -903,7 +903,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 2,
-      "onload_ms": null
+      "onload_ms": 1128.5
     },
     {
       "id": "canvas-mermaid-bridge",
@@ -928,7 +928,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": null
+      "onload_ms": 652.4
     },
     {
       "id": "canvas-mindmap-export",
@@ -953,7 +953,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": null
+      "onload_ms": 2255
     },
     {
       "id": "canvas-outline-sync",
@@ -977,7 +977,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": null
+      "onload_ms": 500
     },
     {
       "id": "canvas-presentation-notes",
@@ -1002,7 +1002,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": null
+      "onload_ms": 982
     },
     {
       "id": "canvas-search-jump",
@@ -1027,7 +1027,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": null
+      "onload_ms": 2308.7
     },
     {
       "id": "canvas-slide-presenter",
@@ -1052,7 +1052,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 8,
-      "onload_ms": null
+      "onload_ms": 242.8
     },
     {
       "id": "canvas-smart-align",
@@ -1077,7 +1077,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 3,
-      "onload_ms": null
+      "onload_ms": 2640.3
     },
     {
       "id": "codeblock-fence-auditor",
@@ -1102,7 +1102,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": null
+      "onload_ms": 976.2
     },
     {
       "id": "daily-rollup-digest",
@@ -1127,7 +1127,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 3,
-      "onload_ms": null
+      "onload_ms": 1488.8
     },
     {
       "id": "focus-reading-telemetry",
@@ -1151,7 +1151,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": null
+      "onload_ms": 29096.8
     },
     {
       "id": "footnote-renumber-tidy",
@@ -1176,7 +1176,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": null
+      "onload_ms": 612
     },
     {
       "id": "frontmatter-schema-lint",
@@ -1201,7 +1201,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 4,
-      "onload_ms": null
+      "onload_ms": 26549.3
     },
     {
       "id": "heading-hierarchy-linter",
@@ -1227,7 +1227,7 @@
       ],
       "cmd_count": 4,
       "settings_count": 8,
-      "onload_ms": null
+      "onload_ms": 6318.3
     },
     {
       "id": "vault-link-rot-guard",
@@ -1251,7 +1251,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": null
+      "onload_ms": 3048.2
     },
     {
       "id": "markdown-footnote-inspector",
@@ -1277,7 +1277,7 @@
       ],
       "cmd_count": 4,
       "settings_count": 7,
-      "onload_ms": null
+      "onload_ms": 15656.4
     },
     {
       "id": "markdown-table-formulas",
@@ -1301,7 +1301,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": null
+      "onload_ms": 9358.5
     },
     {
       "id": "pdf-annotation-harvester",
@@ -1325,7 +1325,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 4,
-      "onload_ms": null
+      "onload_ms": 8636.8
     },
     {
       "id": "property-bulk-refactor",
@@ -1349,7 +1349,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 6,
-      "onload_ms": null
+      "onload_ms": 8486.3
     },
     {
       "id": "reading-queue-scheduler",
@@ -1374,7 +1374,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": null
+      "onload_ms": 8442
     },
     {
       "id": "task-deadline-radar",
@@ -1398,7 +1398,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": null
+      "onload_ms": 17151.9
     },
     {
       "id": "vault-diff-snapshots",
@@ -1423,7 +1423,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 8,
-      "onload_ms": null
+      "onload_ms": 1429.2
     },
     {
       "id": "vault-frontmatter-presets",
@@ -1448,7 +1448,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": null
+      "onload_ms": 2556.5
     },
     {
       "id": "vault-orphan-media-radar",
@@ -1473,7 +1473,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 1201.7
     },
     {
       "id": "vault-tag-taxonomy",
@@ -1498,7 +1498,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": null
+      "onload_ms": 2568
     },
     {
       "id": "yaml-alias-normalizer",
