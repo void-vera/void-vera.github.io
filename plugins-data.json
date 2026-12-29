@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T05:36:54+08:00",
+  "updated_at": "2026-12-30T05:50:23+08:00",
   "total": 84,
   "live_count": 1,
   "avg_kb": 25.2,
@@ -1662,7 +1662,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 3,
-      "onload_ms": null
+      "onload_ms": 1381.9
     },
     {
       "id": "focus-reading-telemetry",
