@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://voidvera.com/sitemap.xml

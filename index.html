@@ -423,11 +423,12 @@
       <span>Void Vera</span>
     </a>
     <nav class="nav-links" aria-label="Primary">
-      <a href="#workbench">Workbench</a>
       <a href="#directory">Plugins</a>
-      <a href="#vaults">Starter Vaults</a>
-      <a class="hide-sm" href="https://github.com/void-vera">GitHub</a>
-      <a href="https://github.com/sponsors/void-vera">Sponsor</a>
+      <a href="/starter-vaults/">Vaults</a>
+      <a href="/guides/">Guides</a>
+      <a class="hide-sm" href="/methodology/">Methodology</a>
+      <a class="hide-sm" href="/changelog/">Changelog</a>
+      <a href="https://github.com/void-vera">GitHub</a>
     </nav>
   </div>
 </header>
@@ -744,7 +745,7 @@ function renderDir() {
     const a = document.createElement("a");
     a.className = "bento-link";
     a.href = p.url;
-    a.textContent = p.live ? "Download v1.0.0" : "View queue";
+    a.textContent = p.live ? "Read details · v1.0.0" : "Read details";
     foot.appendChild(lic);
     foot.appendChild(a);
 
