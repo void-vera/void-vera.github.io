@@ -6,6 +6,7 @@
 <title>Void Vera | Obsidian Plugins and Starter Vaults</title>
 <meta name="description" content="Fast, local-first MIT Obsidian plugins for Bases, Canvas, and academic vaults, plus companion starter vault packs.">
 <link rel="canonical" href="https://voidvera.com/">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231D1D1F'/%3E%3Ctext x='16' y='22' text-anchor='middle' fill='%23FFFFFF' font-family='sans-serif' font-weight='700' font-size='18'%3EV%3C/text%3E%3C/svg%3E">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Void Vera">
 <meta property="og:title" content="Void Vera | Obsidian Plugins. Engineered to disappear.">
@@ -100,7 +101,7 @@
 
   /* Band 1: Pure White Apple Hero */
   .hero-band {
-    background: var(--vv-bg);
+    background: radial-gradient(70% 45% at 50% 0%, rgba(0, 113, 227, 0.06), transparent 70%), var(--vv-bg);
     padding: 72px 0 64px;
     text-align: center;
   }
@@ -144,22 +145,24 @@
     background: transparent; color: var(--vv-accent);
     border-color: var(--vv-accent);
   }
+  .pill:active, .pill-dark:active, .stack-btn:active { transform: scale(0.98); }
   .pill-secondary:hover { background: rgba(0, 113, 227, 0.06); }
 
   /* Floating macOS-Style Obsidian Window Preview */
   .window-frame {
-    max-width: 920px; margin: 0 auto; text-align: left;
+    max-width: 920px; width: 100%; margin: 0 auto; text-align: left;
     background: #111214; color: #F5F5F7;
     border-radius: 16px; overflow: hidden;
     border: 1px solid rgba(0, 0, 0, 0.14);
     box-shadow: 0 28px 64px rgba(0, 0, 0, 0.14), 0 4px 14px rgba(0, 0, 0, 0.06);
   }
   .win-bar {
-    display: flex; align-items: center; justify-content: space-between;
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
     padding: 12px 18px; background: #1B1C20;
     border-bottom: 1px solid rgba(255, 255, 255, 0.08);
     font-size: 12px; color: #A1A1A6;
   }
+  .win-title { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
   .win-dots { display: flex; gap: 7px; }
   .win-dots span { width: 11px; height: 11px; border-radius: 50%; display: inline-block; }
   .d-r { background: #FF5F57; }
@@ -286,6 +289,17 @@
     font-size: 15px;
   }
 
+  .dir-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+  .dir-pill {
+    min-height: 48px; padding: 0 16px; border-radius: var(--r-pill);
+    border: 1px solid var(--vv-border); background: #FFFFFF; color: var(--vv-text-sec);
+    font-size: 14px; font-weight: 500; cursor: pointer;
+    transition: background 140ms ease, color 140ms ease, border-color 140ms ease;
+  }
+  .dir-pill.active {
+    background: var(--vv-text); color: #FFFFFF; border-color: var(--vv-text);
+  }
+
   .bento-3 {
     display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px;
   }
@@ -374,13 +388,17 @@
     .win-side { display: none; }
   }
   @media (max-width: 640px) {
-    .gnav-in { padding: 0 16px; }
+    .gnav-in { padding: 0 14px; gap: 6px; }
+    .nav-links { gap: 2px; }
+    .nav-links a { padding: 0 7px; font-size: 12px; }
     .nav-links .hide-sm { display: none; }
+    .win-meta { display: none; }
     .container { padding: 0 16px; }
-    .hero-band, .pro-band, .dir-band, .vaults-band { padding: 56px 0; }
+    .hero-band, .pro-band, .dir-band, .vaults-band { padding: 52px 0; }
+    .pro-panel { padding: 20px 16px; }
     .bento-3 { grid-template-columns: 1fr; }
-    .search-box { width: 100%; flex: 1 1 100%; }
-    .gantt-row { grid-template-columns: 110px 1fr 54px; font-size: 12px; }
+    .search-box { width: 100%; min-width: 0; flex: 1 1 100%; }
+    .gantt-row { grid-template-columns: 98px 1fr 54px; font-size: 12px; gap: 8px; }
   }
 </style>
 </head>
@@ -415,8 +433,8 @@
       <div class="window-frame" aria-label="Bases Milestone Roadmap live preview">
         <div class="win-bar mono">
           <div class="win-dots" aria-hidden="true"><span class="d-r"></span><span class="d-y"></span><span class="d-g"></span></div>
-          <span>Projects.base · Bases Milestone Roadmap v1.0.0</span>
-          <span>18.0 KB · Mobile Safe</span>
+          <span class="win-title">Projects.base · Bases Milestone Roadmap v1.0.0</span>
+          <span class="win-meta">18.0 KB · Mobile Safe</span>
         </div>
         <div class="win-body">
           <div class="win-side mono">
@@ -484,6 +502,13 @@
           <p>Every release clears 10 automated Linux QA gates before tagging.</p>
         </div>
         <input class="search-box" id="dirSearch" type="search" placeholder="Search plugins..." aria-label="Search plugin directory">
+      </div>
+      <div class="dir-pills" role="tablist" aria-label="Filter plugin directory">
+        <button class="dir-pill active" type="button" data-dcat="all">All 12</button>
+        <button class="dir-pill" type="button" data-dcat="bases">Obsidian Bases</button>
+        <button class="dir-pill" type="button" data-dcat="canvas">JSON Canvas</button>
+        <button class="dir-pill" type="button" data-dcat="academic">Academic</button>
+        <button class="dir-pill" type="button" data-dcat="hygiene">Vault Hygiene</button>
       </div>
       <div class="bento-3" id="dirGrid"></div>
     </div>
@@ -610,6 +635,7 @@ const STACK_INFO = {
 };
 
 let activeStack = "bases";
+let activeDirCat = "all";
 
 function renderWorkbench(key) {
   activeStack = key;
@@ -644,7 +670,9 @@ function renderDir() {
   const q = (document.getElementById("dirSearch").value || "").trim().toLowerCase();
   const grid = document.getElementById("dirGrid");
   const rows = PLUGINS.filter(function(p) {
-    return !q || p.name.toLowerCase().includes(q) || p.desc.toLowerCase().includes(q) || p.cat.includes(q);
+    const catOk = activeDirCat === "all" || p.cat === activeDirCat;
+    const qOk = !q || p.name.toLowerCase().includes(q) || p.desc.toLowerCase().includes(q) || p.cat.includes(q);
+    return catOk && qOk;
   });
   grid.innerHTML = "";
   if (rows.length === 0) {
@@ -704,6 +732,14 @@ document.querySelectorAll(".stack-btn").forEach(function(btn) {
   });
 });
 document.getElementById("dirSearch").addEventListener("input", renderDir);
+document.querySelectorAll(".dir-pill").forEach(function(btn) {
+  btn.addEventListener("click", function() {
+    document.querySelectorAll(".dir-pill").forEach(function(b) { b.classList.remove("active"); });
+    btn.classList.add("active");
+    activeDirCat = btn.getAttribute("data-dcat") || "all";
+    renderDir();
+  });
+});
 document.getElementById("copyStackBtn").addEventListener("click", function() {
   const rows = PLUGINS.filter(function(p) { return p.cat === activeStack; });
   const text = rows.map(function(p) { return "https://github.com/void-vera/" + p.id; }).join("\n");
