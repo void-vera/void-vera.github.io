@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-29T15:46:16+08:00",
-  "total": 56,
+  "updated_at": "2026-12-29T16:59:07+08:00",
+  "total": 60,
   "live_count": 1,
-  "avg_kb": 17.1,
+  "avg_kb": 17.9,
   "plugins": [
     {
       "id": "bases-milestone-roadmap",
@@ -27,7 +27,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 1585.9
+      "onload_ms": null
     },
     {
       "id": "academic-abbreviations-index",
@@ -52,7 +52,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 1002.2
+      "onload_ms": 452.6
     },
     {
       "id": "academic-citation-graph",
@@ -77,7 +77,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 327.5
+      "onload_ms": 254.6
     },
     {
       "id": "academic-doi-enricher",
@@ -102,7 +102,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": 499.2
+      "onload_ms": 269.6
     },
     {
       "id": "academic-literature-matrix",
@@ -127,7 +127,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 1317.3
+      "onload_ms": 792.4
     },
     {
       "id": "academic-manuscript-linter",
@@ -152,7 +152,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 17,
-      "onload_ms": 553.4
+      "onload_ms": 282.8
     },
     {
       "id": "academic-zotero-note-tidy",
@@ -177,7 +177,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 8,
-      "onload_ms": 2765.8
+      "onload_ms": 1217.2
     },
     {
       "id": "attachment-dedup-cleaner",
@@ -201,7 +201,32 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": 1191.6
+      "onload_ms": 269.1
+    },
+    {
+      "id": "bases-book-tracker",
+      "name": "Bases Book Tracker",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 29.6,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-book-tracker/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-book-tracker.png",
+      "desc": "Track reading progress, pages-per-day pace, ratings, and annual goals across Bases book notes.",
+      "score": 100,
+      "expects": 117,
+      "commands": [
+        "Open reading shelf dashboard",
+        "Insert annual reading digest into active note",
+        "Audit stalled reading list books"
+      ],
+      "cmd_count": 3,
+      "settings_count": 12,
+      "onload_ms": 303.4
     },
     {
       "id": "bases-crm-pipeline",
@@ -226,7 +251,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 1152.9
+      "onload_ms": null
     },
     {
       "id": "bases-csv-sync-bridge",
@@ -251,7 +276,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 2235.5
+      "onload_ms": null
     },
     {
       "id": "bases-calendar-heatmap",
@@ -275,7 +300,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": 330.1
+      "onload_ms": 561
     },
     {
       "id": "bases-conditional-rules",
@@ -299,7 +324,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 5,
-      "onload_ms": 1168.7
+      "onload_ms": null
     },
     {
       "id": "bases-dependency-matrix",
@@ -324,7 +349,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 1179
+      "onload_ms": null
     },
     {
       "id": "bases-duplicate-finder",
@@ -348,7 +373,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": 1631.2
+      "onload_ms": null
     },
     {
       "id": "bases-formula-benchmarker",
@@ -373,7 +398,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 916.8
+      "onload_ms": null
     },
     {
       "id": "bases-formula-inspector",
@@ -398,7 +423,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 5,
-      "onload_ms": 1303.8
+      "onload_ms": null
     },
     {
       "id": "bases-gantt-timeline",
@@ -423,7 +448,32 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 353.8
+      "onload_ms": null
+    },
+    {
+      "id": "bases-habit-streaks",
+      "name": "Bases Habit Streaks",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 29.4,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-habit-streaks/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-habit-streaks.png",
+      "desc": "Track daily habit streaks, consistency rates, and weekly heatmaps from Bases daily notes.",
+      "score": 100,
+      "expects": 103,
+      "commands": [
+        "Open habit streak scorecard",
+        "Insert weekly habit summary into active note",
+        "Audit at-risk daily habit streaks"
+      ],
+      "cmd_count": 3,
+      "settings_count": 14,
+      "onload_ms": null
     },
     {
       "id": "bases-invoice-ledger",
@@ -448,7 +498,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 666.8
+      "onload_ms": null
     },
     {
       "id": "bases-json-exporter",
@@ -473,7 +523,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 3,
-      "onload_ms": 1533.9
+      "onload_ms": null
     },
     {
       "id": "bases-kanban-sync",
@@ -498,7 +548,32 @@
       ],
       "cmd_count": 3,
       "settings_count": 5,
-      "onload_ms": 795
+      "onload_ms": null
+    },
+    {
+      "id": "bases-meeting-actions",
+      "name": "Bases Meeting Actions",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 27.0,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-meeting-actions/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-meeting-actions.png",
+      "desc": "Extract and track open meeting action items, owners, and due dates across Bases meeting notes.",
+      "score": 100,
+      "expects": 110,
+      "commands": [
+        "Open meeting action register",
+        "Insert open action items into active note",
+        "Audit overdue meeting action items"
+      ],
+      "cmd_count": 3,
+      "settings_count": 10,
+      "onload_ms": null
     },
     {
       "id": "bases-okr-tracker",
@@ -523,7 +598,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 790.9
+      "onload_ms": null
     },
     {
       "id": "bases-progress-bars",
@@ -547,7 +622,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": 2810.8
+      "onload_ms": null
     },
     {
       "id": "bases-quick-capture-form",
@@ -572,7 +647,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 698.2
+      "onload_ms": null
     },
     {
       "id": "bases-relation-graph",
@@ -597,7 +672,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": 1752.5
+      "onload_ms": null
     },
     {
       "id": "bases-rollup-aggregator",
@@ -622,7 +697,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 1000.4
+      "onload_ms": null
     },
     {
       "id": "bases-schema-migrator",
@@ -647,7 +722,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 1524.3
+      "onload_ms": null
     },
     {
       "id": "bases-split-pivot",
@@ -671,7 +746,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": 1688.5
+      "onload_ms": null
     },
     {
       "id": "bases-template-seeder",
@@ -696,7 +771,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 553.8
+      "onload_ms": null
     },
     {
       "id": "bibtex-citekey-resolver",
@@ -721,7 +796,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 3,
-      "onload_ms": 1505.7
+      "onload_ms": null
     },
     {
       "id": "callout-style-gallery",
@@ -746,7 +821,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 8,
-      "onload_ms": 1020.9
+      "onload_ms": null
     },
     {
       "id": "canvas-diff-viewer",
@@ -771,7 +846,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 397.9
+      "onload_ms": null
     },
     {
       "id": "canvas-edge-auditor",
@@ -795,7 +870,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 2,
-      "onload_ms": 1745.3
+      "onload_ms": null
     },
     {
       "id": "canvas-mermaid-bridge",
@@ -820,7 +895,32 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": 253.6
+      "onload_ms": null
+    },
+    {
+      "id": "canvas-mindmap-export",
+      "name": "Canvas Mindmap Export",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "canvas",
+      "kb": 29.1,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/canvas-mindmap-export/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/canvas-mindmap-export.png",
+      "desc": "Convert JSON Canvas mindmaps into indented Markdown outlines and standard OPML 2.0 files.",
+      "score": 100,
+      "expects": 111,
+      "commands": [
+        "Preview Canvas mindmap outline",
+        "Export Canvas mindmap to Markdown outline",
+        "Export Canvas mindmap to OPML file"
+      ],
+      "cmd_count": 3,
+      "settings_count": 14,
+      "onload_ms": null
     },
     {
       "id": "canvas-outline-sync",
@@ -844,7 +944,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": 1510.8
+      "onload_ms": null
     },
     {
       "id": "canvas-presentation-notes",
@@ -869,7 +969,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 1274.1
+      "onload_ms": null
     },
     {
       "id": "canvas-search-jump",
@@ -894,7 +994,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": 434.1
+      "onload_ms": null
     },
     {
       "id": "canvas-slide-presenter",
@@ -919,7 +1019,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 8,
-      "onload_ms": 192.1
+      "onload_ms": null
     },
     {
       "id": "canvas-smart-align",
@@ -944,7 +1044,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 3,
-      "onload_ms": 1676
+      "onload_ms": null
     },
     {
       "id": "codeblock-fence-auditor",
@@ -969,7 +1069,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 807.2
+      "onload_ms": null
     },
     {
       "id": "daily-rollup-digest",
@@ -994,7 +1094,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 3,
-      "onload_ms": 1412.9
+      "onload_ms": null
     },
     {
       "id": "focus-reading-telemetry",
@@ -1018,7 +1118,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": 5269.6
+      "onload_ms": null
     },
     {
       "id": "footnote-renumber-tidy",
@@ -1043,7 +1143,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": 334.1
+      "onload_ms": null
     },
     {
       "id": "frontmatter-schema-lint",
@@ -1068,7 +1168,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 4,
-      "onload_ms": 3430.6
+      "onload_ms": null
     },
     {
       "id": "heading-hierarchy-linter",
@@ -1094,7 +1194,7 @@
       ],
       "cmd_count": 4,
       "settings_count": 8,
-      "onload_ms": 3308.2
+      "onload_ms": null
     },
     {
       "id": "vault-link-rot-guard",
@@ -1144,7 +1244,7 @@
       ],
       "cmd_count": 4,
       "settings_count": 7,
-      "onload_ms": 3452.8
+      "onload_ms": null
     },
     {
       "id": "markdown-table-formulas",
@@ -1168,7 +1268,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": 3377.7
+      "onload_ms": null
     },
     {
       "id": "pdf-annotation-harvester",
@@ -1192,7 +1292,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 4,
-      "onload_ms": 3506.9
+      "onload_ms": null
     },
     {
       "id": "property-bulk-refactor",
@@ -1216,7 +1316,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 6,
-      "onload_ms": 3368.9
+      "onload_ms": null
     },
     {
       "id": "reading-queue-scheduler",
@@ -1241,7 +1341,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": 3568
+      "onload_ms": null
     },
     {
       "id": "task-deadline-radar",
@@ -1265,7 +1365,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": 6193.9
+      "onload_ms": null
     },
     {
       "id": "vault-diff-snapshots",
