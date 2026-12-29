@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-29T09:52:30+08:00",
-  "total": 39,
+  "updated_at": "2026-12-29T09:57:44+08:00",
+  "total": 43,
   "live_count": 1,
-  "avg_kb": 12.8,
+  "avg_kb": 13.3,
   "plugins": [
     {
       "id": "bases-milestone-roadmap",
@@ -27,7 +27,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": null
+      "onload_ms": 1425.2
     },
     {
       "id": "academic-citation-graph",
@@ -52,7 +52,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 146.1
+      "onload_ms": 111.1
     },
     {
       "id": "academic-doi-enricher",
@@ -77,7 +77,32 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": 1032.7
+      "onload_ms": 1359.1
+    },
+    {
+      "id": "academic-zotero-note-tidy",
+      "name": "Academic Zotero Note Tidy",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "academic",
+      "kb": 14.9,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/academic-zotero-note-tidy/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/academic-zotero-note-tidy.png",
+      "desc": "Normalize imported literature highlight notes, repair broken PDF line wraps, and standardize callout blocks.",
+      "score": 100,
+      "expects": 68,
+      "commands": [
+        "Preview and tidy active literature note",
+        "Tidy active literature note immediately",
+        "Tidy all literature notes in current folder"
+      ],
+      "cmd_count": 3,
+      "settings_count": 8,
+      "onload_ms": null
     },
     {
       "id": "attachment-dedup-cleaner",
@@ -101,7 +126,32 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": 1052.3
+      "onload_ms": 1441
+    },
+    {
+      "id": "bases-csv-sync-bridge",
+      "name": "Bases CSV Sync Bridge",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 17.7,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-csv-sync-bridge/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-csv-sync-bridge.png",
+      "desc": "Export and reconcile typed CSV spreadsheets with Bases frontmatter notes safely.",
+      "score": 100,
+      "expects": 82,
+      "commands": [
+        "Export folder frontmatter to CSV",
+        "Preview CSV reconciliation diff",
+        "Reconcile CSV into note frontmatter"
+      ],
+      "cmd_count": 3,
+      "settings_count": 13,
+      "onload_ms": null
     },
     {
       "id": "bases-calendar-heatmap",
@@ -125,7 +175,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": 1356.7
+      "onload_ms": 231.5
     },
     {
       "id": "bases-conditional-rules",
@@ -149,7 +199,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 5,
-      "onload_ms": 1225.9
+      "onload_ms": 1189.8
     },
     {
       "id": "bases-duplicate-finder",
@@ -173,7 +223,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": null
+      "onload_ms": 1346.3
     },
     {
       "id": "bases-formula-inspector",
@@ -198,7 +248,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 5,
-      "onload_ms": null
+      "onload_ms": 1310.6
     },
     {
       "id": "bases-json-exporter",
@@ -223,7 +273,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 3,
-      "onload_ms": null
+      "onload_ms": 1289.2
     },
     {
       "id": "bases-kanban-sync",
@@ -248,7 +298,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 5,
-      "onload_ms": null
+      "onload_ms": 1618
     },
     {
       "id": "bases-progress-bars",
@@ -272,7 +322,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": null
+      "onload_ms": 1569.7
     },
     {
       "id": "bases-quick-capture-form",
@@ -297,7 +347,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": null
+      "onload_ms": 1422.3
     },
     {
       "id": "bases-relation-graph",
@@ -322,7 +372,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": null
+      "onload_ms": 1305.1
     },
     {
       "id": "bases-rollup-aggregator",
@@ -347,7 +397,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": null
+      "onload_ms": 2147.3
     },
     {
       "id": "bases-schema-migrator",
@@ -372,7 +422,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": null
+      "onload_ms": 293.3
     },
     {
       "id": "bases-split-pivot",
@@ -396,7 +446,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": null
+      "onload_ms": 1473
     },
     {
       "id": "bases-template-seeder",
@@ -421,7 +471,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": null
+      "onload_ms": 1427.9
     },
     {
       "id": "bibtex-citekey-resolver",
@@ -446,7 +496,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 3,
-      "onload_ms": null
+      "onload_ms": 942.4
     },
     {
       "id": "callout-style-gallery",
@@ -471,7 +521,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 8,
-      "onload_ms": null
+      "onload_ms": 191.4
     },
     {
       "id": "canvas-edge-auditor",
@@ -495,7 +545,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 2,
-      "onload_ms": null
+      "onload_ms": 21.2
     },
     {
       "id": "canvas-mermaid-bridge",
@@ -520,7 +570,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": null
+      "onload_ms": 1164.5
     },
     {
       "id": "canvas-outline-sync",
@@ -544,7 +594,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": null
+      "onload_ms": 13
     },
     {
       "id": "canvas-search-jump",
@@ -569,7 +619,32 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": null
+      "onload_ms": 1205.5
+    },
+    {
+      "id": "canvas-slide-presenter",
+      "name": "Canvas Slide Presenter",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "canvas",
+      "kb": 21.0,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/canvas-slide-presenter/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/canvas-slide-presenter.png",
+      "desc": "Turn ordered Canvas groups and edges into keyboard-driven presentation slides without leaving your board.",
+      "score": 100,
+      "expects": 84,
+      "commands": [
+        "Present active canvas as slides",
+        "Choose canvas file to present",
+        "Insert or refresh canvas slide outline"
+      ],
+      "cmd_count": 3,
+      "settings_count": 8,
+      "onload_ms": 464.1
     },
     {
       "id": "canvas-smart-align",
@@ -594,7 +669,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 3,
-      "onload_ms": null
+      "onload_ms": 1433.3
     },
     {
       "id": "codeblock-fence-auditor",
@@ -618,7 +693,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 2,
-      "onload_ms": null
+      "onload_ms": 823.4
     },
     {
       "id": "daily-rollup-digest",
@@ -643,7 +718,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 3,
-      "onload_ms": null
+      "onload_ms": 1610.8
     },
     {
       "id": "focus-reading-telemetry",
@@ -667,7 +742,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": null
+      "onload_ms": 1541
     },
     {
       "id": "footnote-renumber-tidy",
@@ -691,7 +766,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 2,
-      "onload_ms": null
+      "onload_ms": 1544.1
     },
     {
       "id": "frontmatter-schema-lint",
@@ -909,6 +984,31 @@
       ],
       "cmd_count": 2,
       "settings_count": 2,
+      "onload_ms": null
+    },
+    {
+      "id": "vault-frontmatter-presets",
+      "name": "Vault Frontmatter Presets",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "hygiene",
+      "kb": 21.1,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/vault-frontmatter-presets/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/vault-frontmatter-presets.png",
+      "desc": "Apply reusable typed YAML frontmatter presets across folders using atomic property updates.",
+      "score": 100,
+      "expects": 100,
+      "commands": [
+        "Apply frontmatter preset to active note",
+        "Preview and apply frontmatter preset to folder",
+        "Insert frontmatter preset dry-run report"
+      ],
+      "cmd_count": 3,
+      "settings_count": 6,
       "onload_ms": null
     },
     {
