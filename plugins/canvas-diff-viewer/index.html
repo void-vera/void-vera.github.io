@@ -69,6 +69,14 @@
   .card { background: var(--vv-surface); border: 1px solid #E5E5EA; border-radius: var(--r-card); padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; }
   .card p { margin: 0; font-size: 14px; color: var(--vv-text-sec); }
   .code-box { background: #111214; color: #F5F5F7; border-radius: 12px; padding: 18px 20px; font-family: var(--font-mono); font-size: 13px; overflow-x: auto; line-height: 1.6; }
+  pre.code-box { margin: 16px 0 22px; white-space: pre; max-width: 100%; }
+  pre.code-box code { font-family: inherit; font-size: inherit; color: inherit; }
+  .cta-box { background: var(--vv-surface); border: 1px solid #E5E5EA; border-radius: var(--r-card); padding: 28px; margin: 40px 0 12px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; }
+  .cta-box h2 { margin: 0 0 8px; font-size: 22px; }
+  .cta-box p { margin: 0; font-size: 14px; color: var(--vv-text-sec); max-width: 54ch; }
+  .meta-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+  .badge-sha { display: inline-block; padding: 4px 10px; border-radius: 999px; font-family: var(--font-mono); font-size: 11px; background: #FFFFFF; color: var(--vv-text); border: 1px solid var(--vv-border); }
+  .vault-meta { font-family: var(--font-mono); font-size: 12px; color: var(--vv-text-sec); line-height: 1.7; margin-top: 12px; }
   .chip-ok { display: inline-block; padding: 3px 10px; border-radius: 999px; font-family: var(--font-mono); font-size: 11px; font-weight: 600; background: var(--vv-success-bg); color: var(--vv-success); }
   .chip-q { display: inline-block; padding: 3px 10px; border-radius: 999px; font-family: var(--font-mono); font-size: 11px; font-weight: 500; background: var(--vv-surface); color: var(--vv-text-sec); border: 1px solid var(--vv-border); }
   table { width: 100%; border-collapse: collapse; font-size: 14px; }
@@ -114,7 +122,7 @@
   </div>
   <div class="kpis">
     <div class="kpi"><div class="kpi-v">20.9 KB</div><div class="kpi-l">Minified main.js</div></div>
-    <div class="kpi"><div class="kpi-v">503.6 ms</div><div class="kpi-l">Obsidian v1.16.2 cold load</div></div>
+    <div class="kpi"><div class="kpi-v">211.2 ms</div><div class="kpi-l">Obsidian v1.16.2 cold load</div></div>
     <div class="kpi"><div class="kpi-v">100/100</div><div class="kpi-l">Code depth audit (89 assertions)</div></div>
     <div class="kpi"><div class="kpi-v">Mobile + Desktop</div><div class="kpi-l">0 Node built-ins · 0 telemetry</div></div>
   </div>
@@ -141,7 +149,7 @@
     <p>Canvas Diff Viewer passes all ten automated Ubuntu Linux verification gates before every release tag: strict TypeScript compilation, minified CommonJS bundling under 25 KB, behavioral Vitest suites covering 10,000-note scale and malformed YAML, positive-control mutation testing, zero-warning official Obsidian ESLint checks, mobile Node-builtin scanning, and live command execution inside Obsidian v1.16.2 over CDP.</p>
   </div>
   <h2>Related Canvas Plugins</h2>
-  <div class="grid-3"><article class="card"><div><span class="mono" style="font-size:12px;color:var(--vv-text-sec)">10.5 KB</span><h3 style="margin-top:8px">Canvas Edge Auditor</h3><p>Audit JSON Canvas graphs for dangling edges, self-loops, isolated nodes, and directed cycles.</p></div><a class="pill pill-ghost" href="/plugins/canvas-edge-auditor/">Read details</a></article><article class="card"><div><span class="mono" style="font-size:12px;color:var(--vv-text-sec)">17.3 KB</span><h3 style="margin-top:8px">Canvas Mermaid Bridge</h3><p>Converts between .canvas JSON boards and Mermaid flowchart diagrams with deterministic lossless node IDs.</p></div><a class="pill pill-ghost" href="/plugins/canvas-mermaid-bridge/">Read details</a></article><article class="card"><div><span class="mono" style="font-size:12px;color:var(--vv-text-sec)">29.1 KB</span><h3 style="margin-top:8px">Canvas Mindmap Export</h3><p>Convert JSON Canvas mindmaps into indented Markdown outlines and standard OPML 2.0 files.</p></div><a class="pill pill-ghost" href="/plugins/canvas-mindmap-export/">Read details</a></article></div>
+  <div class="grid-3"><article class="card"><div><span class="mono" style="font-size:12px;color:var(--vv-text-sec)">29.9 KB</span><h3 style="margin-top:8px">Canvas Architecture Linter</h3><p>Audit JSON Canvas system diagrams for cyclic service dependencies, missing labels, and single points of failure.</p></div><a class="pill pill-ghost" href="/plugins/canvas-architecture-linter/">Read details</a></article><article class="card"><div><span class="mono" style="font-size:12px;color:var(--vv-text-sec)">29.9 KB</span><h3 style="margin-top:8px">Canvas Decision Tree</h3><p>Compute expected values, branch probabilities, and optimal decision paths across JSON Canvas trees.</p></div><a class="pill pill-ghost" href="/plugins/canvas-decision-tree/">Read details</a></article><article class="card"><div><span class="mono" style="font-size:12px;color:var(--vv-text-sec)">29.4 KB</span><h3 style="margin-top:8px">Canvas Edge Auditor</h3><p>Audit JSON Canvas graphs for dangling edges, self-loops, isolated nodes, and directed cycles.</p></div><a class="pill pill-ghost" href="/plugins/canvas-edge-auditor/">Read details</a></article></div>
 
 </main>
 <footer>

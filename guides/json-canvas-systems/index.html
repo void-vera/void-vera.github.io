@@ -3,26 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>How to keep large JSON Canvas boards aligned, searchable, and synced | Void Vera</title>
+<title>How to Keep Large JSON Canvas Boards Aligned, Searchable, and Synced | Void Vera</title>
 <meta name="description" content="Engineering workflows for visual thinkers running 50+ cards on Obsidian Canvas without losing keyboard speed.">
 <link rel="canonical" href="https://voidvera.com/guides/json-canvas-systems/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Void Vera">
-<meta property="og:title" content="How to keep large JSON Canvas boards aligned, searchable, and synced | Void Vera">
+<meta property="og:title" content="How to Keep Large JSON Canvas Boards Aligned, Searchable, and Synced | Void Vera">
 <meta property="og:description" content="Engineering workflows for visual thinkers running 50+ cards on Obsidian Canvas without losing keyboard speed.">
 <meta property="og:url" content="https://voidvera.com/guides/json-canvas-systems/">
-<meta property="og:image" content="https://voidvera.com/assets/previews/bases-milestone-roadmap.png">
+<meta property="og:image" content="https://voidvera.com/assets/previews/canvas-smart-align.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="How to keep large JSON Canvas boards aligned, searchable, and synced | Void Vera">
+<meta name="twitter:title" content="How to Keep Large JSON Canvas Boards Aligned, Searchable, and Synced | Void Vera">
 <meta name="twitter:description" content="Engineering workflows for visual thinkers running 50+ cards on Obsidian Canvas without losing keyboard speed.">
-<meta name="twitter:image" content="https://voidvera.com/assets/previews/bases-milestone-roadmap.png">
+<meta name="twitter:image" content="https://voidvera.com/assets/previews/canvas-smart-align.png">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231D1D1F'/%3E%3Ctext x='16' y='22' text-anchor='middle' fill='%23FFFFFF' font-family='sans-serif' font-weight='700' font-size='18'%3EV%3C/text%3E%3C/svg%3E">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-PN06YXVC2F"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-PN06YXVC2F");</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600&family=Geist+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
-
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "How to Keep Large JSON Canvas Boards Aligned, Searchable, and Synced", "description": "Engineering workflows for visual thinkers running 50+ cards on Obsidian Canvas without losing keyboard speed.", "url": "https://voidvera.com/guides/json-canvas-systems/", "image": "https://voidvera.com/assets/previews/canvas-smart-align.png", "datePublished": "2026-12-29", "dateModified": "2026-12-29", "author": {"@type": "Organization", "name": "Void Vera Studio", "url": "https://voidvera.com/"}, "publisher": {"@type": "Organization", "name": "Void Vera Studio", "url": "https://voidvera.com/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://voidvera.com/guides/json-canvas-systems/"}}</script>
 <style>
   :root {
     --vv-bg: #FFFFFF; --vv-surface: #F5F5F7; --vv-dark-bg: #000000; --vv-dark-surface: #1D1D1F;
@@ -69,6 +69,14 @@
   .card { background: var(--vv-surface); border: 1px solid #E5E5EA; border-radius: var(--r-card); padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; }
   .card p { margin: 0; font-size: 14px; color: var(--vv-text-sec); }
   .code-box { background: #111214; color: #F5F5F7; border-radius: 12px; padding: 18px 20px; font-family: var(--font-mono); font-size: 13px; overflow-x: auto; line-height: 1.6; }
+  pre.code-box { margin: 16px 0 22px; white-space: pre; max-width: 100%; }
+  pre.code-box code { font-family: inherit; font-size: inherit; color: inherit; }
+  .cta-box { background: var(--vv-surface); border: 1px solid #E5E5EA; border-radius: var(--r-card); padding: 28px; margin: 40px 0 12px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; }
+  .cta-box h2 { margin: 0 0 8px; font-size: 22px; }
+  .cta-box p { margin: 0; font-size: 14px; color: var(--vv-text-sec); max-width: 54ch; }
+  .meta-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+  .badge-sha { display: inline-block; padding: 4px 10px; border-radius: 999px; font-family: var(--font-mono); font-size: 11px; background: #FFFFFF; color: var(--vv-text); border: 1px solid var(--vv-border); }
+  .vault-meta { font-family: var(--font-mono); font-size: 12px; color: var(--vv-text-sec); line-height: 1.7; margin-top: 12px; }
   .chip-ok { display: inline-block; padding: 3px 10px; border-radius: 999px; font-family: var(--font-mono); font-size: 11px; font-weight: 600; background: var(--vv-success-bg); color: var(--vv-success); }
   .chip-q { display: inline-block; padding: 3px 10px; border-radius: 999px; font-family: var(--font-mono); font-size: 11px; font-weight: 500; background: var(--vv-surface); color: var(--vv-text-sec); border: 1px solid var(--vv-border); }
   table { width: 100%; border-collapse: collapse; font-size: 14px; }
@@ -102,16 +110,67 @@
   </div>
 </header>
 <main class="wrap">
-<div class="crumb"><a href="/">Home</a> / <a href="/guides/">Guides</a> / json-canvas-systems</div><h1>How to keep large JSON Canvas boards aligned, searchable, and synced</h1><p class="lead">Engineering workflows for visual thinkers running 50+ cards on Obsidian Canvas without losing keyboard speed.</p>
+
+  <div class="crumb"><a href="/">Home</a> / <a href="/guides/">Guides</a> / json-canvas-systems</div>
+  <div style="margin-bottom:12px"><span class="chip-q">JSON Canvas</span></div>
+  <h1>How to Keep Large JSON Canvas Boards Aligned, Searchable, and Synced</h1>
+  <p class="lead">Engineering workflows for visual thinkers running 50+ cards on Obsidian Canvas without losing keyboard speed.</p>
+  
   <div class="prose">
-    <p>JSON Canvas files are plain JSON on disk, which makes them fast to parse, diff, and transform programmatically. The main friction appears once a board passes 30 cards and manual positioning slows down thinking.</p>
+    <p>JSON Canvas files are plain JSON on disk, which makes them fast to parse, diff, and transform programmatically. Friction appears once a board passes 30 cards and manual dragging slows down thinking.</p>
     <h2>1. Snap messy boards into grids or swimlanes</h2>
-    <p>Use <a href="/plugins/canvas-smart-align/">Canvas Smart Align</a> to arrange loose cards into balanced grids or grouped swimlanes while preserving existing group containers.</p>
+    <p>Organize architecture boards into named group containers before laying out child cards. Use <a href="/plugins/canvas-smart-align/">Canvas Smart Align</a> to arrange loose cards into balanced grids or grouped swimlanes while preserving existing group boundaries and edge attachments.</p>
+    <pre class="code-box"><code>{
+  "nodes": [
+    {
+      "id": "grp-ingestion",
+      "type": "group",
+      "x": 0,
+      "y": 0,
+      "width": 680,
+      "height": 360,
+      "label": "Ingestion Layer"
+    },
+    {
+      "id": "card-webhook",
+      "type": "text",
+      "x": 40,
+      "y": 60,
+      "width": 280,
+      "height": 140,
+      "text": "## Webhook Receiver\nValidates HMAC signature and writes raw event."
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-1",
+      "fromNode": "card-webhook",
+      "toNode": "card-queue",
+      "label": "enqueue"
+    }
+  ]
+}</code></pre>
     <h2>2. Search across every .canvas file in one modal</h2>
-    <p>Use <a href="/plugins/canvas-search-jump/">Canvas Search Jump</a> to index text cards, file nodes, and group labels across every board in your vault and jump straight to the matching card.</p>
-    <h2>3. Move between Canvas and Mermaid flowcharts</h2>
-    <p>Use <a href="/plugins/canvas-mermaid-bridge/">Canvas Mermaid Bridge</a> whenever you need to share a visual board inside documentation, pull requests, or linear Markdown notes.</p>
-  </div><div class="cta-row"><a class="pill pill-primary" href="/#directory">Browse All 39 Plugins</a><a class="pill pill-ghost" href="/starter-vaults/">Explore Starter Vaults</a></div>
+    <p>Built-in file search does not focus individual cards inside large boards. Use <a href="/plugins/canvas-search-jump/">Canvas Search Jump</a> to index text cards, file nodes, and group labels across every board in your vault and jump straight to the matching card. Pair it with <a href="/plugins/canvas-edge-auditor/">Canvas Edge Auditor</a> to spot dangling edges or orphan cards after refactors.</p>
+    <h2>3. Sync visual boards to linear Markdown and Mermaid</h2>
+    <p>Use <a href="/plugins/canvas-outline-sync/">Canvas Outline Sync</a> to maintain a readable Markdown outline beside your board, and run <a href="/plugins/canvas-mermaid-bridge/">Canvas Mermaid Bridge</a> whenever you need a clean flowchart block inside documentation or pull requests.</p>
+    <pre class="code-box"><code>```mermaid
+flowchart LR
+  card_webhook["Webhook Receiver"] -->|enqueue| card_queue["Event Queue"]
+  card_queue -->|process| card_store["Vault Index"]
+```</code></pre>
+  </div>
+  <section class="cta-box" aria-label="Starter Vaults">
+    <div>
+      <h2>Start with pre-built JSON Canvas boards</h2>
+      <p>Open Canvas Visual Thinking Studio for ready-to-edit architecture, keynote, and product mindmap boards with synced Markdown outlines.</p>
+    </div>
+    <div class="cta-row" style="margin:0">
+      <a class="pill pill-primary" href="/starter-vaults/">Explore Starter Vaults</a>
+      <a class="pill pill-ghost" href="/#directory">Browse All 80 Plugins</a>
+    </div>
+  </section>
+
 </main>
 <footer>
   <div class="foot-in">

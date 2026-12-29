@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>How to build roadmaps, rollups, and quick-capture forms with Obsidian Bases | Void Vera</title>
+<title>How to Build Roadmaps, Rollups, and Quick-Capture Forms with Obsidian Bases | Void Vera</title>
 <meta name="description" content="Practical local-first patterns for turning YAML frontmatter and .base views into a fast project operating system.">
 <link rel="canonical" href="https://voidvera.com/guides/obsidian-bases-workflows/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Void Vera">
-<meta property="og:title" content="How to build roadmaps, rollups, and quick-capture forms with Obsidian Bases | Void Vera">
+<meta property="og:title" content="How to Build Roadmaps, Rollups, and Quick-Capture Forms with Obsidian Bases | Void Vera">
 <meta property="og:description" content="Practical local-first patterns for turning YAML frontmatter and .base views into a fast project operating system.">
 <meta property="og:url" content="https://voidvera.com/guides/obsidian-bases-workflows/">
 <meta property="og:image" content="https://voidvera.com/assets/previews/bases-milestone-roadmap.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="How to build roadmaps, rollups, and quick-capture forms with Obsidian Bases | Void Vera">
+<meta name="twitter:title" content="How to Build Roadmaps, Rollups, and Quick-Capture Forms with Obsidian Bases | Void Vera">
 <meta name="twitter:description" content="Practical local-first patterns for turning YAML frontmatter and .base views into a fast project operating system.">
 <meta name="twitter:image" content="https://voidvera.com/assets/previews/bases-milestone-roadmap.png">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231D1D1F'/%3E%3Ctext x='16' y='22' text-anchor='middle' fill='%23FFFFFF' font-family='sans-serif' font-weight='700' font-size='18'%3EV%3C/text%3E%3C/svg%3E">
@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600&family=Geist+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
-
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "How to Build Roadmaps, Rollups, and Quick-Capture Forms with Obsidian Bases", "description": "Practical local-first patterns for turning YAML frontmatter and .base views into a fast project operating system.", "url": "https://voidvera.com/guides/obsidian-bases-workflows/", "image": "https://voidvera.com/assets/previews/bases-milestone-roadmap.png", "datePublished": "2026-12-29", "dateModified": "2026-12-29", "author": {"@type": "Organization", "name": "Void Vera Studio", "url": "https://voidvera.com/"}, "publisher": {"@type": "Organization", "name": "Void Vera Studio", "url": "https://voidvera.com/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://voidvera.com/guides/obsidian-bases-workflows/"}}</script>
 <style>
   :root {
     --vv-bg: #FFFFFF; --vv-surface: #F5F5F7; --vv-dark-bg: #000000; --vv-dark-surface: #1D1D1F;
@@ -69,6 +69,14 @@
   .card { background: var(--vv-surface); border: 1px solid #E5E5EA; border-radius: var(--r-card); padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; }
   .card p { margin: 0; font-size: 14px; color: var(--vv-text-sec); }
   .code-box { background: #111214; color: #F5F5F7; border-radius: 12px; padding: 18px 20px; font-family: var(--font-mono); font-size: 13px; overflow-x: auto; line-height: 1.6; }
+  pre.code-box { margin: 16px 0 22px; white-space: pre; max-width: 100%; }
+  pre.code-box code { font-family: inherit; font-size: inherit; color: inherit; }
+  .cta-box { background: var(--vv-surface); border: 1px solid #E5E5EA; border-radius: var(--r-card); padding: 28px; margin: 40px 0 12px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; }
+  .cta-box h2 { margin: 0 0 8px; font-size: 22px; }
+  .cta-box p { margin: 0; font-size: 14px; color: var(--vv-text-sec); max-width: 54ch; }
+  .meta-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+  .badge-sha { display: inline-block; padding: 4px 10px; border-radius: 999px; font-family: var(--font-mono); font-size: 11px; background: #FFFFFF; color: var(--vv-text); border: 1px solid var(--vv-border); }
+  .vault-meta { font-family: var(--font-mono); font-size: 12px; color: var(--vv-text-sec); line-height: 1.7; margin-top: 12px; }
   .chip-ok { display: inline-block; padding: 3px 10px; border-radius: 999px; font-family: var(--font-mono); font-size: 11px; font-weight: 600; background: var(--vv-success-bg); color: var(--vv-success); }
   .chip-q { display: inline-block; padding: 3px 10px; border-radius: 999px; font-family: var(--font-mono); font-size: 11px; font-weight: 500; background: var(--vv-surface); color: var(--vv-text-sec); border: 1px solid var(--vv-border); }
   table { width: 100%; border-collapse: collapse; font-size: 14px; }
@@ -102,16 +110,57 @@
   </div>
 </header>
 <main class="wrap">
-<div class="crumb"><a href="/">Home</a> / <a href="/guides/">Guides</a> / obsidian-bases-workflows</div><h1>How to build roadmaps, rollups, and quick-capture forms with Obsidian Bases</h1><p class="lead">Practical local-first patterns for turning YAML frontmatter and .base views into a fast project operating system.</p>
+
+  <div class="crumb"><a href="/">Home</a> / <a href="/guides/">Guides</a> / obsidian-bases-workflows</div>
+  <div style="margin-bottom:12px"><span class="chip-q">Obsidian Bases</span></div>
+  <h1>How to Build Roadmaps, Rollups, and Quick-Capture Forms with Obsidian Bases</h1>
+  <p class="lead">Practical local-first patterns for turning YAML frontmatter and .base views into a fast project operating system.</p>
+  
   <div class="prose">
-    <p>Obsidian Bases turns plain Markdown files and YAML frontmatter into queryable tables without locking your notes inside a proprietary database. To keep a Bases workspace fast across thousands of notes, keep property schemas flat, typed, and consistent.</p>
-    <h2>1. Standardize your date and progress properties</h2>
-    <p>Use ISO dates (YYYY-MM-DD) for start and due fields, and numeric 0 to 100 values for progress. That single convention lets <a href="/plugins/bases-milestone-roadmap/">Bases Milestone Roadmap</a> compute schedule slack and highlight overdue deliverables automatically.</p>
-    <h2>2. Validate filter expressions before views break</h2>
-    <p>As a vault grows, formula fields and nested filters can introduce circular references. Run <a href="/plugins/bases-formula-inspector/">Bases Formula Inspector</a> to audit every .base file across your vault in milliseconds.</p>
-    <h2>3. Roll up linked child notes cleanly</h2>
-    <p>Pair parent project notes with linked task or deliverable notes using <a href="/plugins/bases-rollup-aggregator/">Bases Rollup Aggregator</a> to compute sums, averages, and checkbox completion rates atomically via vault.process.</p>
-  </div><div class="cta-row"><a class="pill pill-primary" href="/#directory">Browse All 39 Plugins</a><a class="pill pill-ghost" href="/starter-vaults/">Explore Starter Vaults</a></div>
+    <p>Obsidian Bases turns plain Markdown files and YAML frontmatter into queryable tables without locking your notes inside a proprietary database. Keeping a Bases workspace fast across thousands of notes depends on keeping property schemas flat, typed, and consistent.</p>
+    <h2>1. Standardize date and progress properties</h2>
+    <p>Use ISO dates (YYYY-MM-DD) for start and due fields, and numeric 0 to 100 values for progress. That single convention lets <a href="/plugins/bases-milestone-roadmap/">Bases Milestone Roadmap</a> and <a href="/plugins/bases-gantt-timeline/">Bases Gantt Timeline</a> compute schedule slack and highlight overdue deliverables without custom regex parsing.</p>
+    <pre class="code-box"><code>---
+type: project
+status: active
+owner: maya
+start: 2026-01-12
+due: 2026-03-20
+progress: 65
+priority: high
+---</code></pre>
+    <h2>2. Keep .base filter expressions explicit</h2>
+    <p>Store each view in a dedicated .base file inside your home folder so every table stays versioned as plain YAML. As a vault grows, formula fields and nested filters can introduce circular references or slow scans. Run <a href="/plugins/bases-formula-inspector/">Bases Formula Inspector</a> to audit every .base file across your vault in milliseconds.</p>
+    <pre class="code-box"><code>filters:
+  and:
+    - 'type == "project"'
+    - 'status != "archived"'
+views:
+  - type: table
+    name: Active Projects
+    order:
+      - file.name
+      - status
+      - owner
+      - due
+      - progress
+    sort:
+      - property: due
+        direction: ASC</code></pre>
+    <h2>3. Roll up linked child notes atomically</h2>
+    <p>Pair parent project notes with linked task or deliverable notes using <a href="/plugins/bases-rollup-aggregator/">Bases Rollup Aggregator</a> to compute sums, averages, and checkbox completion rates via vault.process. When adding new records on desktop or mobile, trigger <a href="/plugins/bases-quick-capture-form/">Bases Quick Capture Form</a> so every new note inherits required YAML keys automatically.</p>
+  </div>
+  <section class="cta-box" aria-label="Starter Vaults">
+    <div>
+      <h2>Skip manual .base wiring with Bases Command OS</h2>
+      <p>Start from a verified vault with pre-built Projects, OKRs, Sprints, CRM, and Invoice .base files plus typed note templates.</p>
+    </div>
+    <div class="cta-row" style="margin:0">
+      <a class="pill pill-primary" href="/starter-vaults/">Explore Starter Vaults</a>
+      <a class="pill pill-ghost" href="/#directory">Browse All 80 Plugins</a>
+    </div>
+  </section>
+
 </main>
 <footer>
   <div class="foot-in">

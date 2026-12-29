@@ -3,26 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>How to run a local-first PhD literature review inside Obsidian | Void Vera</title>
+<title>How to Run a Local-First PhD Literature Review Inside Obsidian | Void Vera</title>
 <meta name="description" content="Normalize DOIs, map internal citekey citation graphs, and schedule spaced reading queues with zero cloud lock-in.">
 <link rel="canonical" href="https://voidvera.com/guides/academic-bibtex-obsidian/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Void Vera">
-<meta property="og:title" content="How to run a local-first PhD literature review inside Obsidian | Void Vera">
+<meta property="og:title" content="How to Run a Local-First PhD Literature Review Inside Obsidian | Void Vera">
 <meta property="og:description" content="Normalize DOIs, map internal citekey citation graphs, and schedule spaced reading queues with zero cloud lock-in.">
 <meta property="og:url" content="https://voidvera.com/guides/academic-bibtex-obsidian/">
-<meta property="og:image" content="https://voidvera.com/assets/previews/bases-milestone-roadmap.png">
+<meta property="og:image" content="https://voidvera.com/assets/previews/academic-doi-enricher.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="How to run a local-first PhD literature review inside Obsidian | Void Vera">
+<meta name="twitter:title" content="How to Run a Local-First PhD Literature Review Inside Obsidian | Void Vera">
 <meta name="twitter:description" content="Normalize DOIs, map internal citekey citation graphs, and schedule spaced reading queues with zero cloud lock-in.">
-<meta name="twitter:image" content="https://voidvera.com/assets/previews/bases-milestone-roadmap.png">
+<meta name="twitter:image" content="https://voidvera.com/assets/previews/academic-doi-enricher.png">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231D1D1F'/%3E%3Ctext x='16' y='22' text-anchor='middle' fill='%23FFFFFF' font-family='sans-serif' font-weight='700' font-size='18'%3EV%3C/text%3E%3C/svg%3E">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-PN06YXVC2F"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-PN06YXVC2F");</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600&family=Geist+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
-
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "How to Run a Local-First PhD Literature Review Inside Obsidian", "description": "Normalize DOIs, map internal citekey citation graphs, and schedule spaced reading queues with zero cloud lock-in.", "url": "https://voidvera.com/guides/academic-bibtex-obsidian/", "image": "https://voidvera.com/assets/previews/academic-doi-enricher.png", "datePublished": "2026-12-29", "dateModified": "2026-12-29", "author": {"@type": "Organization", "name": "Void Vera Studio", "url": "https://voidvera.com/"}, "publisher": {"@type": "Organization", "name": "Void Vera Studio", "url": "https://voidvera.com/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://voidvera.com/guides/academic-bibtex-obsidian/"}}</script>
 <style>
   :root {
     --vv-bg: #FFFFFF; --vv-surface: #F5F5F7; --vv-dark-bg: #000000; --vv-dark-surface: #1D1D1F;
@@ -69,6 +69,14 @@
   .card { background: var(--vv-surface); border: 1px solid #E5E5EA; border-radius: var(--r-card); padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; }
   .card p { margin: 0; font-size: 14px; color: var(--vv-text-sec); }
   .code-box { background: #111214; color: #F5F5F7; border-radius: 12px; padding: 18px 20px; font-family: var(--font-mono); font-size: 13px; overflow-x: auto; line-height: 1.6; }
+  pre.code-box { margin: 16px 0 22px; white-space: pre; max-width: 100%; }
+  pre.code-box code { font-family: inherit; font-size: inherit; color: inherit; }
+  .cta-box { background: var(--vv-surface); border: 1px solid #E5E5EA; border-radius: var(--r-card); padding: 28px; margin: 40px 0 12px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; }
+  .cta-box h2 { margin: 0 0 8px; font-size: 22px; }
+  .cta-box p { margin: 0; font-size: 14px; color: var(--vv-text-sec); max-width: 54ch; }
+  .meta-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+  .badge-sha { display: inline-block; padding: 4px 10px; border-radius: 999px; font-family: var(--font-mono); font-size: 11px; background: #FFFFFF; color: var(--vv-text); border: 1px solid var(--vv-border); }
+  .vault-meta { font-family: var(--font-mono); font-size: 12px; color: var(--vv-text-sec); line-height: 1.7; margin-top: 12px; }
   .chip-ok { display: inline-block; padding: 3px 10px; border-radius: 999px; font-family: var(--font-mono); font-size: 11px; font-weight: 600; background: var(--vv-success-bg); color: var(--vv-success); }
   .chip-q { display: inline-block; padding: 3px 10px; border-radius: 999px; font-family: var(--font-mono); font-size: 11px; font-weight: 500; background: var(--vv-surface); color: var(--vv-text-sec); border: 1px solid var(--vv-border); }
   table { width: 100%; border-collapse: collapse; font-size: 14px; }
@@ -102,16 +110,61 @@
   </div>
 </header>
 <main class="wrap">
-<div class="crumb"><a href="/">Home</a> / <a href="/guides/">Guides</a> / academic-bibtex-obsidian</div><h1>How to run a local-first PhD literature review inside Obsidian</h1><p class="lead">Normalize DOIs, map internal citekey citation graphs, and schedule spaced reading queues with zero cloud lock-in.</p>
+
+  <div class="crumb"><a href="/">Home</a> / <a href="/guides/">Guides</a> / academic-bibtex-obsidian</div>
+  <div style="margin-bottom:12px"><span class="chip-q">Academic Research</span></div>
+  <h1>How to Run a Local-First PhD Literature Review Inside Obsidian</h1>
+  <p class="lead">Normalize DOIs, map internal citekey citation graphs, and schedule spaced reading queues with zero cloud lock-in.</p>
+  
   <div class="prose">
-    <p>Academic vaults often live for five to ten years across dissertations, grant proposals, and journal revisions. Keeping every literature note in clean CSL-YAML frontmatter guarantees your library stays portable across Pandoc, LaTeX, and Zotero.</p>
-    <h2>1. Normalize DOIs, arXiv IDs, and ISBNs locally</h2>
-    <p>Run <a href="/plugins/academic-doi-enricher/">Academic DOI Enricher</a> to extract identifiers from imported PDF notes and standardize structured frontmatter fields with zero external telemetry.</p>
-    <h2>2. Surface foundational papers and uncited drafts</h2>
-    <p>Run <a href="/plugins/academic-citation-graph/">Academic Citation Graph</a> to map Pandoc @citekey references and wikilinks across your literature folder, highlighting high-degree hub papers and orphan drafts.</p>
-    <h2>3. Pace daily reading without inbox overload</h2>
-    <p>Use <a href="/plugins/reading-queue-scheduler/">Reading Queue Scheduler</a> to weight papers by priority and cap daily reading targets so your literature queue stays sustainable.</p>
-  </div><div class="cta-row"><a class="pill pill-primary" href="/#directory">Browse All 39 Plugins</a><a class="pill pill-ghost" href="/starter-vaults/">Explore Starter Vaults</a></div>
+    <p>Academic vaults often live for five to ten years across dissertations, grant proposals, and journal revisions. Keeping every literature note in clean CSL-YAML frontmatter keeps your library portable across Pandoc, LaTeX, and Zotero.</p>
+    <h2>1. Store one paper per note with a stable citekey</h2>
+    <p>Name every paper file after its BibTeX citekey, such as vaswani2017attention.md, and keep DOI, year, venue, and reading status in YAML. Run <a href="/plugins/academic-doi-enricher/">Academic DOI Enricher</a> to extract identifiers from imported PDF notes and standardize fields locally, then verify every key against your .bib file using <a href="/plugins/bibtex-citekey-resolver/">BibTeX Citekey Resolver</a>.</p>
+    <pre class="code-box"><code>---
+type: paper
+citekey: vaswani2017attention
+title: "Attention Is All You Need"
+authors:
+  - Ashish Vaswani
+  - Noam Shazeer
+year: 2017
+venue: NeurIPS
+doi: 10.48550/arXiv.1706.03762
+status: synthesized
+priority: 5
+---</code></pre>
+    <h2>2. Query your reading queue with a native .base view</h2>
+    <p>Filter unread papers by priority and publication year in a single Literature.base file, and build side-by-side comparison tables with <a href="/plugins/academic-literature-matrix/">Academic Literature Matrix</a>.</p>
+    <pre class="code-box"><code>filters:
+  and:
+    - 'type == "paper"'
+    - 'status != "archived"'
+views:
+  - type: table
+    name: Reading Queue
+    order:
+      - citekey
+      - year
+      - venue
+      - status
+      - priority
+    sort:
+      - property: priority
+        direction: DESC</code></pre>
+    <h2>3. Map internal citations and pace daily reading</h2>
+    <p>Run <a href="/plugins/academic-citation-graph/">Academic Citation Graph</a> to map Pandoc @citekey references and wikilinks across your literature folder, surfacing high-degree hub papers and uncited drafts. Pair it with <a href="/plugins/reading-queue-scheduler/">Reading Queue Scheduler</a> to weight papers by deadline and cap daily reading targets.</p>
+  </div>
+  <section class="cta-box" aria-label="Starter Vaults">
+    <div>
+      <h2>Launch with the Academic Research Citation Vault</h2>
+      <p>Get pre-wired CSL-YAML templates, Literature and Reading Queue .base views, and a synced references.bib file.</p>
+    </div>
+    <div class="cta-row" style="margin:0">
+      <a class="pill pill-primary" href="/starter-vaults/">Explore Starter Vaults</a>
+      <a class="pill pill-ghost" href="/#directory">Browse All 80 Plugins</a>
+    </div>
+  </section>
+
 </main>
 <footer>
   <div class="foot-in">

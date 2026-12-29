@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Companion Obsidian Starter Vaults | Void Vera</title>
-<meta name="description" content="Pre-wired Obsidian Bases, Academic Citation, and JSON Canvas starter vault ZIPs.">
+<meta name="description" content="Pre-wired Obsidian Bases, Academic Citation, and JSON Canvas starter vault ZIPs with verified file counts and SHA-256 checksums.">
 <link rel="canonical" href="https://voidvera.com/starter-vaults/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Void Vera">
 <meta property="og:title" content="Companion Obsidian Starter Vaults | Void Vera">
-<meta property="og:description" content="Pre-wired Obsidian Bases, Academic Citation, and JSON Canvas starter vault ZIPs.">
+<meta property="og:description" content="Pre-wired Obsidian Bases, Academic Citation, and JSON Canvas starter vault ZIPs with verified file counts and SHA-256 checksums.">
 <meta property="og:url" content="https://voidvera.com/starter-vaults/">
 <meta property="og:image" content="https://voidvera.com/assets/previews/bases-milestone-roadmap.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Companion Obsidian Starter Vaults | Void Vera">
-<meta name="twitter:description" content="Pre-wired Obsidian Bases, Academic Citation, and JSON Canvas starter vault ZIPs.">
+<meta name="twitter:description" content="Pre-wired Obsidian Bases, Academic Citation, and JSON Canvas starter vault ZIPs with verified file counts and SHA-256 checksums.">
 <meta name="twitter:image" content="https://voidvera.com/assets/previews/bases-milestone-roadmap.png">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231D1D1F'/%3E%3Ctext x='16' y='22' text-anchor='middle' fill='%23FFFFFF' font-family='sans-serif' font-weight='700' font-size='18'%3EV%3C/text%3E%3C/svg%3E">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-PN06YXVC2F"></script>
@@ -69,6 +69,14 @@
   .card { background: var(--vv-surface); border: 1px solid #E5E5EA; border-radius: var(--r-card); padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; }
   .card p { margin: 0; font-size: 14px; color: var(--vv-text-sec); }
   .code-box { background: #111214; color: #F5F5F7; border-radius: 12px; padding: 18px 20px; font-family: var(--font-mono); font-size: 13px; overflow-x: auto; line-height: 1.6; }
+  pre.code-box { margin: 16px 0 22px; white-space: pre; max-width: 100%; }
+  pre.code-box code { font-family: inherit; font-size: inherit; color: inherit; }
+  .cta-box { background: var(--vv-surface); border: 1px solid #E5E5EA; border-radius: var(--r-card); padding: 28px; margin: 40px 0 12px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; }
+  .cta-box h2 { margin: 0 0 8px; font-size: 22px; }
+  .cta-box p { margin: 0; font-size: 14px; color: var(--vv-text-sec); max-width: 54ch; }
+  .meta-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+  .badge-sha { display: inline-block; padding: 4px 10px; border-radius: 999px; font-family: var(--font-mono); font-size: 11px; background: #FFFFFF; color: var(--vv-text); border: 1px solid var(--vv-border); }
+  .vault-meta { font-family: var(--font-mono); font-size: 12px; color: var(--vv-text-sec); line-height: 1.7; margin-top: 12px; }
   .chip-ok { display: inline-block; padding: 3px 10px; border-radius: 999px; font-family: var(--font-mono); font-size: 11px; font-weight: 600; background: var(--vv-success-bg); color: var(--vv-success); }
   .chip-q { display: inline-block; padding: 3px 10px; border-radius: 999px; font-family: var(--font-mono); font-size: 11px; font-weight: 500; background: var(--vv-surface); color: var(--vv-text-sec); border: 1px solid var(--vv-border); }
   table { width: 100%; border-collapse: collapse; font-size: 14px; }
@@ -105,37 +113,80 @@
 
   <div class="crumb"><a href="/">Home</a> / Starter Vaults</div>
   <h1>Companion starter vaults ready to drop into Obsidian.</h1>
-  <p class="lead">Every plugin stays free and MIT licensed. Optional starter vault ZIPs give you pre-wired .base views, typed YAML schemas, and grouped Canvas boards in 30 seconds.</p>
+  <p class="lead">Every plugin stays free and MIT licensed. Optional starter vault ZIPs give you pre-wired .base views, typed YAML schemas, BibTeX libraries, and grouped Canvas boards in 30 seconds. Manifest verified on 2026-12-29.</p>
+  <div class="kpis">
+    <div class="kpi"><div class="kpi-v">3</div><div class="kpi-l">Starter vault packs</div></div>
+    <div class="kpi"><div class="kpi-v">42</div><div class="kpi-l">Verified files across ZIPs</div></div>
+    <div class="kpi"><div class="kpi-v">11</div><div class="kpi-l">.base, .canvas, and .bib files</div></div>
+    <div class="kpi"><div class="kpi-v">SHA-256</div><div class="kpi-l">Checksummed release archives</div></div>
+  </div>
   <div class="grid-3">
     <article class="card">
       <div>
-        <div class="mono" style="font-size:26px;font-weight:700">$29</div>
+        <div style="display:flex;align-items:baseline;justify-content:space-between;gap:8px">
+          <div class="mono" style="font-size:26px;font-weight:700">$29</div>
+          <span class="chip-ok">v1.0.0</span>
+        </div>
         <h3 style="margin-top:10px">Obsidian Bases Command OS</h3>
-        <p>Built for solo founders, engineers, and product teams managing projects inside native Bases views.</p>
-        <div class="code-box" style="margin-top:14px">00-Home/Projects.base
-01-Projects/
-02-Templates/Project-Template.md</div>
+        <p>Built for solo founders, engineers, and product teams managing projects, quarterly OKRs, sprints, CRM deals, and invoices inside native Bases views.</p>
+        <div class="meta-row">
+          <span class="chip-q">22 verified files</span>
+          <span class="chip-q">17 .md · 5 .base</span>
+        </div>
+        <div class="vault-meta">
+          <div>ZIP void-vera-bases-command-os-v1.0.0.zip (15.3 KB)</div>
+          <div style="margin-top:6px"><span class="badge-sha" title="SHA-256 631607b50db636372350e21ecd37f81bf404793183d0bdfcddd9e8c5ea758a20">SHA-256 631607b50db6</span></div>
+        </div>
+        <pre class="code-box"><code>00-Home/CRM-Pipeline.base
+00-Home/Invoices.base
+00-Home/OKRs.base
+00-Home/Projects.base</code></pre>
       </div>
       <a class="pill pill-primary" href="https://github.com/sponsors/void-vera">Get Bases Command OS</a>
     </article>
     <article class="card">
       <div>
-        <div class="mono" style="font-size:26px;font-weight:700">$29</div>
+        <div style="display:flex;align-items:baseline;justify-content:space-between;gap:8px">
+          <div class="mono" style="font-size:26px;font-weight:700">$29</div>
+          <span class="chip-ok">v1.0.0</span>
+        </div>
         <h3 style="margin-top:10px">Academic Research Citation Vault</h3>
-        <p>Structured literature review vault with CSL-YAML templates, reading queue .base views, and BibTeX citekey conventions.</p>
-        <div class="code-box" style="margin-top:14px">00-Index/Literature.base
-01-Papers/vaswani2017attention.md
-02-Templates/Literature-Note.md</div>
+        <p>Structured literature review vault with CSL-YAML templates, reading queue Bases views, manuscript draft layout, and a synced BibTeX library.</p>
+        <div class="meta-row">
+          <span class="chip-q">12 verified files</span>
+          <span class="chip-q">9 .md · 2 .base · 1 .bib</span>
+        </div>
+        <div class="vault-meta">
+          <div>ZIP void-vera-academic-research-vault-v1.0.0.zip (12.7 KB)</div>
+          <div style="margin-top:6px"><span class="badge-sha" title="SHA-256 2483cb60f624bb29b3cb9ab26a0c3801db75f7bd417d9fa6f344ff1aa45b0689">SHA-256 2483cb60f624</span></div>
+        </div>
+        <pre class="code-box"><code>00-Index/Literature.base
+00-Index/Reading-Queue.base
+references.bib
+00-Index/Start-Here.md</code></pre>
       </div>
       <a class="pill pill-primary" href="https://github.com/sponsors/void-vera">Get Academic Vault</a>
     </article>
     <article class="card">
       <div>
-        <div class="mono" style="font-size:26px;font-weight:700">$19</div>
+        <div style="display:flex;align-items:baseline;justify-content:space-between;gap:8px">
+          <div class="mono" style="font-size:26px;font-weight:700">$19</div>
+          <span class="chip-ok">v1.0.0</span>
+        </div>
         <h3 style="margin-top:10px">Canvas Visual Thinking Studio</h3>
-        <p>Grouped JSON Canvas architecture boards paired with synchronized Markdown outlines and Mermaid bridges.</p>
-        <div class="code-box" style="margin-top:14px">00-Boards/System-Map.canvas
-01-Outlines/System-Map-Outline.md</div>
+        <p>Grouped JSON Canvas architecture, keynote, and mindmap boards paired with synchronized Markdown outlines and board brief templates.</p>
+        <div class="meta-row">
+          <span class="chip-q">8 verified files</span>
+          <span class="chip-q">5 .md · 3 .canvas</span>
+        </div>
+        <div class="vault-meta">
+          <div>ZIP void-vera-canvas-thinking-studio-v1.0.0.zip (8.4 KB)</div>
+          <div style="margin-top:6px"><span class="badge-sha" title="SHA-256 79a5766e05c39950758f9e15bf0dbc2687172fdb022bf7e9238321c7f88b5d74">SHA-256 79a5766e05c3</span></div>
+        </div>
+        <pre class="code-box"><code>00-Boards/Keynote-Talk-Deck.canvas
+00-Boards/Product-Mindmap.canvas
+00-Boards/System-Architecture.canvas
+01-Outlines/Keynote-Rehearsal-Script.md</code></pre>
       </div>
       <a class="pill pill-primary" href="https://github.com/sponsors/void-vera">Get Canvas Studio</a>
     </article>

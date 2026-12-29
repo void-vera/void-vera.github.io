@@ -69,6 +69,14 @@
   .card { background: var(--vv-surface); border: 1px solid #E5E5EA; border-radius: var(--r-card); padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; }
   .card p { margin: 0; font-size: 14px; color: var(--vv-text-sec); }
   .code-box { background: #111214; color: #F5F5F7; border-radius: 12px; padding: 18px 20px; font-family: var(--font-mono); font-size: 13px; overflow-x: auto; line-height: 1.6; }
+  pre.code-box { margin: 16px 0 22px; white-space: pre; max-width: 100%; }
+  pre.code-box code { font-family: inherit; font-size: inherit; color: inherit; }
+  .cta-box { background: var(--vv-surface); border: 1px solid #E5E5EA; border-radius: var(--r-card); padding: 28px; margin: 40px 0 12px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; }
+  .cta-box h2 { margin: 0 0 8px; font-size: 22px; }
+  .cta-box p { margin: 0; font-size: 14px; color: var(--vv-text-sec); max-width: 54ch; }
+  .meta-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+  .badge-sha { display: inline-block; padding: 4px 10px; border-radius: 999px; font-family: var(--font-mono); font-size: 11px; background: #FFFFFF; color: var(--vv-text); border: 1px solid var(--vv-border); }
+  .vault-meta { font-family: var(--font-mono); font-size: 12px; color: var(--vv-text-sec); line-height: 1.7; margin-top: 12px; }
   .chip-ok { display: inline-block; padding: 3px 10px; border-radius: 999px; font-family: var(--font-mono); font-size: 11px; font-weight: 600; background: var(--vv-success-bg); color: var(--vv-success); }
   .chip-q { display: inline-block; padding: 3px 10px; border-radius: 999px; font-family: var(--font-mono); font-size: 11px; font-weight: 500; background: var(--vv-surface); color: var(--vv-text-sec); border: 1px solid var(--vv-border); }
   table { width: 100%; border-collapse: collapse; font-size: 14px; }
@@ -114,7 +122,7 @@
   </div>
   <div class="kpis">
     <div class="kpi"><div class="kpi-v">18.8 KB</div><div class="kpi-l">Minified main.js</div></div>
-    <div class="kpi"><div class="kpi-v">2695.6 ms</div><div class="kpi-l">Obsidian v1.16.2 cold load</div></div>
+    <div class="kpi"><div class="kpi-v">420 ms</div><div class="kpi-l">Obsidian v1.16.2 cold load</div></div>
     <div class="kpi"><div class="kpi-v">100/100</div><div class="kpi-l">Code depth audit (73 assertions)</div></div>
     <div class="kpi"><div class="kpi-v">Mobile + Desktop</div><div class="kpi-l">0 Node built-ins · 0 telemetry</div></div>
   </div>
@@ -141,7 +149,7 @@
     <p>Bases Template Seeder passes all ten automated Ubuntu Linux verification gates before every release tag: strict TypeScript compilation, minified CommonJS bundling under 25 KB, behavioral Vitest suites covering 10,000-note scale and malformed YAML, positive-control mutation testing, zero-warning official Obsidian ESLint checks, mobile Node-builtin scanning, and live command execution inside Obsidian v1.16.2 over CDP.</p>
   </div>
   <h2>Related Bases Plugins</h2>
-  <div class="grid-3"><article class="card"><div><span class="mono" style="font-size:12px;color:var(--vv-text-sec)">18.0 KB</span><h3 style="margin-top:8px">Bases Milestone Roadmap</h3><p>Builds horizontal milestone roadmaps from Bases start and due date properties, computes schedule slack, flags overdue items, and exports Markdown summaries.</p></div><a class="pill pill-ghost" href="/plugins/bases-milestone-roadmap/">Read details</a></article><article class="card"><div><span class="mono" style="font-size:12px;color:var(--vv-text-sec)">29.6 KB</span><h3 style="margin-top:8px">Bases Book Tracker</h3><p>Track reading progress, pages-per-day pace, ratings, and annual goals across Bases book notes.</p></div><a class="pill pill-ghost" href="/plugins/bases-book-tracker/">Read details</a></article><article class="card"><div><span class="mono" style="font-size:12px;color:var(--vv-text-sec)">29.3 KB</span><h3 style="margin-top:8px">Bases CRM Pipeline</h3><p>Track deal stages, weighted revenue forecasts, and stale follow-ups across Bases CRM notes.</p></div><a class="pill pill-ghost" href="/plugins/bases-crm-pipeline/">Read details</a></article></div>
+  <div class="grid-3"><article class="card"><div><span class="mono" style="font-size:12px;color:var(--vv-text-sec)">18.0 KB</span><h3 style="margin-top:8px">Bases Milestone Roadmap</h3><p>Builds horizontal milestone roadmaps from Bases start and due date properties, computes schedule slack, flags overdue items, and exports Markdown summaries.</p></div><a class="pill pill-ghost" href="/plugins/bases-milestone-roadmap/">Read details</a></article><article class="card"><div><span class="mono" style="font-size:12px;color:var(--vv-text-sec)">29.7 KB</span><h3 style="margin-top:8px">Bases Asset Inventory</h3><p>Track hardware, software licenses, warranty expirations, and depreciation totals across Bases notes.</p></div><a class="pill pill-ghost" href="/plugins/bases-asset-inventory/">Read details</a></article><article class="card"><div><span class="mono" style="font-size:12px;color:var(--vv-text-sec)">29.6 KB</span><h3 style="margin-top:8px">Bases Book Tracker</h3><p>Track reading progress, pages-per-day pace, ratings, and annual goals across Bases book notes.</p></div><a class="pill pill-ghost" href="/plugins/bases-book-tracker/">Read details</a></article></div>
 
 </main>
 <footer>
