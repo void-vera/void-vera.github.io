@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-29T11:41:37+08:00",
-  "total": 50,
+  "updated_at": "2026-12-29T12:54:54+08:00",
+  "total": 55,
   "live_count": 1,
-  "avg_kb": 14.8,
+  "avg_kb": 16.1,
   "plugins": [
     {
       "id": "bases-milestone-roadmap",
@@ -27,7 +27,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 819
+      "onload_ms": null
     },
     {
       "id": "academic-abbreviations-index",
@@ -52,7 +52,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 62.5
+      "onload_ms": 31.3
     },
     {
       "id": "academic-citation-graph",
@@ -77,7 +77,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 845.6
+      "onload_ms": 31.6
     },
     {
       "id": "academic-doi-enricher",
@@ -102,7 +102,57 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": 988.1
+      "onload_ms": 41.7
+    },
+    {
+      "id": "academic-literature-matrix",
+      "name": "Academic Literature Matrix",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "academic",
+      "kb": 29.6,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/academic-literature-matrix/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/academic-literature-matrix.png",
+      "desc": "Compare methodology, datasets, findings, and gaps across literature notes in a synthesis matrix.",
+      "score": 100,
+      "expects": 130,
+      "commands": [
+        "Open literature synthesis matrix",
+        "Insert synthesis matrix into active note",
+        "Audit literature note completeness"
+      ],
+      "cmd_count": 3,
+      "settings_count": 12,
+      "onload_ms": 90.1
+    },
+    {
+      "id": "academic-manuscript-linter",
+      "name": "Academic Manuscript Linter",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "academic",
+      "kb": 29.8,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/academic-manuscript-linter/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/academic-manuscript-linter.png",
+      "desc": "Audit figure and table numbering, uncited claims, passive voice, and section word budgets.",
+      "score": 100,
+      "expects": 91,
+      "commands": [
+        "Audit active manuscript readiness",
+        "Insert manuscript QA report into active note",
+        "Audit folder manuscript word budgets"
+      ],
+      "cmd_count": 3,
+      "settings_count": 17,
+      "onload_ms": 93.2
     },
     {
       "id": "academic-zotero-note-tidy",
@@ -127,7 +177,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 8,
-      "onload_ms": 1162.8
+      "onload_ms": 118.2
     },
     {
       "id": "attachment-dedup-cleaner",
@@ -151,7 +201,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": 839.2
+      "onload_ms": 71.6
     },
     {
       "id": "bases-csv-sync-bridge",
@@ -176,7 +226,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 950.5
+      "onload_ms": null
     },
     {
       "id": "bases-calendar-heatmap",
@@ -200,7 +250,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": 1061
+      "onload_ms": 223.1
     },
     {
       "id": "bases-conditional-rules",
@@ -224,7 +274,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 5,
-      "onload_ms": 813.1
+      "onload_ms": 199.9
     },
     {
       "id": "bases-dependency-matrix",
@@ -249,7 +299,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 50.7
+      "onload_ms": null
     },
     {
       "id": "bases-duplicate-finder",
@@ -273,7 +323,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": 923.1
+      "onload_ms": null
     },
     {
       "id": "bases-formula-benchmarker",
@@ -298,7 +348,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 735.4
+      "onload_ms": null
     },
     {
       "id": "bases-formula-inspector",
@@ -323,7 +373,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 5,
-      "onload_ms": 794
+      "onload_ms": null
     },
     {
       "id": "bases-gantt-timeline",
@@ -351,6 +401,31 @@
       "onload_ms": null
     },
     {
+      "id": "bases-invoice-ledger",
+      "name": "Bases Invoice Ledger",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 29.9,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-invoice-ledger/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-invoice-ledger.png",
+      "desc": "Aggregate billable hours, client retainers, and invoice totals from Bases notes with CSV export.",
+      "score": 100,
+      "expects": 132,
+      "commands": [
+        "Open client billing ledger",
+        "Insert monthly billing summary into active note",
+        "Audit overdue client invoices"
+      ],
+      "cmd_count": 3,
+      "settings_count": 13,
+      "onload_ms": null
+    },
+    {
       "id": "bases-json-exporter",
       "name": "Bases JSON Exporter",
       "version": "1.0.0",
@@ -373,7 +448,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 3,
-      "onload_ms": 755.5
+      "onload_ms": null
     },
     {
       "id": "bases-kanban-sync",
@@ -398,7 +473,32 @@
       ],
       "cmd_count": 3,
       "settings_count": 5,
-      "onload_ms": 896.5
+      "onload_ms": null
+    },
+    {
+      "id": "bases-okr-tracker",
+      "name": "Bases OKR Tracker",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 29.4,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-okr-tracker/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-okr-tracker.png",
+      "desc": "Roll up Objectives, Key Results, confidence scores, and quarter pacing from Bases project notes.",
+      "score": 100,
+      "expects": 108,
+      "commands": [
+        "Open quarterly OKR scorecard",
+        "Insert quarterly OKR digest into active note",
+        "Audit at-risk objectives and key results"
+      ],
+      "cmd_count": 3,
+      "settings_count": 13,
+      "onload_ms": null
     },
     {
       "id": "bases-progress-bars",
@@ -422,7 +522,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": 710
+      "onload_ms": null
     },
     {
       "id": "bases-quick-capture-form",
@@ -447,7 +547,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 633.3
+      "onload_ms": null
     },
     {
       "id": "bases-relation-graph",
@@ -472,7 +572,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": 792.7
+      "onload_ms": null
     },
     {
       "id": "bases-rollup-aggregator",
@@ -497,7 +597,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 803.2
+      "onload_ms": null
     },
     {
       "id": "bases-schema-migrator",
@@ -522,7 +622,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 885.2
+      "onload_ms": null
     },
     {
       "id": "bases-split-pivot",
@@ -546,7 +646,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": 780.4
+      "onload_ms": null
     },
     {
       "id": "bases-template-seeder",
@@ -571,7 +671,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 840.8
+      "onload_ms": null
     },
     {
       "id": "bibtex-citekey-resolver",
@@ -596,7 +696,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 3,
-      "onload_ms": 213.9
+      "onload_ms": null
     },
     {
       "id": "callout-style-gallery",
@@ -621,7 +721,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 8,
-      "onload_ms": 1022.1
+      "onload_ms": null
     },
     {
       "id": "canvas-diff-viewer",
@@ -646,7 +746,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 36.5
+      "onload_ms": null
     },
     {
       "id": "canvas-edge-auditor",
@@ -670,7 +770,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 2,
-      "onload_ms": 831
+      "onload_ms": null
     },
     {
       "id": "canvas-mermaid-bridge",
@@ -695,7 +795,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": 896
+      "onload_ms": null
     },
     {
       "id": "canvas-outline-sync",
@@ -719,7 +819,32 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": 17.8
+      "onload_ms": null
+    },
+    {
+      "id": "canvas-presentation-notes",
+      "name": "Canvas Presentation Notes",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "canvas",
+      "kb": 29.6,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/canvas-presentation-notes/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/canvas-presentation-notes.png",
+      "desc": "Attach speaker cues, slide timing budgets, and rehearsal scripts to JSON Canvas boards.",
+      "score": 100,
+      "expects": 112,
+      "commands": [
+        "Open speaker cue rehearsal deck",
+        "Export Canvas rehearsal script to Markdown",
+        "Audit Canvas slide timing budget"
+      ],
+      "cmd_count": 3,
+      "settings_count": 9,
+      "onload_ms": null
     },
     {
       "id": "canvas-search-jump",
@@ -744,7 +869,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": 825.8
+      "onload_ms": null
     },
     {
       "id": "canvas-slide-presenter",
@@ -769,7 +894,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 8,
-      "onload_ms": 356.6
+      "onload_ms": null
     },
     {
       "id": "canvas-smart-align",
@@ -794,7 +919,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 3,
-      "onload_ms": 740.8
+      "onload_ms": null
     },
     {
       "id": "codeblock-fence-auditor",
@@ -818,7 +943,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 2,
-      "onload_ms": 269.2
+      "onload_ms": null
     },
     {
       "id": "daily-rollup-digest",
@@ -843,7 +968,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 3,
-      "onload_ms": 862.8
+      "onload_ms": null
     },
     {
       "id": "focus-reading-telemetry",
@@ -867,7 +992,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": 889.4
+      "onload_ms": null
     },
     {
       "id": "footnote-renumber-tidy",
@@ -891,7 +1016,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 2,
-      "onload_ms": 631
+      "onload_ms": null
     },
     {
       "id": "frontmatter-schema-lint",
@@ -916,7 +1041,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 4,
-      "onload_ms": 956.9
+      "onload_ms": null
     },
     {
       "id": "heading-hierarchy-linter",
@@ -942,7 +1067,7 @@
       ],
       "cmd_count": 4,
       "settings_count": 8,
-      "onload_ms": 960.5
+      "onload_ms": null
     },
     {
       "id": "vault-link-rot-guard",
@@ -992,7 +1117,7 @@
       ],
       "cmd_count": 4,
       "settings_count": 7,
-      "onload_ms": 1512.2
+      "onload_ms": null
     },
     {
       "id": "markdown-table-formulas",
@@ -1016,7 +1141,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": 915.1
+      "onload_ms": null
     },
     {
       "id": "pdf-annotation-harvester",
@@ -1040,7 +1165,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 4,
-      "onload_ms": 961
+      "onload_ms": null
     },
     {
       "id": "property-bulk-refactor",
@@ -1064,7 +1189,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 6,
-      "onload_ms": 786.3
+      "onload_ms": null
     },
     {
       "id": "reading-queue-scheduler",
@@ -1089,7 +1214,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": 1269.1
+      "onload_ms": null
     },
     {
       "id": "task-deadline-radar",
