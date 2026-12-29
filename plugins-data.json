@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T09:57:44+08:00",
+  "updated_at": "2026-12-29T10:10:51+08:00",
   "total": 43,
   "live_count": 1,
   "avg_kb": 13.3,
@@ -27,7 +27,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 1425.2
+      "onload_ms": null
     },
     {
       "id": "academic-citation-graph",
@@ -52,7 +52,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 111.1
+      "onload_ms": 135.4
     },
     {
       "id": "academic-doi-enricher",
@@ -77,7 +77,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": 1359.1
+      "onload_ms": 432.4
     },
     {
       "id": "academic-zotero-note-tidy",
@@ -102,7 +102,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 8,
-      "onload_ms": null
+      "onload_ms": 1889.8
     },
     {
       "id": "attachment-dedup-cleaner",
@@ -126,7 +126,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": 1441
+      "onload_ms": 424.6
     },
     {
       "id": "bases-csv-sync-bridge",
@@ -151,7 +151,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": null
+      "onload_ms": 1823
     },
     {
       "id": "bases-calendar-heatmap",
@@ -175,7 +175,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": 231.5
+      "onload_ms": 1887.8
     },
     {
       "id": "bases-conditional-rules",
@@ -199,7 +199,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 5,
-      "onload_ms": 1189.8
+      "onload_ms": 31
     },
     {
       "id": "bases-duplicate-finder",
@@ -223,7 +223,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": 1346.3
+      "onload_ms": 1673
     },
     {
       "id": "bases-formula-inspector",
@@ -248,7 +248,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 5,
-      "onload_ms": 1310.6
+      "onload_ms": 1652.1
     },
     {
       "id": "bases-json-exporter",
@@ -273,7 +273,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 3,
-      "onload_ms": 1289.2
+      "onload_ms": null
     },
     {
       "id": "bases-kanban-sync",
@@ -298,7 +298,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 5,
-      "onload_ms": 1618
+      "onload_ms": null
     },
     {
       "id": "bases-progress-bars",
@@ -322,7 +322,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": 1569.7
+      "onload_ms": null
     },
     {
       "id": "bases-quick-capture-form",
@@ -347,7 +347,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 1422.3
+      "onload_ms": null
     },
     {
       "id": "bases-relation-graph",
@@ -372,7 +372,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": 1305.1
+      "onload_ms": null
     },
     {
       "id": "bases-rollup-aggregator",
@@ -397,7 +397,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 2147.3
+      "onload_ms": null
     },
     {
       "id": "bases-schema-migrator",
@@ -422,7 +422,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 293.3
+      "onload_ms": null
     },
     {
       "id": "bases-split-pivot",
@@ -446,7 +446,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": 1473
+      "onload_ms": null
     },
     {
       "id": "bases-template-seeder",
@@ -471,7 +471,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 1427.9
+      "onload_ms": null
     },
     {
       "id": "bibtex-citekey-resolver",
@@ -496,7 +496,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 3,
-      "onload_ms": 942.4
+      "onload_ms": null
     },
     {
       "id": "callout-style-gallery",
@@ -521,7 +521,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 8,
-      "onload_ms": 191.4
+      "onload_ms": null
     },
     {
       "id": "canvas-edge-auditor",
@@ -545,7 +545,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 2,
-      "onload_ms": 21.2
+      "onload_ms": null
     },
     {
       "id": "canvas-mermaid-bridge",
@@ -570,7 +570,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": 1164.5
+      "onload_ms": null
     },
     {
       "id": "canvas-outline-sync",
@@ -594,7 +594,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": 13
+      "onload_ms": null
     },
     {
       "id": "canvas-search-jump",
@@ -619,7 +619,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": 1205.5
+      "onload_ms": null
     },
     {
       "id": "canvas-slide-presenter",
@@ -644,7 +644,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 8,
-      "onload_ms": 464.1
+      "onload_ms": null
     },
     {
       "id": "canvas-smart-align",
@@ -669,7 +669,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 3,
-      "onload_ms": 1433.3
+      "onload_ms": null
     },
     {
       "id": "codeblock-fence-auditor",
@@ -693,7 +693,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 2,
-      "onload_ms": 823.4
+      "onload_ms": null
     },
     {
       "id": "daily-rollup-digest",
@@ -718,7 +718,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 3,
-      "onload_ms": 1610.8
+      "onload_ms": null
     },
     {
       "id": "focus-reading-telemetry",
@@ -742,7 +742,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": 1541
+      "onload_ms": null
     },
     {
       "id": "footnote-renumber-tidy",
@@ -766,7 +766,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 2,
-      "onload_ms": 1544.1
+      "onload_ms": null
     },
     {
       "id": "frontmatter-schema-lint",
