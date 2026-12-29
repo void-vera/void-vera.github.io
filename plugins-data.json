@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-29T10:10:51+08:00",
-  "total": 43,
+  "updated_at": "2026-12-29T10:20:04+08:00",
+  "total": 49,
   "live_count": 1,
-  "avg_kb": 13.3,
+  "avg_kb": 14.1,
   "plugins": [
     {
       "id": "bases-milestone-roadmap",
@@ -27,7 +27,32 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": null
+      "onload_ms": 2225.3
+    },
+    {
+      "id": "academic-abbreviations-index",
+      "name": "Academic Abbreviations Index",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "academic",
+      "kb": 19.2,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/academic-abbreviations-index/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/academic-abbreviations-index.png",
+      "desc": "Extract, verify, and generate sorted acronym and abbreviation glossaries for academic manuscripts.",
+      "score": 100,
+      "expects": 83,
+      "commands": [
+        "Inspect manuscript abbreviations and issues",
+        "Insert or update abbreviations glossary in active note",
+        "Generate abbreviations index for current folder"
+      ],
+      "cmd_count": 3,
+      "settings_count": 7,
+      "onload_ms": 123.1
     },
     {
       "id": "academic-citation-graph",
@@ -52,7 +77,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 135.4
+      "onload_ms": 2067.3
     },
     {
       "id": "academic-doi-enricher",
@@ -77,7 +102,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": 432.4
+      "onload_ms": 1933.4
     },
     {
       "id": "academic-zotero-note-tidy",
@@ -102,7 +127,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 8,
-      "onload_ms": 1889.8
+      "onload_ms": 1878.8
     },
     {
       "id": "attachment-dedup-cleaner",
@@ -126,7 +151,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": 424.6
+      "onload_ms": 171.7
     },
     {
       "id": "bases-csv-sync-bridge",
@@ -151,7 +176,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 1823
+      "onload_ms": 345.9
     },
     {
       "id": "bases-calendar-heatmap",
@@ -175,7 +200,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": 1887.8
+      "onload_ms": 1937.8
     },
     {
       "id": "bases-conditional-rules",
@@ -199,7 +224,32 @@
       ],
       "cmd_count": 2,
       "settings_count": 5,
-      "onload_ms": 31
+      "onload_ms": 65.8
+    },
+    {
+      "id": "bases-dependency-matrix",
+      "name": "Bases Dependency Matrix",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 19.6,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-dependency-matrix/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-dependency-matrix.png",
+      "desc": "Map upstream and downstream note dependencies across Bases project tables with cycle alerts.",
+      "score": 100,
+      "expects": 71,
+      "commands": [
+        "Open dependency matrix modal",
+        "Insert dependency matrix report into active note",
+        "Audit dependency cycles across vault"
+      ],
+      "cmd_count": 3,
+      "settings_count": 7,
+      "onload_ms": 2478.2
     },
     {
       "id": "bases-duplicate-finder",
@@ -223,7 +273,32 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": 1673
+      "onload_ms": 46.1
+    },
+    {
+      "id": "bases-formula-benchmarker",
+      "name": "Bases Formula Benchmarker",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 22.3,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-formula-benchmarker/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-formula-benchmarker.png",
+      "desc": "Profile filter expressions and formula complexity across Bases definitions on large vaults.",
+      "score": 100,
+      "expects": 76,
+      "commands": [
+        "Benchmark active Base or note",
+        "Benchmark all Bases across vault",
+        "Insert Bases benchmark report into active note"
+      ],
+      "cmd_count": 3,
+      "settings_count": 7,
+      "onload_ms": null
     },
     {
       "id": "bases-formula-inspector",
@@ -248,7 +323,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 5,
-      "onload_ms": 1652.1
+      "onload_ms": 2363.2
     },
     {
       "id": "bases-json-exporter",
@@ -273,7 +348,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 3,
-      "onload_ms": null
+      "onload_ms": 468.1
     },
     {
       "id": "bases-kanban-sync",
@@ -298,7 +373,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 5,
-      "onload_ms": null
+      "onload_ms": 1858.3
     },
     {
       "id": "bases-progress-bars",
@@ -322,7 +397,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": null
+      "onload_ms": 387.5
     },
     {
       "id": "bases-quick-capture-form",
@@ -347,7 +422,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": null
+      "onload_ms": 1944.4
     },
     {
       "id": "bases-relation-graph",
@@ -372,7 +447,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": null
+      "onload_ms": 2121.8
     },
     {
       "id": "bases-rollup-aggregator",
@@ -397,7 +472,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": null
+      "onload_ms": 129.4
     },
     {
       "id": "bases-schema-migrator",
@@ -422,7 +497,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": null
+      "onload_ms": 427.4
     },
     {
       "id": "bases-split-pivot",
@@ -446,7 +521,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": null
+      "onload_ms": 2243.1
     },
     {
       "id": "bases-template-seeder",
@@ -471,7 +546,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": null
+      "onload_ms": 2454.6
     },
     {
       "id": "bibtex-citekey-resolver",
@@ -496,7 +571,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 3,
-      "onload_ms": null
+      "onload_ms": 1731.1
     },
     {
       "id": "callout-style-gallery",
@@ -521,7 +596,32 @@
       ],
       "cmd_count": 3,
       "settings_count": 8,
-      "onload_ms": null
+      "onload_ms": 2841.6
+    },
+    {
+      "id": "canvas-diff-viewer",
+      "name": "Canvas Diff Viewer",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "canvas",
+      "kb": 20.9,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/canvas-diff-viewer/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/canvas-diff-viewer.png",
+      "desc": "Compare two JSON Canvas snapshots side by side and highlight added, moved, or removed cards.",
+      "score": 100,
+      "expects": 89,
+      "commands": [
+        "Compare two canvas snapshots",
+        "Save snapshot of active canvas",
+        "Export canvas diff report to Markdown"
+      ],
+      "cmd_count": 3,
+      "settings_count": 10,
+      "onload_ms": 41.1
     },
     {
       "id": "canvas-edge-auditor",
@@ -545,7 +645,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 2,
-      "onload_ms": null
+      "onload_ms": 2212.7
     },
     {
       "id": "canvas-mermaid-bridge",
@@ -842,6 +942,32 @@
       "onload_ms": null
     },
     {
+      "id": "markdown-footnote-inspector",
+      "name": "Markdown Footnote Inspector",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "hygiene",
+      "kb": 18.1,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/markdown-footnote-inspector/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/markdown-footnote-inspector.png",
+      "desc": "Audit broken, duplicate, or unused Markdown footnotes across folders with instant jump links.",
+      "score": 100,
+      "expects": 78,
+      "commands": [
+        "Inspect footnotes across folder",
+        "Inspect footnotes in active note",
+        "Insert missing footnote stubs in active note",
+        "Remove unused footnote definitions in active note"
+      ],
+      "cmd_count": 4,
+      "settings_count": 7,
+      "onload_ms": null
+    },
+    {
       "id": "markdown-table-formulas",
       "name": "Markdown Table Formulas",
       "version": "1.0.0",
@@ -1009,6 +1135,31 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
+      "onload_ms": null
+    },
+    {
+      "id": "vault-orphan-media-radar",
+      "name": "Vault Orphan Media Radar",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "hygiene",
+      "kb": 16.3,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/vault-orphan-media-radar/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/vault-orphan-media-radar.png",
+      "desc": "Detect unreferenced images, PDFs, and audio attachments across a vault with safe quarantine previews.",
+      "score": 100,
+      "expects": 69,
+      "commands": [
+        "Scan vault for orphan media",
+        "Open orphan media quarantine preview",
+        "Insert orphan media audit report"
+      ],
+      "cmd_count": 3,
+      "settings_count": 10,
       "onload_ms": null
     },
     {

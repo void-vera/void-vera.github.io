@@ -9,6 +9,7 @@
   <url><loc>https://voidvera.com/guides/json-canvas-systems/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://voidvera.com/guides/academic-bibtex-obsidian/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-milestone-roadmap/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://voidvera.com/plugins/academic-abbreviations-index/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://voidvera.com/plugins/academic-citation-graph/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://voidvera.com/plugins/academic-doi-enricher/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://voidvera.com/plugins/academic-zotero-note-tidy/</loc><lastmod>2026-12-29</lastmod></url>
@@ -16,7 +17,9 @@
   <url><loc>https://voidvera.com/plugins/bases-csv-sync-bridge/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-calendar-heatmap/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-conditional-rules/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://voidvera.com/plugins/bases-dependency-matrix/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-duplicate-finder/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://voidvera.com/plugins/bases-formula-benchmarker/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-formula-inspector/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-json-exporter/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-kanban-sync/</loc><lastmod>2026-12-29</lastmod></url>
@@ -29,6 +32,7 @@
   <url><loc>https://voidvera.com/plugins/bases-template-seeder/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bibtex-citekey-resolver/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://voidvera.com/plugins/callout-style-gallery/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://voidvera.com/plugins/canvas-diff-viewer/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://voidvera.com/plugins/canvas-edge-auditor/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://voidvera.com/plugins/canvas-mermaid-bridge/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://voidvera.com/plugins/canvas-outline-sync/</loc><lastmod>2026-12-29</lastmod></url>
@@ -42,6 +46,7 @@
   <url><loc>https://voidvera.com/plugins/frontmatter-schema-lint/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://voidvera.com/plugins/heading-hierarchy-linter/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://voidvera.com/plugins/vault-link-rot-guard/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://voidvera.com/plugins/markdown-footnote-inspector/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://voidvera.com/plugins/markdown-table-formulas/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://voidvera.com/plugins/pdf-annotation-harvester/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://voidvera.com/plugins/property-bulk-refactor/</loc><lastmod>2026-12-29</lastmod></url>
@@ -49,6 +54,7 @@
   <url><loc>https://voidvera.com/plugins/task-deadline-radar/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://voidvera.com/plugins/vault-diff-snapshots/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://voidvera.com/plugins/vault-frontmatter-presets/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://voidvera.com/plugins/vault-orphan-media-radar/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://voidvera.com/plugins/vault-tag-taxonomy/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://voidvera.com/plugins/yaml-alias-normalizer/</loc><lastmod>2026-12-29</lastmod></url>
 </urlset>
