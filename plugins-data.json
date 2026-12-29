@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-29T10:20:04+08:00",
-  "total": 49,
+  "updated_at": "2026-12-29T11:41:37+08:00",
+  "total": 50,
   "live_count": 1,
-  "avg_kb": 14.1,
+  "avg_kb": 14.8,
   "plugins": [
     {
       "id": "bases-milestone-roadmap",
@@ -27,7 +27,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 2225.3
+      "onload_ms": 819
     },
     {
       "id": "academic-abbreviations-index",
@@ -52,7 +52,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 123.1
+      "onload_ms": 62.5
     },
     {
       "id": "academic-citation-graph",
@@ -77,7 +77,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 2067.3
+      "onload_ms": 845.6
     },
     {
       "id": "academic-doi-enricher",
@@ -102,7 +102,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": 1933.4
+      "onload_ms": 988.1
     },
     {
       "id": "academic-zotero-note-tidy",
@@ -127,7 +127,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 8,
-      "onload_ms": 1878.8
+      "onload_ms": 1162.8
     },
     {
       "id": "attachment-dedup-cleaner",
@@ -151,7 +151,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": 171.7
+      "onload_ms": 839.2
     },
     {
       "id": "bases-csv-sync-bridge",
@@ -176,7 +176,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 345.9
+      "onload_ms": 950.5
     },
     {
       "id": "bases-calendar-heatmap",
@@ -200,7 +200,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": 1937.8
+      "onload_ms": 1061
     },
     {
       "id": "bases-conditional-rules",
@@ -224,7 +224,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 5,
-      "onload_ms": 65.8
+      "onload_ms": 813.1
     },
     {
       "id": "bases-dependency-matrix",
@@ -249,7 +249,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 2478.2
+      "onload_ms": 50.7
     },
     {
       "id": "bases-duplicate-finder",
@@ -273,7 +273,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": 46.1
+      "onload_ms": 923.1
     },
     {
       "id": "bases-formula-benchmarker",
@@ -298,7 +298,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": null
+      "onload_ms": 735.4
     },
     {
       "id": "bases-formula-inspector",
@@ -323,7 +323,32 @@
       ],
       "cmd_count": 3,
       "settings_count": 5,
-      "onload_ms": 2363.2
+      "onload_ms": 794
+    },
+    {
+      "id": "bases-gantt-timeline",
+      "name": "Bases Gantt Timeline",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 29.6,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-gantt-timeline/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-gantt-timeline.png",
+      "desc": "Build interactive Gantt timelines from Bases project dates with milestone alerts and Mermaid export.",
+      "score": 100,
+      "expects": 113,
+      "commands": [
+        "Open project Gantt timeline",
+        "Insert Mermaid Gantt schedule into active note",
+        "Audit overdue Bases timeline milestones"
+      ],
+      "cmd_count": 3,
+      "settings_count": 11,
+      "onload_ms": null
     },
     {
       "id": "bases-json-exporter",
@@ -348,7 +373,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 3,
-      "onload_ms": 468.1
+      "onload_ms": 755.5
     },
     {
       "id": "bases-kanban-sync",
@@ -373,7 +398,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 5,
-      "onload_ms": 1858.3
+      "onload_ms": 896.5
     },
     {
       "id": "bases-progress-bars",
@@ -397,7 +422,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": 387.5
+      "onload_ms": 710
     },
     {
       "id": "bases-quick-capture-form",
@@ -422,7 +447,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 1944.4
+      "onload_ms": 633.3
     },
     {
       "id": "bases-relation-graph",
@@ -447,7 +472,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": 2121.8
+      "onload_ms": 792.7
     },
     {
       "id": "bases-rollup-aggregator",
@@ -472,7 +497,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 129.4
+      "onload_ms": 803.2
     },
     {
       "id": "bases-schema-migrator",
@@ -497,7 +522,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 427.4
+      "onload_ms": 885.2
     },
     {
       "id": "bases-split-pivot",
@@ -521,7 +546,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": 2243.1
+      "onload_ms": 780.4
     },
     {
       "id": "bases-template-seeder",
@@ -546,7 +571,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 2454.6
+      "onload_ms": 840.8
     },
     {
       "id": "bibtex-citekey-resolver",
@@ -571,7 +596,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 3,
-      "onload_ms": 1731.1
+      "onload_ms": 213.9
     },
     {
       "id": "callout-style-gallery",
@@ -596,7 +621,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 8,
-      "onload_ms": 2841.6
+      "onload_ms": 1022.1
     },
     {
       "id": "canvas-diff-viewer",
@@ -621,7 +646,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 41.1
+      "onload_ms": 36.5
     },
     {
       "id": "canvas-edge-auditor",
@@ -645,7 +670,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 2,
-      "onload_ms": 2212.7
+      "onload_ms": 831
     },
     {
       "id": "canvas-mermaid-bridge",
@@ -670,7 +695,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": null
+      "onload_ms": 896
     },
     {
       "id": "canvas-outline-sync",
@@ -694,7 +719,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": null
+      "onload_ms": 17.8
     },
     {
       "id": "canvas-search-jump",
@@ -719,7 +744,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": null
+      "onload_ms": 825.8
     },
     {
       "id": "canvas-slide-presenter",
@@ -744,7 +769,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 8,
-      "onload_ms": null
+      "onload_ms": 356.6
     },
     {
       "id": "canvas-smart-align",
@@ -769,7 +794,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 3,
-      "onload_ms": null
+      "onload_ms": 740.8
     },
     {
       "id": "codeblock-fence-auditor",
@@ -793,7 +818,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 2,
-      "onload_ms": null
+      "onload_ms": 269.2
     },
     {
       "id": "daily-rollup-digest",
@@ -818,7 +843,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 3,
-      "onload_ms": null
+      "onload_ms": 862.8
     },
     {
       "id": "focus-reading-telemetry",
@@ -842,7 +867,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": null
+      "onload_ms": 889.4
     },
     {
       "id": "footnote-renumber-tidy",
@@ -866,7 +891,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 2,
-      "onload_ms": null
+      "onload_ms": 631
     },
     {
       "id": "frontmatter-schema-lint",
@@ -891,7 +916,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 4,
-      "onload_ms": null
+      "onload_ms": 956.9
     },
     {
       "id": "heading-hierarchy-linter",
@@ -899,7 +924,7 @@
       "version": "1.0.0",
       "minAppVersion": "1.6.0",
       "cat": "hygiene",
-      "kb": 6.9,
+      "kb": 27.1,
       "live": false,
       "status": "72h Queue",
       "url": "/plugins/heading-hierarchy-linter/",
@@ -907,15 +932,17 @@
       "release_url": "https://github.com/void-vera",
       "img": "assets/previews/heading-hierarchy-linter.png",
       "desc": "Lint Markdown heading levels, detect skipped hierarchy jumps, duplicate anchors, and multiple or missing H1 titles, and auto-fix skipped levels.",
-      "score": 90,
-      "expects": 30,
+      "score": 100,
+      "expects": 100,
       "commands": [
         "Lint headings in active note",
-        "Fix skipped heading levels"
+        "Fix skipped heading levels",
+        "Audit folder heading hierarchy",
+        "Audit vault heading hierarchy"
       ],
-      "cmd_count": 2,
-      "settings_count": 2,
-      "onload_ms": null
+      "cmd_count": 4,
+      "settings_count": 8,
+      "onload_ms": 960.5
     },
     {
       "id": "vault-link-rot-guard",
@@ -965,7 +992,7 @@
       ],
       "cmd_count": 4,
       "settings_count": 7,
-      "onload_ms": null
+      "onload_ms": 1512.2
     },
     {
       "id": "markdown-table-formulas",
@@ -989,7 +1016,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": null
+      "onload_ms": 915.1
     },
     {
       "id": "pdf-annotation-harvester",
@@ -1013,7 +1040,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 4,
-      "onload_ms": null
+      "onload_ms": 961
     },
     {
       "id": "property-bulk-refactor",
@@ -1037,7 +1064,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 6,
-      "onload_ms": null
+      "onload_ms": 786.3
     },
     {
       "id": "reading-queue-scheduler",
@@ -1062,7 +1089,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": null
+      "onload_ms": 1269.1
     },
     {
       "id": "task-deadline-radar",
