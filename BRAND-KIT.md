@@ -37,8 +37,9 @@ TOKEN                    HEX        USAGE
 ## 3. Typography Tokens
 
 ```text
-Primary stack:  -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Segoe UI", sans-serif
-Mono stack:     "SF Mono", "JetBrains Mono", ui-monospace, Menlo, monospace
+Display stack:  "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif
+Body stack:     "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif
+Mono stack:     "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace
 Display hero:   clamp(40px, 6vw, 68px), weight 700, line-height 1.04, tracking -0.04em
 Section H2:     clamp(28px, 3.6vw, 40px), weight 700, line-height 1.10, tracking -0.03em
 Card H3:        20px, weight 600, line-height 1.25, tracking -0.015em
