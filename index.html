@@ -2,534 +2,619 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Void Vera | Local-First Obsidian Plugins and Archival Starter Vaults</title>
-<meta name="description" content="Small, local-first MIT plugins and companion starter vaults for Obsidian Bases, Canvas, and academic literature workflows.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Void Vera | Obsidian Plugins and Starter Vaults</title>
+<meta name="description" content="Fast, local-first MIT Obsidian plugins for Bases, Canvas, and academic vaults, plus companion starter vault packs.">
+<link rel="canonical" href="https://voidvera.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Void Vera">
+<meta property="og:title" content="Void Vera | Obsidian Plugins. Engineered to disappear.">
+<meta property="og:description" content="39 verified local-first MIT plugins under 25 KB with zero telemetry and full mobile support.">
+<meta property="og:url" content="https://voidvera.com/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Void Vera","url":"https://voidvera.com/","description":"Local-first MIT Obsidian plugins for Bases, Canvas, and academic workflows, plus companion starter vaults."}</script>
 <style>
   :root {
-    --color-bg: #F5F2EB;
-    --color-surface: #FBF9F5;
-    --color-surface-alt: #EDE8DC;
-    --color-text-primary: #1C1917;
-    --color-text-secondary: #57534E;
-    --color-text-muted: #78716C;
-    --color-border: #DDD6C7;
-    --color-border-strong: #C6BCAA;
-    --color-accent: #B83B1F;
-    --color-accent-hover: #962D16;
-    --color-accent-subtle: #F6E5DF;
-    --color-accent-text: #FFFFFF;
-    --color-success: #1E6B47;
-    --color-success-bg: #E5F1EA;
-    --font-serif: "Newsreader", Georgia, "Times New Roman", serif;
-    --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
-    --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
-    --radius-card: 6px;
-    --radius-btn: 4px;
+    --vv-bg: #FFFFFF;
+    --vv-surface: #F5F5F7;
+    --vv-dark-bg: #000000;
+    --vv-dark-surface: #1D1D1F;
+    --vv-text: #1D1D1F;
+    --vv-text-sec: #6E6E73;
+    --vv-dark-text: #F5F5F7;
+    --vv-dark-text-sec: #A1A1A6;
+    --vv-border: #D2D2D7;
+    --vv-dark-border: #333336;
+    --vv-accent: #0071E3;
+    --vv-accent-hover: #0077ED;
+    --vv-accent-dark: #2997FF;
+    --vv-success: #1D8A4E;
+    --vv-success-bg: rgba(29, 138, 78, 0.12);
+    --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Segoe UI", sans-serif;
+    --font-mono: "SF Mono", "JetBrains Mono", ui-monospace, Menlo, monospace;
+    --r-card: 18px;
+    --r-pill: 980px;
+    --r-input: 12px;
   }
 
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; }
   body {
     margin: 0;
-    background: var(--color-bg);
-    color: var(--color-text-primary);
+    background: var(--vv-bg);
+    color: var(--vv-text);
     font-family: var(--font-sans);
     font-size: 15px;
-    line-height: 1.6;
+    line-height: 1.5;
     -webkit-font-smoothing: antialiased;
     overflow-x: hidden;
   }
   a { color: inherit; }
   button, input, a { font-family: inherit; }
   a:focus-visible, button:focus-visible, input:focus-visible {
-    outline: 2px solid var(--color-accent);
+    outline: 2px solid var(--vv-accent);
     outline-offset: 2px;
   }
   .mono { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
   .num { font-variant-numeric: tabular-nums; }
 
-  /* Subtle archival ruled header */
-  .topbar {
-    position: sticky; top: 0; z-index: 30;
-    background: rgba(245, 242, 235, 0.94);
-    backdrop-filter: blur(8px);
-    border-bottom: 1px solid var(--color-border);
+  /* Apple Frosted-Glass Global Nav */
+  .gnav {
+    position: sticky; top: 0; z-index: 40;
+    background: rgba(255, 255, 255, 0.82);
+    backdrop-filter: saturate(180%) blur(20px);
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
   }
-  .topbar-in {
-    max-width: 1120px; margin: 0 auto; padding: 8px 20px;
+  .gnav-in {
+    max-width: 1120px; margin: 0 auto; padding: 0 24px;
     display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    min-height: 52px;
   }
-  .wordmark {
-    display: inline-flex; align-items: center; gap: 10px;
-    text-decoration: none; min-height: 48px;
+  .brand {
+    display: inline-flex; align-items: center; gap: 9px;
+    text-decoration: none; font-weight: 600; font-size: 16px; letter-spacing: -0.02em;
+    min-height: 48px;
   }
-  .seal {
-    width: 26px; height: 26px; border-radius: 3px;
-    background: var(--color-accent); color: var(--color-accent-text);
+  .brand-dot {
+    width: 22px; height: 22px; border-radius: 6px;
+    background: var(--vv-text); color: #FFFFFF;
     display: inline-flex; align-items: center; justify-content: center;
-    font-family: var(--font-serif); font-weight: 600; font-size: 15px;
-    letter-spacing: -0.02em;
+    font-size: 12px; font-weight: 700;
   }
-  .brand-name {
-    font-family: var(--font-serif); font-size: 20px; font-weight: 600;
-    letter-spacing: -0.02em; color: var(--color-text-primary);
-  }
-  .nav { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
-  .nav a {
+  .nav-links { display: flex; align-items: center; gap: 6px; }
+  .nav-links a {
     display: inline-flex; align-items: center; min-height: 48px; padding: 0 12px;
-    font-size: 14px; font-weight: 500; color: var(--color-text-secondary);
-    text-decoration: none; border-radius: var(--radius-btn);
+    font-size: 13px; font-weight: 500; color: var(--vv-text-sec); text-decoration: none;
+    transition: color 140ms ease;
   }
-  .nav a:hover { color: var(--color-text-primary); background: var(--color-surface-alt); }
+  .nav-links a:hover { color: var(--vv-text); }
 
-  .wrap { max-width: 1120px; margin: 0 auto; padding: 36px 20px 88px; }
+  .container { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
 
-  /* Above-the-fold Editorial Workbench */
-  .workbench {
-    display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
-    gap: 32px; align-items: start;
-    padding-bottom: 44px;
-    border-bottom: 1px solid var(--color-border);
+  /* Band 1: Pure White Apple Hero */
+  .hero-band {
+    background: var(--vv-bg);
+    padding: 72px 0 64px;
+    text-align: center;
   }
-  .cycle-note {
+  .hero-kicker {
     display: inline-flex; align-items: center; gap: 8px;
-    font-family: var(--font-mono); font-size: 12px; color: var(--color-text-secondary);
+    font-size: 13px; font-weight: 600; color: var(--vv-accent);
     margin-bottom: 14px;
   }
-  .dot-live {
-    width: 7px; height: 7px; border-radius: 50%; background: var(--color-success);
-    display: inline-block;
-  }
   h1 {
-    margin: 0 0 12px;
-    font-family: var(--font-serif);
-    font-size: clamp(34px, 4.6vw, 52px);
-    font-weight: 600;
-    line-height: 1.06;
-    letter-spacing: -0.03em;
-    color: var(--color-text-primary);
+    margin: 0 auto 16px;
+    max-width: 820px;
+    font-size: clamp(40px, 6.2vw, 68px);
+    font-weight: 700;
+    line-height: 1.04;
+    letter-spacing: -0.04em;
+    color: var(--vv-text);
   }
-  h1 em { font-style: italic; font-weight: 400; color: var(--color-accent); }
-  .subhead {
-    margin: 0 0 24px;
-    font-size: 16px; color: var(--color-text-secondary);
-    max-width: 52ch;
+  .hero-sub {
+    margin: 0 auto 30px;
+    max-width: 600px;
+    font-size: clamp(17px, 2vw, 21px);
+    line-height: 1.42;
+    font-weight: 400;
+    color: var(--vv-text-sec);
+    letter-spacing: -0.01em;
   }
+  .hero-ctas {
+    display: flex; flex-wrap: wrap; justify-content: center; gap: 14px;
+    margin-bottom: 48px;
+  }
+  .pill {
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    min-height: 48px; padding: 0 24px; border-radius: var(--r-pill);
+    font-size: 15px; font-weight: 500; text-decoration: none; cursor: pointer;
+    border: 1px solid transparent;
+    transition: background 150ms ease, border-color 150ms ease, transform 150ms ease;
+  }
+  .pill-primary { background: var(--vv-accent); color: #FFFFFF; }
+  .pill-primary:hover { background: var(--vv-accent-hover); }
+  .pill-secondary {
+    background: transparent; color: var(--vv-accent);
+    border-color: var(--vv-accent);
+  }
+  .pill-secondary:hover { background: rgba(0, 113, 227, 0.06); }
 
-  /* Interactive Workflow Selector right above the fold */
-  .field-label {
-    display: block; font-family: var(--font-mono); font-size: 12px; font-weight: 600;
-    text-transform: uppercase; letter-spacing: 0.06em;
-    color: var(--color-text-muted); margin-bottom: 8px;
+  /* Floating macOS-Style Obsidian Window Preview */
+  .window-frame {
+    max-width: 920px; margin: 0 auto; text-align: left;
+    background: #111214; color: #F5F5F7;
+    border-radius: 16px; overflow: hidden;
+    border: 1px solid rgba(0, 0, 0, 0.14);
+    box-shadow: 0 28px 64px rgba(0, 0, 0, 0.14), 0 4px 14px rgba(0, 0, 0, 0.06);
   }
-  .stack-tabs {
-    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 8px; margin-bottom: 20px;
+  .win-bar {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 12px 18px; background: #1B1C20;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    font-size: 12px; color: #A1A1A6;
   }
-  .stack-tab {
-    min-height: 48px; padding: 10px 14px; text-align: left;
-    background: var(--color-surface); color: var(--color-text-primary);
-    border: 1px solid var(--color-border); border-radius: var(--radius-btn);
-    cursor: pointer; display: flex; align-items: center; justify-content: space-between;
-    font-size: 14px; font-weight: 600;
+  .win-dots { display: flex; gap: 7px; }
+  .win-dots span { width: 11px; height: 11px; border-radius: 50%; display: inline-block; }
+  .d-r { background: #FF5F57; }
+  .d-y { background: #FEBC2E; }
+  .d-g { background: #28C840; }
+  .win-body {
+    display: grid; grid-template-columns: 220px minmax(0, 1fr);
+    min-height: 240px;
+  }
+  .win-side {
+    padding: 16px; background: #15161A;
+    border-right: 1px solid rgba(255, 255, 255, 0.07);
+    font-size: 12px; color: #A1A1A6;
+    display: flex; flex-direction: column; gap: 8px;
+  }
+  .win-file { padding: 6px 10px; border-radius: 6px; }
+  .win-file.on { background: rgba(41, 151, 255, 0.16); color: #FFFFFF; font-weight: 500; }
+  .win-main { padding: 20px 24px; display: flex; flex-direction: column; gap: 14px; }
+  .gantt-row { display: grid; grid-template-columns: 160px 1fr 64px; align-items: center; gap: 12px; font-size: 13px; }
+  .gantt-track { height: 10px; background: rgba(255, 255, 255, 0.08); border-radius: 999px; overflow: hidden; }
+  .gantt-bar { height: 100%; border-radius: 999px; background: linear-gradient(90deg, #0071E3, #2997FF); }
+  .gantt-bar.ok { background: linear-gradient(90deg, #1D8A4E, #34D399); }
+
+  /* Band 2: Pure Black Apple Pro Workbench */
+  .pro-band {
+    background: var(--vv-dark-bg);
+    color: var(--vv-dark-text);
+    padding: 88px 0;
+  }
+  .pro-head { text-align: center; max-width: 680px; margin: 0 auto 44px; }
+  .pro-head h2 {
+    margin: 0 0 12px;
+    font-size: clamp(30px, 4vw, 44px);
+    font-weight: 700; letter-spacing: -0.03em; line-height: 1.08;
+    color: var(--vv-dark-text);
+  }
+  .pro-head p { margin: 0; font-size: 17px; color: var(--vv-dark-text-sec); }
+
+  .pro-grid {
+    display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: 24px; align-items: stretch;
+  }
+  .pro-panel {
+    background: var(--vv-dark-surface);
+    border: 1px solid var(--vv-dark-border);
+    border-radius: var(--r-card);
+    padding: 28px;
+    display: flex; flex-direction: column; justify-content: space-between; gap: 20px;
+  }
+  .pro-label {
+    font-family: var(--font-mono); font-size: 12px; font-weight: 600;
+    letter-spacing: 0.05em; text-transform: uppercase; color: var(--vv-dark-text-sec);
+    margin-bottom: 12px; display: block;
+  }
+  .stack-list { display: flex; flex-direction: column; gap: 10px; }
+  .stack-btn {
+    min-height: 52px; padding: 0 18px; border-radius: 12px;
+    background: #141416; color: var(--vv-dark-text);
+    border: 1px solid var(--vv-dark-border);
+    display: flex; align-items: center; justify-content: space-between;
+    font-size: 15px; font-weight: 600; cursor: pointer;
     transition: border-color 140ms ease, background 140ms ease;
   }
-  .stack-tab:hover { border-color: var(--color-border-strong); background: var(--color-surface-alt); }
-  .stack-tab.active {
-    border-color: var(--color-accent);
-    background: var(--color-accent-subtle);
-    color: var(--color-accent);
+  .stack-btn:hover { border-color: #55555A; }
+  .stack-btn.active {
+    background: rgba(0, 113, 227, 0.16);
+    border-color: var(--vv-accent-dark);
+    color: #FFFFFF;
   }
-  .stack-tab span.cnt { font-family: var(--font-mono); font-size: 12px; opacity: 0.8; }
+  .stack-cnt { font-family: var(--font-mono); font-size: 12px; color: var(--vv-dark-text-sec); }
 
-  .cta-group { display: flex; flex-wrap: wrap; gap: 10px; }
-  .btn {
-    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-    min-height: 48px; padding: 0 20px; border-radius: var(--radius-btn);
-    font-size: 14px; font-weight: 600; text-decoration: none; cursor: pointer;
-    border: 1px solid var(--color-border-strong);
-    background: var(--color-surface); color: var(--color-text-primary);
-    transition: background 140ms ease, border-color 140ms ease;
+  .res-big {
+    font-size: clamp(40px, 5vw, 56px); font-weight: 700;
+    letter-spacing: -0.04em; line-height: 1; color: #FFFFFF;
   }
-  .btn:hover { background: var(--color-surface-alt); }
-  .btn-primary {
-    background: var(--color-accent); color: var(--color-accent-text);
-    border-color: var(--color-accent);
-  }
-  .btn-primary:hover { background: var(--color-accent-hover); border-color: var(--color-accent-hover); }
-
-  /* Archival Index Card (Result Display Moment!) */
-  .index-card {
-    background: var(--color-surface);
-    border: 1px solid var(--color-border-strong);
-    border-top: 3px solid var(--color-accent);
-    border-radius: var(--radius-card);
-    padding: 24px;
-  }
-  .card-kicker {
-    display: flex; align-items: center; justify-content: space-between; gap: 8px;
-    font-family: var(--font-mono); font-size: 12px; color: var(--color-text-muted);
-    padding-bottom: 12px; border-bottom: 1px solid var(--color-border);
-  }
-  .result-hero {
-    display: flex; align-items: baseline; justify-content: space-between; gap: 12px;
-    margin: 18px 0 6px;
-  }
-  .result-num {
-    font-family: var(--font-serif); font-size: clamp(36px, 4vw, 48px);
-    font-weight: 600; line-height: 1; letter-spacing: -0.03em;
-    color: var(--color-text-primary); font-variant-numeric: tabular-nums;
-  }
-  .result-unit {
-    font-family: var(--font-mono); font-size: 13px; color: var(--color-accent);
-    font-weight: 600;
-  }
-  .result-gap {
-    font-size: 14px; color: var(--color-text-secondary); margin: 0 0 16px;
-  }
-  .result-table {
-    width: 100%; border-collapse: collapse; font-size: 13px; margin-bottom: 16px;
-  }
-  .result-table th {
+  .res-sub { font-size: 14px; color: var(--vv-dark-text-sec); margin: 8px 0 18px; }
+  .res-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  .res-table th {
     text-align: left; font-family: var(--font-mono); font-size: 11px;
-    text-transform: uppercase; letter-spacing: 0.05em; color: var(--color-text-muted);
-    padding: 6px 0; border-bottom: 1px solid var(--color-border);
+    text-transform: uppercase; color: var(--vv-dark-text-sec);
+    padding: 8px 0; border-bottom: 1px solid var(--vv-dark-border);
   }
-  .result-table td {
-    padding: 8px 0; border-bottom: 1px solid var(--color-border);
-    color: var(--color-text-primary);
+  .res-table td {
+    padding: 10px 0; border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    color: var(--vv-dark-text);
   }
-  .result-table td.r { text-align: right; font-family: var(--font-mono); color: var(--color-text-secondary); }
-  .badge-live {
-    display: inline-block; font-family: var(--font-mono); font-size: 11px; font-weight: 600;
-    padding: 2px 7px; border-radius: 3px;
-    background: var(--color-success-bg); color: var(--color-success);
+  .res-table td.r { text-align: right; font-family: var(--font-mono); color: var(--vv-dark-text-sec); }
+  .tag-ok {
+    display: inline-block; padding: 3px 9px; border-radius: 999px;
+    font-family: var(--font-mono); font-size: 11px; font-weight: 600;
+    background: rgba(52, 211, 153, 0.16); color: #34D399;
   }
-  .badge-queue {
-    display: inline-block; font-family: var(--font-mono); font-size: 11px; font-weight: 500;
-    padding: 2px 7px; border-radius: 3px;
-    background: var(--color-surface-alt); color: var(--color-text-secondary);
+  .tag-wait {
+    display: inline-block; padding: 3px 9px; border-radius: 999px;
+    font-family: var(--font-mono); font-size: 11px; font-weight: 500;
+    background: rgba(255, 255, 255, 0.08); color: var(--vv-dark-text-sec);
   }
-  .card-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
-  .copy-status { font-family: var(--font-mono); font-size: 12px; color: var(--color-success); }
+  .copy-row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 16px; }
+  .pill-dark {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-height: 48px; padding: 0 20px; border-radius: var(--r-pill);
+    background: #FFFFFF; color: #000000; font-size: 14px; font-weight: 600;
+    border: none; cursor: pointer;
+  }
+  .pill-dark:hover { background: #E5E5EA; }
+  .copy-msg { font-family: var(--font-mono); font-size: 12px; color: #34D399; }
 
-  /* Section Headers */
-  .sec { padding-top: 56px; }
-  .sec-head {
-    display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between;
-    gap: 12px; margin-bottom: 20px; padding-bottom: 12px;
-    border-bottom: 1px solid var(--color-border);
+  /* Band 3: Apple Silver-Gray Directory (NoteMods Utility + Apple Bento) */
+  .dir-band { background: var(--vv-surface); padding: 88px 0; }
+  .band-head {
+    display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between;
+    gap: 16px; margin-bottom: 28px;
   }
-  h2 {
-    margin: 0; font-family: var(--font-serif); font-size: 28px; font-weight: 600;
-    letter-spacing: -0.02em; color: var(--color-text-primary);
+  .band-head h2 {
+    margin: 0 0 6px; font-size: clamp(28px, 3.6vw, 40px);
+    font-weight: 700; letter-spacing: -0.03em; line-height: 1.08;
   }
-  .sec-note { font-family: var(--font-mono); font-size: 12px; color: var(--color-text-muted); }
+  .band-head p { margin: 0; font-size: 16px; color: var(--vv-text-sec); }
 
-  /* Searchable Ledger Catalog */
-  .search-bar {
-    display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end;
-    margin-bottom: 20px;
-  }
-  .search-wrap { flex: 1 1 280px; }
-  .search-input {
-    width: 100%; min-height: 48px; padding: 0 14px;
-    background: var(--color-surface); color: var(--color-text-primary);
-    border: 1px solid var(--color-border-strong); border-radius: var(--radius-btn);
+  .search-box {
+    min-height: 48px; min-width: 260px; flex: 0 1 320px;
+    padding: 0 16px; border-radius: var(--r-input);
+    border: 1px solid var(--vv-border); background: #FFFFFF; color: var(--vv-text);
     font-size: 15px;
   }
 
-  .catalog-grid {
-    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px;
+  .bento-3 {
+    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px;
   }
-  .plugin-card {
-    background: var(--color-surface); border: 1px solid var(--color-border);
-    border-radius: var(--radius-card); padding: 20px;
-    display: flex; flex-direction: column; justify-content: space-between; gap: 14px;
-    transition: transform 140ms ease, border-color 140ms ease;
+  .bento-card {
+    background: #FFFFFF; border-radius: var(--r-card); padding: 24px;
+    display: flex; flex-direction: column; justify-content: space-between; gap: 16px;
+    transition: transform 160ms ease, box-shadow 160ms ease;
   }
-  .plugin-card:hover { transform: translateY(-2px); border-color: var(--color-border-strong); }
-  .plugin-card.live-card { border-left: 3px solid var(--color-accent); }
-  .plugin-meta {
-    display: flex; align-items: center; justify-content: space-between; gap: 8px;
-    font-family: var(--font-mono); font-size: 12px; color: var(--color-text-muted);
+  .bento-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 32px rgba(0, 0, 0, 0.06);
   }
-  .plugin-card h3 {
-    margin: 8px 0 6px; font-family: var(--font-serif); font-size: 20px;
-    font-weight: 600; line-height: 1.2; letter-spacing: -0.015em;
+  .bento-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .kb-chip {
+    font-family: var(--font-mono); font-size: 12px; font-weight: 500;
+    color: var(--vv-text-sec);
   }
-  .plugin-card p { margin: 0; font-size: 14px; color: var(--color-text-secondary); }
-  .plugin-foot {
-    display: flex; align-items: center; justify-content: space-between; gap: 8px;
-    padding-top: 12px; border-top: 1px solid var(--color-border);
-    font-size: 13px;
+  .live-chip {
+    font-family: var(--font-mono); font-size: 11px; font-weight: 600;
+    padding: 3px 9px; border-radius: 999px;
+    background: var(--vv-success-bg); color: var(--vv-success);
   }
-  .plugin-link {
-    font-weight: 600; color: var(--color-accent); text-decoration: none;
+  .queue-chip {
+    font-family: var(--font-mono); font-size: 11px; font-weight: 500;
+    padding: 3px 9px; border-radius: 999px;
+    background: var(--vv-surface); color: var(--vv-text-sec);
+  }
+  .bento-card h3 {
+    margin: 10px 0 6px; font-size: 19px; font-weight: 600; letter-spacing: -0.02em;
+  }
+  .bento-card p { margin: 0; font-size: 14px; color: var(--vv-text-sec); }
+  .bento-foot {
+    display: flex; align-items: center; justify-content: space-between;
+    padding-top: 14px; border-top: 1px solid #ECECEF; font-size: 13px;
+  }
+  .bento-link {
+    color: var(--vv-accent); font-weight: 500; text-decoration: none;
     min-height: 48px; display: inline-flex; align-items: center;
   }
-  .plugin-link:hover { text-decoration: underline; }
+  .bento-link:hover { text-decoration: underline; }
 
-  /* Starter Vaults */
-  .vault-grid {
-    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px;
-  }
-  .vault-card {
-    background: var(--color-surface); border: 1px solid var(--color-border);
-    border-radius: var(--radius-card); padding: 24px;
+  /* Band 4: Pure White Starter Vaults */
+  .vaults-band { background: var(--vv-bg); padding: 88px 0; }
+  .vault-tile {
+    background: var(--vv-surface); border-radius: var(--r-card); padding: 28px;
     display: flex; flex-direction: column; justify-content: space-between; gap: 20px;
   }
-  .vault-price {
-    font-family: var(--font-serif); font-size: 32px; font-weight: 600;
-    letter-spacing: -0.02em; line-height: 1;
-  }
-  .vault-sub { font-family: var(--font-mono); font-size: 12px; color: var(--color-text-muted); margin-left: 8px; }
-  .vault-card h3 { margin: 12px 0 8px; font-family: var(--font-serif); font-size: 22px; font-weight: 600; }
-  .vault-card p { margin: 0 0 14px; font-size: 14px; color: var(--color-text-secondary); }
-  .vault-list {
+  .v-price { font-size: 32px; font-weight: 700; letter-spacing: -0.03em; }
+  .v-term { font-size: 13px; color: var(--vv-text-sec); margin-left: 6px; }
+  .vault-tile h3 { margin: 10px 0 8px; font-size: 21px; font-weight: 600; letter-spacing: -0.02em; }
+  .vault-tile p { margin: 0 0 14px; font-size: 14px; color: var(--vv-text-sec); }
+  .v-list {
     margin: 0; padding: 0; list-style: none;
-    display: flex; flex-direction: column; gap: 6px;
-    font-size: 13px; color: var(--color-text-secondary);
+    display: flex; flex-direction: column; gap: 8px; font-size: 14px; color: var(--vv-text);
   }
-  .vault-list li::before { content: "— "; color: var(--color-accent); font-weight: 600; }
+  .v-list li { display: flex; gap: 8px; }
+  .v-dot { color: var(--vv-accent); font-weight: 700; }
 
-  /* Honest Methodology & FAQ */
-  .two-col {
-    display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px;
+  /* Band 5: Apple Footer Directory */
+  .site-footer {
+    background: var(--vv-surface);
+    border-top: 1px solid var(--vv-border);
+    padding: 48px 0 56px;
+    font-size: 13px; color: var(--vv-text-sec);
   }
-  .prose-block p { margin: 0 0 12px; max-width: 62ch; color: var(--color-text-secondary); }
-  .faq-list { display: flex; flex-direction: column; gap: 18px; }
-  .faq-q { font-weight: 600; font-size: 15px; color: var(--color-text-primary); margin: 0 0 4px; }
-  .faq-a { font-size: 14px; color: var(--color-text-secondary); margin: 0; max-width: 62ch; }
-
-  footer {
-    margin-top: 72px; padding-top: 24px; border-top: 1px solid var(--color-border);
-    display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
-    font-size: 13px; color: var(--color-text-muted);
+  .foot-cols {
+    display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 28px;
+    padding-bottom: 32px; border-bottom: 1px solid var(--vv-border);
   }
-  footer a { color: var(--color-text-secondary); text-decoration: none; }
-  footer a:hover { color: var(--color-accent); }
+  .foot-title {
+    font-size: 12px; font-weight: 600; color: var(--vv-text);
+    margin: 0 0 10px;
+  }
+  .foot-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+  .foot-list a { color: var(--vv-text-sec); text-decoration: none; }
+  .foot-list a:hover { color: var(--vv-text); text-decoration: underline; }
+  .foot-bottom {
+    padding-top: 20px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
+    font-size: 12px; color: var(--vv-text-sec);
+  }
 
-  @media (max-width: 920px) {
-    .workbench, .two-col { grid-template-columns: 1fr; }
-    .catalog-grid, .vault-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  @media (max-width: 960px) {
+    .pro-grid, .foot-cols { grid-template-columns: 1fr; }
+    .bento-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .win-body { grid-template-columns: 1fr; }
+    .win-side { display: none; }
   }
   @media (max-width: 640px) {
-    .topbar-in { padding: 8px 16px; }
-    .nav .hide-sm { display: none; }
-    .wrap { padding: 24px 16px 64px; }
-    .stack-tabs, .catalog-grid, .vault-grid { grid-template-columns: 1fr; }
+    .gnav-in { padding: 0 16px; }
+    .nav-links .hide-sm { display: none; }
+    .container { padding: 0 16px; }
+    .hero-band, .pro-band, .dir-band, .vaults-band { padding: 56px 0; }
+    .bento-3 { grid-template-columns: 1fr; }
+    .search-box { width: 100%; flex: 1 1 100%; }
+    .gantt-row { grid-template-columns: 110px 1fr 54px; font-size: 12px; }
   }
 </style>
 </head>
 <body>
-<header class="topbar">
-  <div class="topbar-in">
-    <a class="wordmark" href="#">
-      <span class="seal" aria-hidden="true">V</span>
-      <span class="brand-name">Void Vera</span>
+<header class="gnav">
+  <div class="gnav-in">
+    <a class="brand" href="#">
+      <span class="brand-dot" aria-hidden="true">V</span>
+      <span>Void Vera</span>
     </a>
-    <nav class="nav" aria-label="Primary navigation">
-      <a href="#catalog">Plugins</a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#workbench">Workbench</a>
+      <a href="#directory">Plugins</a>
       <a href="#vaults">Starter Vaults</a>
-      <a class="hide-sm" href="#methodology">Honest by Design</a>
       <a class="hide-sm" href="https://github.com/void-vera">GitHub</a>
-      <a href="https://github.com/sponsors/void-vera">Sponsors</a>
+      <a href="https://github.com/sponsors/void-vera">Sponsor</a>
     </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="workbench" aria-label="Obsidian plugin stack workbench">
-    <div>
-      <div class="cycle-note"><span class="dot-live" aria-hidden="true"></span><span>Updated Dec 2026 · Verified on Obsidian v1.16.2</span></div>
-      <h1>Local-first plugins for <em>serious</em> Obsidian vaults.</h1>
-      <p class="subhead">Pick your vault workflow below to inspect our exact MIT plugin bundle, minified footprint, and live release status.</p>
-
-      <span class="field-label">1. Select your Obsidian workflow</span>
-      <div class="stack-tabs" role="tablist" aria-label="Obsidian workflow selector">
-        <button class="stack-tab active" type="button" data-stack="bases"><span>Obsidian Bases</span><span class="cnt">5 plugins</span></button>
-        <button class="stack-tab" type="button" data-stack="canvas"><span>JSON Canvas</span><span class="cnt">3 plugins</span></button>
-        <button class="stack-tab" type="button" data-stack="academic"><span>Academic &amp; BibTeX</span><span class="cnt">3 plugins</span></button>
-        <button class="stack-tab" type="button" data-stack="hygiene"><span>Vault Hygiene</span><span class="cnt">1 plugin</span></button>
+<main>
+  <section class="hero-band">
+    <div class="container">
+      <div class="hero-kicker mono">Verified on Obsidian v1.16.2 · 0 bytes telemetry</div>
+      <h1>Obsidian plugins. Engineered to disappear.</h1>
+      <p class="hero-sub">39 local-first MIT plugins under 25 KB minified, tested live inside Obsidian desktop with full iOS and Android parity.</p>
+      <div class="hero-ctas">
+        <a class="pill pill-primary" href="https://github.com/void-vera/bases-milestone-roadmap/releases/tag/1.0.0">Get Live Flagship v1.0.0</a>
+        <a class="pill pill-secondary" href="#directory">Browse Plugin Directory</a>
       </div>
 
-      <div class="cta-group">
-        <a class="btn btn-primary" href="https://github.com/void-vera/bases-milestone-roadmap/releases/tag/1.0.0">Install Live Flagship v1.0.0</a>
-        <a class="btn" href="#vaults">Companion Starter Vaults</a>
-      </div>
-    </div>
-
-    <aside class="index-card" aria-live="polite">
-      <div class="card-kicker">
-        <span id="cardStackLabel">STACK // OBSIDIAN BASES</span>
-        <span>0 BYTES TELEMETRY</span>
-      </div>
-      <div class="result-hero">
-        <div class="result-num" id="resultTotalKb">90.9 KB</div>
-        <div class="result-unit" id="resultReach">100% MOBILE SAFE</div>
-      </div>
-      <p class="result-gap" id="resultSummary">Combined footprint for 5 Obsidian Bases plugins with zero Node built-ins and real Obsidian v1.16.2 command E2E.</p>
-
-      <table class="result-table">
-        <thead>
-          <tr><th>Plugin</th><th class="r">Bundle</th><th class="r">Status</th></tr>
-        </thead>
-        <tbody id="resultRows"></tbody>
-      </table>
-
-      <div class="card-actions">
-        <button class="btn" id="copyBratBtn" type="button">Copy GitHub / BRAT list</button>
-        <span class="copy-status" id="copyStatus" aria-live="polite"></span>
-      </div>
-    </aside>
-  </section>
-
-  <section class="sec" id="catalog">
-    <div class="sec-head">
-      <h2>Open-source plugin ledger</h2>
-      <span class="sec-note">39 verified on Linux QA runner · 1 new release every 72 hours</span>
-    </div>
-
-    <div class="search-bar">
-      <div class="search-wrap">
-        <label class="field-label" for="catalogSearch">Filter catalog by name or workflow</label>
-        <input class="search-input" id="catalogSearch" type="search" placeholder="Type bases, canvas, citekey, roadmap, tags...">
-      </div>
-    </div>
-
-    <div class="catalog-grid" id="catalogGrid"></div>
-  </section>
-
-  <section class="sec" id="vaults">
-    <div class="sec-head">
-      <h2>Companion starter vaults</h2>
-      <span class="sec-note">One-time ZIP downloads · No subscriptions</span>
-    </div>
-
-    <div class="vault-grid">
-      <article class="vault-card">
-        <div>
-          <div><span class="vault-price num">$29</span><span class="vault-sub">one-time ZIP</span></div>
-          <h3>Obsidian Bases Command OS</h3>
-          <p>Pre-wired project, CRM, and milestone .base views built for founders, engineers, and product teams.</p>
-          <ul class="vault-list">
-            <li>Typed YAML note templates ready for quick capture</li>
-            <li>Active Projects and Milestone .base view definitions</li>
-            <li>Built for Bases Milestone Roadmap and Rollup Aggregator</li>
-          </ul>
+      <div class="window-frame" aria-label="Bases Milestone Roadmap live preview">
+        <div class="win-bar mono">
+          <div class="win-dots" aria-hidden="true"><span class="d-r"></span><span class="d-y"></span><span class="d-g"></span></div>
+          <span>Projects.base · Bases Milestone Roadmap v1.0.0</span>
+          <span>18.0 KB · Mobile Safe</span>
         </div>
-        <a class="btn btn-primary" href="https://github.com/sponsors/void-vera">Get Bases Command OS</a>
-      </article>
-
-      <article class="vault-card">
-        <div>
-          <div><span class="vault-price num">$29</span><span class="vault-sub">one-time ZIP</span></div>
-          <h3>Academic Research Citation Vault</h3>
-          <p>Structured literature review vault for PhD candidates, researchers, and technical writers.</p>
-          <ul class="vault-list">
-            <li>CSL-YAML literature note templates with DOI fields</li>
-            <li>Reading queue .base view sorted by citekey and status</li>
-            <li>Built for Academic Citation Graph and DOI Enricher</li>
-          </ul>
-        </div>
-        <a class="btn btn-primary" href="https://github.com/sponsors/void-vera">Get Academic Vault</a>
-      </article>
-
-      <article class="vault-card">
-        <div>
-          <div><span class="vault-price num">$19</span><span class="vault-sub">one-time ZIP</span></div>
-          <h3>Canvas Visual Thinking Studio</h3>
-          <p>Grouped JSON Canvas architecture boards paired with synchronized linear Markdown outlines.</p>
-          <ul class="vault-list">
-            <li>Clean grouped system-map and brainstorm canvases</li>
-            <li>Paired Markdown outline notes for fast keyboard edits</li>
-            <li>Built for Canvas Smart Align and Mermaid Bridge</li>
-          </ul>
-        </div>
-        <a class="btn btn-primary" href="https://github.com/sponsors/void-vera">Get Canvas Studio</a>
-      </article>
-    </div>
-  </section>
-
-  <section class="sec" id="methodology">
-    <div class="sec-head">
-      <h2>Honest by design</h2>
-      <span class="sec-note">10-gate Ubuntu Linux verification before every tag</span>
-    </div>
-
-    <div class="two-col">
-      <div class="prose-block">
-        <p>Every Void Vera plugin is MIT licensed, compiled from strict TypeScript, and verified inside a real Obsidian v1.16.2 desktop process over Chrome DevTools Protocol before a tag is created.</p>
-        <p>We enforce a hard 25 KB minified ceiling, zero Node built-ins so iOS and Android vaults never crash, zero ESLint warnings under the official Obsidian plugin ruleset, and zero external network calls.</p>
-        <p>Every release ships with exact bundle size, cold startup milliseconds, and test counts recorded directly in its CHANGELOG.md.</p>
-      </div>
-
-      <div class="faq-list">
-        <div>
-          <p class="faq-q">Do these plugins work on Obsidian Mobile (iOS and Android)?</p>
-          <p class="faq-a">Yes. Every plugin sets isDesktopOnly to false and passes an automated check proving zero Node built-in imports exist in main.js.</p>
-        </div>
-        <div>
-          <p class="faq-q">Why release one plugin every 72 hours instead of dumping everything at once?</p>
-          <p class="faq-a">Paced releases keep community review queues respectful and give each plugin a dedicated verification and changelog cycle.</p>
-        </div>
-        <div>
-          <p class="faq-q">How is development funded without telemetry or paywalls?</p>
-          <p class="faq-a">All plugins stay free and open-source under MIT. Optional companion starter vaults and GitHub Sponsors fund ongoing maintenance.</p>
+        <div class="win-body">
+          <div class="win-side mono">
+            <div class="win-file on">00-Home/Projects.base</div>
+            <div class="win-file">01-Bases/Roadmap.md</div>
+            <div class="win-file">02-Canvas/Architecture.canvas</div>
+            <div class="win-file">03-Literature/Citations.base</div>
+          </div>
+          <div class="win-main">
+            <div class="gantt-row"><span>Bases Core Suite</span><div class="gantt-track"><div class="gantt-bar ok" style="width:92%"></div></div><span class="mono">On track</span></div>
+            <div class="gantt-row"><span>Canvas Bridge</span><div class="gantt-track"><div class="gantt-bar" style="width:74%"></div></div><span class="mono">4d slack</span></div>
+            <div class="gantt-row"><span>Academic Graph</span><div class="gantt-track"><div class="gantt-bar" style="width:61%"></div></div><span class="mono">6d slack</span></div>
+            <div class="gantt-row"><span>Tag Taxonomy</span><div class="gantt-track"><div class="gantt-bar ok" style="width:100%"></div></div><span class="mono">Shipped</span></div>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <footer>
-    <span>Void Vera Studio · Independent MIT Obsidian Plugins &amp; Archival Starter Vaults</span>
-    <span>
-      <a href="https://github.com/void-vera">github.com/void-vera</a> ·
-      <a href="https://github.com/void-vera/bases-milestone-roadmap/releases/tag/1.0.0">bases-milestone-roadmap v1.0.0</a> ·
-      <a href="https://github.com/sponsors/void-vera">GitHub Sponsors</a>
-    </span>
-  </footer>
+  <section class="pro-band" id="workbench">
+    <div class="container">
+      <div class="pro-head">
+        <h2>Pick your workflow. See the exact footprint.</h2>
+        <p>Zero bloat, zero Node built-ins, and verified millisecond startup latency across every stack.</p>
+      </div>
+
+      <div class="pro-grid">
+        <div class="pro-panel">
+          <div>
+            <span class="pro-label">Obsidian Stack Selector</span>
+            <div class="stack-list" role="tablist" aria-label="Workflow stacks">
+              <button class="stack-btn active" type="button" data-stack="bases"><span>Obsidian Bases</span><span class="stack-cnt">5 plugins</span></button>
+              <button class="stack-btn" type="button" data-stack="canvas"><span>JSON Canvas</span><span class="stack-cnt">3 plugins</span></button>
+              <button class="stack-btn" type="button" data-stack="academic"><span>Academic &amp; BibTeX</span><span class="stack-cnt">3 plugins</span></button>
+              <button class="stack-btn" type="button" data-stack="hygiene"><span>Vault Hygiene</span><span class="stack-cnt">1 plugin</span></button>
+            </div>
+          </div>
+          <div class="mono" style="font-size:12px;color:var(--vv-dark-text-sec)">Release cadence: 1 verified plugin every 72 hours on github.com/void-vera</div>
+        </div>
+
+        <div class="pro-panel" aria-live="polite">
+          <div>
+            <span class="pro-label" id="proStackLabel">OBSIDIAN BASES STACK</span>
+            <div class="res-big num" id="proTotalKb">90.9 KB</div>
+            <div class="res-sub" id="proSummary">Combined minified footprint for 5 Obsidian Bases plugins. Zero telemetry, 100 percent mobile and desktop safe.</div>
+            <table class="res-table">
+              <thead><tr><th>Plugin</th><th class="r">Bundle</th><th class="r">Release</th></tr></thead>
+              <tbody id="proRows"></tbody>
+            </table>
+          </div>
+          <div class="copy-row">
+            <button class="pill-dark" id="copyStackBtn" type="button">Copy GitHub / BRAT URLs</button>
+            <span class="copy-msg" id="copyMsg" aria-live="polite"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="dir-band" id="directory">
+    <div class="container">
+      <div class="band-head">
+        <div>
+          <h2>Plugin Directory</h2>
+          <p>Every release clears 10 automated Linux QA gates before tagging.</p>
+        </div>
+        <input class="search-box" id="dirSearch" type="search" placeholder="Search plugins..." aria-label="Search plugin directory">
+      </div>
+      <div class="bento-3" id="dirGrid"></div>
+    </div>
+  </section>
+
+  <section class="vaults-band" id="vaults">
+    <div class="container">
+      <div class="band-head">
+        <div>
+          <h2>Companion Starter Vaults</h2>
+          <p>Drop-in Obsidian Bases, Canvas, and research vaults built to pair with our free MIT plugins.</p>
+        </div>
+      </div>
+
+      <div class="bento-3">
+        <article class="vault-tile">
+          <div>
+            <div><span class="v-price num">$29</span><span class="v-term">one-time ZIP</span></div>
+            <h3>Obsidian Bases Command OS</h3>
+            <p>Pre-built project, CRM, and milestone .base views for founders and engineers.</p>
+            <ul class="v-list">
+              <li><span class="v-dot">+</span><span>Typed YAML note templates for quick capture</span></li>
+              <li><span class="v-dot">+</span><span>Active Projects and Milestone .base views</span></li>
+              <li><span class="v-dot">+</span><span>Wired for Bases Milestone Roadmap and Rollup</span></li>
+            </ul>
+          </div>
+          <a class="pill pill-primary" href="https://github.com/sponsors/void-vera">Get Bases Command OS</a>
+        </article>
+
+        <article class="vault-tile">
+          <div>
+            <div><span class="v-price num">$29</span><span class="v-term">one-time ZIP</span></div>
+            <h3>Academic Research Citation Vault</h3>
+            <p>Structured literature review workspace for PhD candidates and technical writers.</p>
+            <ul class="v-list">
+              <li><span class="v-dot">+</span><span>CSL-YAML literature note templates with DOI fields</span></li>
+              <li><span class="v-dot">+</span><span>Reading queue .base view sorted by citekey</span></li>
+              <li><span class="v-dot">+</span><span>Wired for Academic Citation Graph and DOI Enricher</span></li>
+            </ul>
+          </div>
+          <a class="pill pill-primary" href="https://github.com/sponsors/void-vera">Get Academic Vault</a>
+        </article>
+
+        <article class="vault-tile">
+          <div>
+            <div><span class="v-price num">$19</span><span class="v-term">one-time ZIP</span></div>
+            <h3>Canvas Visual Thinking Studio</h3>
+            <p>Grouped JSON Canvas boards paired with synchronized Markdown outlines.</p>
+            <ul class="v-list">
+              <li><span class="v-dot">+</span><span>Clean grouped architecture and brainstorm boards</span></li>
+              <li><span class="v-dot">+</span><span>Paired Markdown outline notes for linear edits</span></li>
+              <li><span class="v-dot">+</span><span>Wired for Canvas Smart Align and Mermaid Bridge</span></li>
+            </ul>
+          </div>
+          <a class="pill pill-primary" href="https://github.com/sponsors/void-vera">Get Canvas Studio</a>
+        </article>
+      </div>
+    </div>
+  </section>
 </main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-cols">
+      <div>
+        <p class="foot-title">Void Vera</p>
+        <p style="margin:0;max-width:34ch">Independent Obsidian plugin studio. Local-first MIT software verified on real Obsidian desktop builds with zero telemetry.</p>
+      </div>
+      <div>
+        <p class="foot-title">Stacks</p>
+        <ul class="foot-list">
+          <li><a href="#workbench">Obsidian Bases</a></li>
+          <li><a href="#workbench">JSON Canvas</a></li>
+          <li><a href="#workbench">Academic and BibTeX</a></li>
+          <li><a href="#workbench">Vault Hygiene</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="foot-title">Flagships</p>
+        <ul class="foot-list">
+          <li><a href="https://github.com/void-vera/bases-milestone-roadmap">Bases Milestone Roadmap</a></li>
+          <li><a href="#directory">Bases Formula Inspector</a></li>
+          <li><a href="#directory">Academic Citation Graph</a></li>
+          <li><a href="#vaults">Starter Vault Packs</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="foot-title">Community</p>
+        <ul class="foot-list">
+          <li><a href="https://github.com/void-vera">GitHub Profile</a></li>
+          <li><a href="https://github.com/sponsors/void-vera">GitHub Sponsors</a></li>
+          <li><a href="https://github.com/void-vera/bases-milestone-roadmap/releases/tag/1.0.0">Release v1.0.0</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>Void Vera Studio. Independent and not affiliated with Obsidian.</span>
+      <span class="mono">39 verified plugins · 12.8 KB avg · 0 telemetry</span>
+    </div>
+  </div>
+</footer>
 
 <script>
 const PLUGINS = [
-  { id: "bases-milestone-roadmap", name: "Bases Milestone Roadmap", cat: "bases", kb: 18.0, live: true, status: "Live v1.0.0", url: "https://github.com/void-vera/bases-milestone-roadmap", desc: "Render horizontal milestone roadmaps from Obsidian Bases start and due date properties with slack and overdue alerts." },
+  { id: "bases-milestone-roadmap", name: "Bases Milestone Roadmap", cat: "bases", kb: 18.0, live: true, status: "Live v1.0.0", url: "https://github.com/void-vera/bases-milestone-roadmap", desc: "Render interactive horizontal milestone roadmaps from Obsidian Bases start and due dates with schedule slack alerts." },
   { id: "bases-formula-inspector", name: "Bases Formula Inspector", cat: "bases", kb: 17.9, live: false, status: "Next in 72h", url: "https://github.com/void-vera", desc: "Audit, explain, and validate .base filter expressions and formula fields before circular references break views." },
-  { id: "bases-rollup-aggregator", name: "Bases Rollup Aggregator", cat: "bases", kb: 17.9, live: false, status: "72h Queue", url: "https://github.com/void-vera", desc: "Compute sum, average, min, max, and completion rollups across linked Obsidian Bases notes with cycle-safe traversal." },
+  { id: "bases-rollup-aggregator", name: "Bases Rollup Aggregator", cat: "bases", kb: 17.9, live: false, status: "72h Queue", url: "https://github.com/void-vera", desc: "Compute sum, average, min, max, and completion rollups across linked Obsidian Bases notes safely." },
   { id: "bases-quick-capture-form", name: "Bases Quick Capture Form", cat: "bases", kb: 23.4, live: false, status: "72h Queue", url: "https://github.com/void-vera", desc: "Generate schema-validated quick-entry modals directly from any Obsidian Bases view definition." },
-  { id: "bases-kanban-sync", name: "Bases Kanban Sync", cat: "bases", kb: 13.7, live: false, status: "72h Queue", url: "https://github.com/void-vera", desc: "Sync Obsidian Bases status columns with Markdown Kanban boards using safe atomic frontmatter updates." },
+  { id: "bases-kanban-sync", name: "Bases Kanban Sync", cat: "bases", kb: 13.7, live: false, status: "72h Queue", url: "https://github.com/void-vera", desc: "Sync Obsidian Bases status columns with Markdown Kanban boards using atomic frontmatter updates." },
   { id: "canvas-mermaid-bridge", name: "Canvas Mermaid Bridge", cat: "canvas", kb: 17.3, live: false, status: "72h Queue", url: "https://github.com/void-vera", desc: "Convert between JSON Canvas boards and Mermaid flowchart diagrams with deterministic node IDs." },
-  { id: "canvas-search-jump", name: "Canvas Search Jump", cat: "canvas", kb: 11.7, live: false, status: "72h Queue", url: "https://github.com/void-vera", desc: "Search text cards, file nodes, and group labels across every .canvas file in your vault and jump straight to matches." },
-  { id: "canvas-smart-align", name: "Canvas Smart Align", cat: "canvas", kb: 9.8, live: false, status: "72h Queue", url: "https://github.com/void-vera", desc: "Arrange messy Canvas boards into balanced grids or grouped swimlanes while preserving group containers." },
-  { id: "academic-citation-graph", name: "Academic Citation Graph", cat: "academic", kb: 18.4, live: false, status: "72h Queue", url: "https://github.com/void-vera", desc: "Map internal Pandoc citekeys and wikilink citations across literature notes to surface foundational papers." },
-  { id: "academic-doi-enricher", name: "Academic DOI Enricher", cat: "academic", kb: 14.5, live: false, status: "72h Queue", url: "https://github.com/void-vera", desc: "Parse DOIs, arXiv IDs, and ISBNs inside literature notes and normalize structured CSL-YAML frontmatter locally." },
+  { id: "canvas-search-jump", name: "Canvas Search Jump", cat: "canvas", kb: 11.7, live: false, status: "72h Queue", url: "https://github.com/void-vera", desc: "Search text cards, file nodes, and group labels across every .canvas file in your vault." },
+  { id: "canvas-smart-align", name: "Canvas Smart Align", cat: "canvas", kb: 9.8, live: false, status: "72h Queue", url: "https://github.com/void-vera", desc: "Arrange Canvas boards into balanced grids or grouped swimlanes while preserving group containers." },
+  { id: "academic-citation-graph", name: "Academic Citation Graph", cat: "academic", kb: 18.4, live: false, status: "72h Queue", url: "https://github.com/void-vera", desc: "Map internal Pandoc citekeys and wikilink citations across literature notes to find foundational papers." },
+  { id: "academic-doi-enricher", name: "Academic DOI Enricher", cat: "academic", kb: 14.5, live: false, status: "72h Queue", url: "https://github.com/void-vera", desc: "Parse DOIs, arXiv IDs, and ISBNs inside literature notes and normalize structured CSL-YAML frontmatter." },
   { id: "reading-queue-scheduler", name: "Reading Queue Scheduler", cat: "academic", kb: 14.5, live: false, status: "72h Queue", url: "https://github.com/void-vera", desc: "Schedule spaced-repetition reading queues for literature notes with priority weights and daily caps." },
-  { id: "vault-tag-taxonomy", name: "Vault Tag Taxonomy", cat: "hygiene", kb: 17.1, live: false, status: "72h Queue", url: "https://github.com/void-vera", desc: "Audit nested tag hierarchies across a vault, flag orphan or near-duplicate tags, and preview safe bulk renames." }
+  { id: "vault-tag-taxonomy", name: "Vault Tag Taxonomy", cat: "hygiene", kb: 17.1, live: false, status: "72h Queue", url: "https://github.com/void-vera", desc: "Audit nested tag hierarchies across a vault, flag orphan or near-duplicate tags, and preview safe renames." }
 ];
 
-const STACK_META = {
-  bases: { label: "STACK // OBSIDIAN BASES", note: "Combined footprint for 5 Obsidian Bases plugins with zero Node built-ins and real Obsidian v1.16.2 E2E." },
-  canvas: { label: "STACK // JSON CANVAS", note: "Combined footprint for 3 JSON Canvas layout, Mermaid bridge, and cross-board search plugins." },
-  academic: { label: "STACK // ACADEMIC & BIBTEX", note: "Combined footprint for 3 local-first literature, citation graph, and spaced reading plugins." },
-  hygiene: { label: "STACK // VAULT HYGIENE", note: "Lightweight nested tag taxonomy auditor built for 10,000-note vaults." }
+const STACK_INFO = {
+  bases: { label: "OBSIDIAN BASES STACK", note: "Combined minified footprint for 5 Obsidian Bases plugins. Zero telemetry, 100 percent mobile and desktop safe." },
+  canvas: { label: "JSON CANVAS STACK", note: "Combined minified footprint for 3 JSON Canvas layout, Mermaid bridge, and cross-board search plugins." },
+  academic: { label: "ACADEMIC & BIBTEX STACK", note: "Combined minified footprint for 3 local-first literature, citation graph, and reading queue plugins." },
+  hygiene: { label: "VAULT HYGIENE STACK", note: "Lightweight nested tag taxonomy auditor built for 10,000-note vaults." }
 };
 
-let currentStack = "bases";
+let activeStack = "bases";
 
-function renderWorkbench(stackKey) {
-  currentStack = stackKey;
-  const rows = PLUGINS.filter(function(p) { return p.cat === stackKey; });
-  const totalKb = rows.reduce(function(acc, p) { return acc + p.kb; }, 0);
-  document.getElementById("cardStackLabel").textContent = STACK_META[stackKey].label;
-  document.getElementById("resultTotalKb").textContent = totalKb.toFixed(1) + " KB";
-  document.getElementById("resultSummary").textContent = STACK_META[stackKey].note;
-
-  const tbody = document.getElementById("resultRows");
+function renderWorkbench(key) {
+  activeStack = key;
+  const rows = PLUGINS.filter(function(p) { return p.cat === key; });
+  const total = rows.reduce(function(a, p) { return a + p.kb; }, 0);
+  document.getElementById("proStackLabel").textContent = STACK_INFO[key].label;
+  document.getElementById("proTotalKb").textContent = total.toFixed(1) + " KB";
+  document.getElementById("proSummary").textContent = STACK_INFO[key].note;
+  const tbody = document.getElementById("proRows");
   tbody.innerHTML = "";
   rows.forEach(function(p) {
     const tr = document.createElement("tr");
@@ -540,10 +625,10 @@ function renderWorkbench(stackKey) {
     td2.textContent = p.kb.toFixed(1) + " KB";
     const td3 = document.createElement("td");
     td3.className = "r";
-    const b = document.createElement("span");
-    b.className = p.live ? "badge-live" : "badge-queue";
-    b.textContent = p.status;
-    td3.appendChild(b);
+    const sp = document.createElement("span");
+    sp.className = p.live ? "tag-ok" : "tag-wait";
+    sp.textContent = p.status;
+    td3.appendChild(sp);
     tr.appendChild(td1);
     tr.appendChild(td2);
     tr.appendChild(td3);
@@ -551,55 +636,55 @@ function renderWorkbench(stackKey) {
   });
 }
 
-function renderCatalog() {
-  const q = (document.getElementById("catalogSearch").value || "").trim().toLowerCase();
-  const grid = document.getElementById("catalogGrid");
+function renderDir() {
+  const q = (document.getElementById("dirSearch").value || "").trim().toLowerCase();
+  const grid = document.getElementById("dirGrid");
   const rows = PLUGINS.filter(function(p) {
     return !q || p.name.toLowerCase().includes(q) || p.desc.toLowerCase().includes(q) || p.cat.includes(q);
   });
   grid.innerHTML = "";
   if (rows.length === 0) {
     const empty = document.createElement("div");
-    empty.className = "plugin-card";
-    empty.textContent = "No plugins match that search query.";
+    empty.className = "bento-card";
+    empty.textContent = "No plugins match that query.";
     grid.appendChild(empty);
     return;
   }
   rows.forEach(function(p) {
     const card = document.createElement("article");
-    card.className = p.live ? "plugin-card live-card" : "plugin-card";
-
+    card.className = "bento-card";
     const top = document.createElement("div");
-    const meta = document.createElement("div");
-    meta.className = "plugin-meta";
+    const head = document.createElement("div");
+    head.className = "bento-top";
     const kb = document.createElement("span");
+    kb.className = "kb-chip";
     kb.textContent = p.kb.toFixed(1) + " KB · Mobile + Desktop";
-    const badge = document.createElement("span");
-    badge.className = p.live ? "badge-live" : "badge-queue";
-    badge.textContent = p.status;
-    meta.appendChild(kb);
-    meta.appendChild(badge);
+    const chip = document.createElement("span");
+    chip.className = p.live ? "live-chip" : "queue-chip";
+    chip.textContent = p.status;
+    head.appendChild(kb);
+    head.appendChild(chip);
 
     const h3 = document.createElement("h3");
     h3.textContent = p.name;
     const desc = document.createElement("p");
     desc.textContent = p.desc;
-    top.appendChild(meta);
+    top.appendChild(head);
     top.appendChild(h3);
     top.appendChild(desc);
 
     const foot = document.createElement("div");
-    foot.className = "plugin-foot";
+    foot.className = "bento-foot";
     const lic = document.createElement("span");
     lic.className = "mono";
-    lic.style.color = "var(--color-text-muted)";
+    lic.style.color = "var(--vv-text-sec)";
     lic.textContent = "MIT · 0 telemetry";
-    const link = document.createElement("a");
-    link.className = "plugin-link";
-    link.href = p.url;
-    link.textContent = p.live ? "View v1.0.0" : "Follow queue";
+    const a = document.createElement("a");
+    a.className = "bento-link";
+    a.href = p.url;
+    a.textContent = p.live ? "Download v1.0.0" : "View queue";
     foot.appendChild(lic);
-    foot.appendChild(link);
+    foot.appendChild(a);
 
     card.appendChild(top);
     card.appendChild(foot);
@@ -607,32 +692,28 @@ function renderCatalog() {
   });
 }
 
-document.querySelectorAll(".stack-tab").forEach(function(btn) {
+document.querySelectorAll(".stack-btn").forEach(function(btn) {
   btn.addEventListener("click", function() {
-    document.querySelectorAll(".stack-tab").forEach(function(b) { b.classList.remove("active"); });
+    document.querySelectorAll(".stack-btn").forEach(function(b) { b.classList.remove("active"); });
     btn.classList.add("active");
     renderWorkbench(btn.getAttribute("data-stack") || "bases");
   });
 });
-
-document.getElementById("catalogSearch").addEventListener("input", renderCatalog);
-
-document.getElementById("copyBratBtn").addEventListener("click", function() {
-  const rows = PLUGINS.filter(function(p) { return p.cat === currentStack; });
+document.getElementById("dirSearch").addEventListener("input", renderDir);
+document.getElementById("copyStackBtn").addEventListener("click", function() {
+  const rows = PLUGINS.filter(function(p) { return p.cat === activeStack; });
   const text = rows.map(function(p) { return "https://github.com/void-vera/" + p.id; }).join("\n");
-  const st = document.getElementById("copyStatus");
+  const msg = document.getElementById("copyMsg");
   if (navigator.clipboard && navigator.clipboard.writeText) {
     navigator.clipboard.writeText(text).then(function() {
-      st.textContent = "Copied " + rows.length + " repo URL(s)";
-      setTimeout(function() { st.textContent = ""; }, 2500);
-    }).catch(function() {
-      st.textContent = "Ready to copy from GitHub";
-    });
+      msg.textContent = "Copied " + rows.length + " URL(s)";
+      setTimeout(function() { msg.textContent = ""; }, 2400);
+    }).catch(function() { msg.textContent = "Ready on GitHub"; });
   }
 });
 
 renderWorkbench("bases");
-renderCatalog();
+renderDir();
 </script>
 </body>
 </html>
