@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T19:35:50+08:00",
+  "updated_at": "2026-12-29T21:32:26+08:00",
   "total": 61,
   "live_count": 1,
   "avg_kb": 18.7,
@@ -27,7 +27,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 459.3
+      "onload_ms": 395.7
     },
     {
       "id": "academic-abbreviations-index",
@@ -52,7 +52,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 576.6
+      "onload_ms": 8.3
     },
     {
       "id": "academic-citation-graph",
@@ -77,7 +77,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 175.6
+      "onload_ms": 9.6
     },
     {
       "id": "academic-doi-enricher",
@@ -102,7 +102,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": 211.4
+      "onload_ms": 49.7
     },
     {
       "id": "academic-literature-matrix",
@@ -127,7 +127,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 1026
+      "onload_ms": 8.3
     },
     {
       "id": "academic-manuscript-linter",
@@ -152,7 +152,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 17,
-      "onload_ms": 258.8
+      "onload_ms": 23.3
     },
     {
       "id": "academic-zotero-note-tidy",
@@ -177,7 +177,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 8,
-      "onload_ms": 3083.3
+      "onload_ms": 1997.2
     },
     {
       "id": "attachment-dedup-cleaner",
@@ -201,7 +201,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": 690.9
+      "onload_ms": 81.5
     },
     {
       "id": "bases-book-tracker",
@@ -226,7 +226,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 216.6
+      "onload_ms": 90.4
     },
     {
       "id": "bases-crm-pipeline",
@@ -251,7 +251,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 780.9
+      "onload_ms": 77.8
     },
     {
       "id": "bases-csv-sync-bridge",
@@ -276,7 +276,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 2059.6
+      "onload_ms": 77.5
     },
     {
       "id": "bases-calendar-heatmap",
@@ -302,7 +302,7 @@
       ],
       "cmd_count": 4,
       "settings_count": 8,
-      "onload_ms": 784.8
+      "onload_ms": 85.3
     },
     {
       "id": "bases-conditional-rules",
@@ -326,7 +326,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 5,
-      "onload_ms": 642.1
+      "onload_ms": 574.7
     },
     {
       "id": "bases-dependency-matrix",
@@ -351,7 +351,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 1704.4
+      "onload_ms": 1059.9
     },
     {
       "id": "bases-duplicate-finder",
@@ -376,7 +376,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 1775.9
+      "onload_ms": 78.5
     },
     {
       "id": "bases-formula-benchmarker",
@@ -401,7 +401,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 637.9
+      "onload_ms": 291.3
     },
     {
       "id": "bases-formula-inspector",
@@ -426,7 +426,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 5,
-      "onload_ms": 750.5
+      "onload_ms": 632.2
     },
     {
       "id": "bases-gantt-timeline",
@@ -451,7 +451,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 2664.4
+      "onload_ms": 594.6
     },
     {
       "id": "bases-habit-streaks",
@@ -476,7 +476,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 984.3
+      "onload_ms": 97.7
     },
     {
       "id": "bases-invoice-ledger",
@@ -501,7 +501,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 2022
+      "onload_ms": 75.4
     },
     {
       "id": "bases-json-exporter",
@@ -522,11 +522,14 @@
       "commands": [
         "Export folder properties as JSON",
         "Export folder properties as NDJSON",
-        "Export folder properties as CSV"
+        "Export folder properties as CSV",
+        "Export inferred JSON schema",
+        "Open interactive JSON export preview",
+        "Copy folder properties as JSON"
       ],
       "cmd_count": 3,
       "settings_count": 3,
-      "onload_ms": 1787.3
+      "onload_ms": 99.7
     },
     {
       "id": "bases-kanban-sync",
@@ -551,7 +554,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 5,
-      "onload_ms": 697.2
+      "onload_ms": 566.7
     },
     {
       "id": "bases-meeting-actions",
@@ -576,7 +579,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 1720.7
+      "onload_ms": 620.7
     },
     {
       "id": "bases-okr-tracker",
@@ -601,7 +604,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 797.3
+      "onload_ms": 95.7
     },
     {
       "id": "bases-progress-bars",
@@ -621,11 +624,13 @@
       "expects": 52,
       "commands": [
         "Refresh progress bars in active view",
-        "Insert progress bar summary"
+        "Insert progress bar summary",
+        "Insert progress rollup into active note",
+        "Open progress dashboard"
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": 2471.1
+      "onload_ms": 81
     },
     {
       "id": "bases-quick-capture-form",
@@ -650,7 +655,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 909.4
+      "onload_ms": 573.8
     },
     {
       "id": "bases-relation-graph",
@@ -675,7 +680,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": 2417.6
+      "onload_ms": 678.1
     },
     {
       "id": "bases-rollup-aggregator",
@@ -700,7 +705,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 729.3
+      "onload_ms": 428.4
     },
     {
       "id": "bases-schema-migrator",
@@ -725,7 +730,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 1847.6
+      "onload_ms": 250.9
     },
     {
       "id": "bases-split-pivot",
@@ -749,7 +754,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": 1854.8
+      "onload_ms": 456.5
     },
     {
       "id": "bases-sprint-velocity",
@@ -774,7 +779,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 732.1
+      "onload_ms": 84.3
     },
     {
       "id": "bases-template-seeder",
@@ -799,7 +804,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 764.1
+      "onload_ms": 96.8
     },
     {
       "id": "bibtex-citekey-resolver",
@@ -824,7 +829,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 3,
-      "onload_ms": 1770.8
+      "onload_ms": 94.6
     },
     {
       "id": "callout-style-gallery",
@@ -849,7 +854,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 8,
-      "onload_ms": 2223.4
+      "onload_ms": 600
     },
     {
       "id": "canvas-diff-viewer",
@@ -874,7 +879,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 384.6
+      "onload_ms": 201.9
     },
     {
       "id": "canvas-edge-auditor",
@@ -898,7 +903,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 2,
-      "onload_ms": 542.2
+      "onload_ms": 196.9
     },
     {
       "id": "canvas-mermaid-bridge",
@@ -923,7 +928,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": 501.7
+      "onload_ms": 92.6
     },
     {
       "id": "canvas-mindmap-export",
@@ -948,7 +953,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 1660.4
+      "onload_ms": 1034.7
     },
     {
       "id": "canvas-outline-sync",
@@ -972,7 +977,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": 378.7
+      "onload_ms": 198.8
     },
     {
       "id": "canvas-presentation-notes",
@@ -997,7 +1002,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 633.8
+      "onload_ms": 98.1
     },
     {
       "id": "canvas-search-jump",
@@ -1022,7 +1027,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": 636.3
+      "onload_ms": 108.9
     },
     {
       "id": "canvas-slide-presenter",
@@ -1047,7 +1052,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 8,
-      "onload_ms": 378.7
+      "onload_ms": 948.2
     },
     {
       "id": "canvas-smart-align",
@@ -1072,7 +1077,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 3,
-      "onload_ms": 556.6
+      "onload_ms": 119.8
     },
     {
       "id": "codeblock-fence-auditor",
@@ -1097,7 +1102,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": null
+      "onload_ms": 416
     },
     {
       "id": "daily-rollup-digest",
@@ -1122,7 +1127,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 3,
-      "onload_ms": null
+      "onload_ms": 744.5
     },
     {
       "id": "focus-reading-telemetry",
@@ -1146,7 +1151,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": null
+      "onload_ms": 16815.7
     },
     {
       "id": "footnote-renumber-tidy",
@@ -1171,7 +1176,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": null
+      "onload_ms": 325.9
     },
     {
       "id": "frontmatter-schema-lint",
@@ -1196,7 +1201,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 4,
-      "onload_ms": null
+      "onload_ms": 16591.9
     },
     {
       "id": "heading-hierarchy-linter",
@@ -1222,7 +1227,7 @@
       ],
       "cmd_count": 4,
       "settings_count": 8,
-      "onload_ms": null
+      "onload_ms": 6499
     },
     {
       "id": "vault-link-rot-guard",
@@ -1246,7 +1251,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": null
+      "onload_ms": 233.3
     },
     {
       "id": "markdown-footnote-inspector",
@@ -1272,7 +1277,7 @@
       ],
       "cmd_count": 4,
       "settings_count": 7,
-      "onload_ms": null
+      "onload_ms": 7101.5
     },
     {
       "id": "markdown-table-formulas",
@@ -1296,7 +1301,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": null
+      "onload_ms": 643.2
     },
     {
       "id": "pdf-annotation-harvester",
@@ -1320,7 +1325,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 4,
-      "onload_ms": null
+      "onload_ms": 7094.1
     },
     {
       "id": "property-bulk-refactor",
@@ -1344,7 +1349,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 6,
-      "onload_ms": null
+      "onload_ms": 660.6
     },
     {
       "id": "reading-queue-scheduler",
@@ -1369,7 +1374,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": null
+      "onload_ms": 7075.6
     },
     {
       "id": "task-deadline-radar",
@@ -1393,7 +1398,7 @@
       ],
       "cmd_count": 2,
       "settings_count": 3,
-      "onload_ms": null
+      "onload_ms": 14385.3
     },
     {
       "id": "vault-diff-snapshots",
@@ -1418,7 +1423,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 8,
-      "onload_ms": null
+      "onload_ms": 1261
     },
     {
       "id": "vault-frontmatter-presets",
@@ -1443,7 +1448,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": null
+      "onload_ms": 1265.7
     },
     {
       "id": "vault-orphan-media-radar",
@@ -1468,7 +1473,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 850.5
     },
     {
       "id": "vault-tag-taxonomy",
