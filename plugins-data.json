@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-30T08:23:38+08:00",
-  "total": 200,
+  "updated_at": "2026-12-30T09:08:35+08:00",
+  "total": 230,
   "live_count": 1,
-  "avg_kb": 25.5,
+  "avg_kb": 25.7,
   "plugins": [
     {
       "id": "bases-milestone-roadmap",
@@ -27,7 +27,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 493.3
+      "onload_ms": 252
     },
     {
       "id": "academic-abbreviations-index",
@@ -52,7 +52,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 5.8
+      "onload_ms": 9.5
     },
     {
       "id": "academic-abstract-scorer",
@@ -77,7 +77,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 29.9
     },
     {
       "id": "academic-citation-graph",
@@ -102,7 +102,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 6.7
+      "onload_ms": 21.8
     },
     {
       "id": "academic-citation-style-lint",
@@ -127,7 +127,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": null
+      "onload_ms": 26.4
     },
     {
       "id": "academic-claim-evidence-map",
@@ -152,7 +152,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": null
+      "onload_ms": 16.3
     },
     {
       "id": "academic-coauthor-tracker",
@@ -177,7 +177,32 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": null
+      "onload_ms": 14
+    },
+    {
+      "id": "academic-code-repro",
+      "name": "Academic Code Repro",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "academic",
+      "kb": 23.0,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/academic-code-repro/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/academic-code-repro.png",
+      "desc": "Audits computational paper reproducibility checklists for pinned seeds, container digests, dataset DOIs, and hardware specs.",
+      "score": 100,
+      "expects": 184,
+      "commands": [
+        "Open reproducibility checklist audit modal",
+        "Write reproducibility appendix report",
+        "Export reproducibility CSV and base catalog"
+      ],
+      "cmd_count": 3,
+      "settings_count": 10,
+      "onload_ms": 15.7
     },
     {
       "id": "academic-conference-tracker",
@@ -202,7 +227,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 122.4
+      "onload_ms": 41.1
     },
     {
       "id": "academic-doi-enricher",
@@ -227,7 +252,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": 5.8
+      "onload_ms": 43.8
     },
     {
       "id": "academic-dataset-card",
@@ -252,7 +277,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 24.2
+      "onload_ms": 30.8
     },
     {
       "id": "academic-equation-index",
@@ -277,7 +302,32 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 8.3
+      "onload_ms": 25.7
+    },
+    {
+      "id": "academic-ethics-checklist",
+      "name": "Academic Ethics Checklist",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "academic",
+      "kb": 29.9,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/academic-ethics-checklist/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/academic-ethics-checklist.png",
+      "desc": "Audits human-subjects IRB approvals, consent forms, anonymization, and data retention across academic study notes offline.",
+      "score": 100,
+      "expects": 192,
+      "commands": [
+        "Open ethics compliance modal",
+        "Update IRB compliance dossier note",
+        "Export ethics register to Bases and CSV"
+      ],
+      "cmd_count": 3,
+      "settings_count": 15,
+      "onload_ms": 46.9
     },
     {
       "id": "academic-experiment-tracker",
@@ -302,7 +352,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 17,
-      "onload_ms": 9.4
+      "onload_ms": 22.8
     },
     {
       "id": "academic-figure-index",
@@ -327,7 +377,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 16.3
+      "onload_ms": 26.9
     },
     {
       "id": "academic-footnote-checker",
@@ -352,7 +402,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": null
+      "onload_ms": 21.4
     },
     {
       "id": "academic-glossary-builder",
@@ -377,7 +427,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 16,
-      "onload_ms": 16.6
+      "onload_ms": 21.2
     },
     {
       "id": "academic-grant-budget",
@@ -402,7 +452,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 37.1
+      "onload_ms": 25
     },
     {
       "id": "academic-journal-fit-matrix",
@@ -427,7 +477,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 19,
-      "onload_ms": null
+      "onload_ms": 24.7
     },
     {
       "id": "academic-lab-notebook",
@@ -452,7 +502,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 37
+      "onload_ms": 28
     },
     {
       "id": "academic-literature-matrix",
@@ -477,7 +527,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 25.3
+      "onload_ms": 22
     },
     {
       "id": "academic-manuscript-linter",
@@ -502,7 +552,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 17,
-      "onload_ms": 16
+      "onload_ms": 32.4
     },
     {
       "id": "academic-pdf-outline-sync",
@@ -527,7 +577,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 26.3
     },
     {
       "id": "academic-prisma-screening",
@@ -552,7 +602,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 21.5
     },
     {
       "id": "academic-peer-review-kit",
@@ -577,7 +627,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 4189.1
+      "onload_ms": 26.4
     },
     {
       "id": "academic-peer-review-log",
@@ -602,7 +652,57 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 1475.8
+      "onload_ms": 19.6
+    },
+    {
+      "id": "academic-poster-planner",
+      "name": "Academic Poster Planner",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "academic",
+      "kb": 23.3,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/academic-poster-planner/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/academic-poster-planner.png",
+      "desc": "Plans A0 and 48x36 conference poster layouts, section word-density budgets, figure ratios, and QR link audits offline.",
+      "score": 100,
+      "expects": 153,
+      "commands": [
+        "Open layout planner",
+        "Write outline report",
+        "Export sections CSV"
+      ],
+      "cmd_count": 3,
+      "settings_count": 12,
+      "onload_ms": 19.6
+    },
+    {
+      "id": "academic-protocol-diff",
+      "name": "Academic Protocol Diff",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "academic",
+      "kb": 29.7,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/academic-protocol-diff/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/academic-protocol-diff.png",
+      "desc": "Audits scientific preregistration and clinical protocol versions across vault notes, flagging unapproved endpoint shifts, sample-size drops, and alpha relaxations.",
+      "score": 100,
+      "expects": 174,
+      "commands": [
+        "Audit protocol deviations across vault",
+        "Export Markdown deviation log",
+        "Export protocol base YAML and CSV register"
+      ],
+      "cmd_count": 3,
+      "settings_count": 12,
+      "onload_ms": 20.1
     },
     {
       "id": "academic-reading-matrix",
@@ -627,7 +727,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 1947.4
+      "onload_ms": 28.4
     },
     {
       "id": "academic-rebuttal-tracker",
@@ -652,7 +752,32 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 383.2
+      "onload_ms": 21
+    },
+    {
+      "id": "academic-review-matrix",
+      "name": "Academic Review Matrix",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "academic",
+      "kb": 24.6,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/academic-review-matrix/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/academic-review-matrix.png",
+      "desc": "Synthesizes literature review concept matrices across papers, methods, datasets, and findings to expose research gaps offline.",
+      "score": 100,
+      "expects": 171,
+      "commands": [
+        "Open concept matrix modal",
+        "Update review matrix synthesis note",
+        "Export review matrix to Bases and CSV"
+      ],
+      "cmd_count": 3,
+      "settings_count": 15,
+      "onload_ms": 28.5
     },
     {
       "id": "academic-syllabus-builder",
@@ -677,7 +802,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 1935.5
+      "onload_ms": 26
     },
     {
       "id": "academic-table-latex-export",
@@ -702,7 +827,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 18,
-      "onload_ms": null
+      "onload_ms": 26.4
     },
     {
       "id": "academic-thesis-outline",
@@ -727,7 +852,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 526.4
+      "onload_ms": 23.5
     },
     {
       "id": "academic-zotero-audit",
@@ -752,7 +877,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": null
+      "onload_ms": 28.3
     },
     {
       "id": "academic-zotero-note-tidy",
@@ -777,7 +902,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 8,
-      "onload_ms": 1458.7
+      "onload_ms": 21.3
     },
     {
       "id": "attachment-dedup-cleaner",
@@ -802,7 +927,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 653.7
+      "onload_ms": 28.4
     },
     {
       "id": "bases-adr-ledger",
@@ -827,7 +952,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 346
+      "onload_ms": 15.5
     },
     {
       "id": "bases-api-changelog",
@@ -852,7 +977,32 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 684.2
+      "onload_ms": 27.1
+    },
+    {
+      "id": "bases-api-deprecation",
+      "name": "Bases API Deprecation",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 29.3,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-api-deprecation/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-api-deprecation.png",
+      "desc": "Tracks API deprecations, sunset dates, overdue violations, unnotified traffic, and migration readiness with Markdown calendars, Bases YAML, and CSV exports.",
+      "score": 100,
+      "expects": 186,
+      "commands": [
+        "Open API deprecation dashboard",
+        "Write API sunset calendar report",
+        "Export API deprecation Base and CSV"
+      ],
+      "cmd_count": 3,
+      "settings_count": 10,
+      "onload_ms": 28.4
     },
     {
       "id": "bases-agency-capacity",
@@ -877,7 +1027,32 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 23.7
+    },
+    {
+      "id": "bases-architecture-radar",
+      "name": "Bases Architecture Radar",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 23.4,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-architecture-radar/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-architecture-radar.png",
+      "desc": "Maintains a ThoughtWorks-style Technology Radar across Adopt, Trial, Assess, and Hold rings with ring-movement history.",
+      "score": 100,
+      "expects": 160,
+      "commands": [
+        "Open architecture technology radar",
+        "Sync technology radar report and base",
+        "Audit stale and EOL radar blips"
+      ],
+      "cmd_count": 3,
+      "settings_count": 13,
+      "onload_ms": 25.9
     },
     {
       "id": "bases-asset-inventory",
@@ -902,7 +1077,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 1517.2
+      "onload_ms": 15.3
     },
     {
       "id": "bases-backlink-rollup",
@@ -927,7 +1102,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 19,
-      "onload_ms": 1416.9
+      "onload_ms": 16.4
     },
     {
       "id": "bases-board-pack",
@@ -952,7 +1127,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": null
+      "onload_ms": 26.8
     },
     {
       "id": "bases-book-pipeline",
@@ -977,7 +1152,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 1614.7
+      "onload_ms": 30.6
     },
     {
       "id": "bases-book-tracker",
@@ -1002,7 +1177,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 640.2
+      "onload_ms": 30.6
     },
     {
       "id": "bases-budget-tracker",
@@ -1027,7 +1202,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 683.1
+      "onload_ms": 26.2
     },
     {
       "id": "bases-bug-triage",
@@ -1052,7 +1227,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 2460.1
+      "onload_ms": 16.4
     },
     {
       "id": "bases-crm-deal-room",
@@ -1077,7 +1252,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 3652.5
+      "onload_ms": 142.9
     },
     {
       "id": "bases-crm-pipeline",
@@ -1102,7 +1277,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 2622.5
+      "onload_ms": 172.1
     },
     {
       "id": "bases-csv-sync-bridge",
@@ -1127,7 +1302,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 1897.8
+      "onload_ms": 216.4
     },
     {
       "id": "bases-calendar-heatmap",
@@ -1153,7 +1328,32 @@
       ],
       "cmd_count": 4,
       "settings_count": 8,
-      "onload_ms": 2288.8
+      "onload_ms": 62.9
+    },
+    {
+      "id": "bases-capacity-planner",
+      "name": "Bases Capacity Planner",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 29.8,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-capacity-planner/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-capacity-planner.png",
+      "desc": "Plans engineering and agency sprint or quarter resource capacity with utilization, overallocation alerts, bench cost, and team balance.",
+      "score": 100,
+      "expects": 204,
+      "commands": [
+        "Open capacity planner modal",
+        "Write capacity matrix report",
+        "Export capacity planner CSV and base view"
+      ],
+      "cmd_count": 3,
+      "settings_count": 14,
+      "onload_ms": 41.2
     },
     {
       "id": "bases-cashflow-forecast",
@@ -1178,7 +1378,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 281.4
+      "onload_ms": 43.1
     },
     {
       "id": "bases-changelog-builder",
@@ -1203,7 +1403,32 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 2681.6
+      "onload_ms": 39.5
+    },
+    {
+      "id": "bases-changelog-diff",
+      "name": "Bases Changelog Diff",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 24.6,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-changelog-diff/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-changelog-diff.png",
+      "desc": "Compares software release changelogs across semver tags, highlights breaking changes, and generates customer upgrade guides.",
+      "score": 100,
+      "expects": 148,
+      "commands": [
+        "Generate customer upgrade guide",
+        "Open changelog diff comparator",
+        "Export release diff CSV and base view"
+      ],
+      "cmd_count": 3,
+      "settings_count": 13,
+      "onload_ms": 41
     },
     {
       "id": "bases-chemical-inventory",
@@ -1228,7 +1453,32 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": null
+      "onload_ms": 79.5
+    },
+    {
+      "id": "bases-churn-reasons",
+      "name": "Bases Churn Reasons",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 29.5,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-churn-reasons/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-churn-reasons.png",
+      "desc": "Analyzes SaaS customer churn root causes, Pareto ARR loss, competitor trends, and win-back pipelines from Bases.",
+      "score": 100,
+      "expects": 187,
+      "commands": [
+        "Compile churn postmortem report",
+        "Open churn reasons summary modal",
+        "Export churn CSV and Bases view"
+      ],
+      "cmd_count": 3,
+      "settings_count": 10,
+      "onload_ms": 57.9
     },
     {
       "id": "bases-churn-tracker",
@@ -1253,7 +1503,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 141
+      "onload_ms": 59.1
     },
     {
       "id": "bases-client-onboarding",
@@ -1278,7 +1528,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 628.4
+      "onload_ms": 58
     },
     {
       "id": "bases-client-retainers",
@@ -1303,7 +1553,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": 186.7
+      "onload_ms": 78.1
     },
     {
       "id": "bases-clinical-trials",
@@ -1328,7 +1578,57 @@
       ],
       "cmd_count": 3,
       "settings_count": 16,
-      "onload_ms": null
+      "onload_ms": 89.7
+    },
+    {
+      "id": "bases-cloud-finops",
+      "name": "Bases Cloud FinOps",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 29.9,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-cloud-finops/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-cloud-finops.png",
+      "desc": "Tracks cloud service spend, budget variance, month-over-month anomalies, idle waste, and unit economics across Bases.",
+      "score": 100,
+      "expects": 191,
+      "commands": [
+        "Open cloud FinOps dashboard",
+        "Write cloud FinOps executive brief",
+        "Export cloud FinOps CSV and base view"
+      ],
+      "cmd_count": 3,
+      "settings_count": 11,
+      "onload_ms": 197.6
+    },
+    {
+      "id": "bases-cohort-retention",
+      "name": "Bases Cohort Retention",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 29.8,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-cohort-retention/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-cohort-retention.png",
+      "desc": "Computes SaaS cohort retention triangles, NRR and GRR metrics, and churn inflection alerts from Bases notes.",
+      "score": 100,
+      "expects": 184,
+      "commands": [
+        "Open cohort retention analyzer",
+        "Write cohort retention report",
+        "Export cohort retention CSV and base view"
+      ],
+      "cmd_count": 3,
+      "settings_count": 13,
+      "onload_ms": 105
     },
     {
       "id": "bases-compliance-audit",
@@ -1353,7 +1653,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 278.8
     },
     {
       "id": "bases-conditional-rules",
@@ -1379,7 +1679,7 @@
       ],
       "cmd_count": 4,
       "settings_count": 15,
-      "onload_ms": 599.7
+      "onload_ms": 279.4
     },
     {
       "id": "bases-content-calendar",
@@ -1404,7 +1704,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 2365.7
+      "onload_ms": 202.3
     },
     {
       "id": "bases-contract-renewals",
@@ -1429,7 +1729,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 2705.9
+      "onload_ms": 77.2
     },
     {
       "id": "bases-customer-health",
@@ -1454,7 +1754,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 18,
-      "onload_ms": null
+      "onload_ms": 205.5
     },
     {
       "id": "bases-dataview-migrator",
@@ -1479,7 +1779,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 1402.1
+      "onload_ms": 211.7
     },
     {
       "id": "bases-date-math-helper",
@@ -1504,7 +1804,32 @@
       ],
       "cmd_count": 3,
       "settings_count": 16,
-      "onload_ms": 442.4
+      "onload_ms": 243.6
+    },
+    {
+      "id": "bases-deal-velocity",
+      "name": "Bases Deal Velocity",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 21.7,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-deal-velocity/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-deal-velocity.png",
+      "desc": "Calculates B2B sales velocity, win rate, average contract value, sales cycle length, and rep quota attainment from Bases.",
+      "score": 100,
+      "expects": 173,
+      "commands": [
+        "Compile deal velocity report",
+        "Open deal velocity summary modal",
+        "Export deal velocity CSV and Bases view"
+      ],
+      "cmd_count": 3,
+      "settings_count": 9,
+      "onload_ms": 124.9
     },
     {
       "id": "bases-decision-log",
@@ -1529,7 +1854,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 507
+      "onload_ms": 216.7
     },
     {
       "id": "bases-dependency-matrix",
@@ -1554,7 +1879,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 1665.7
+      "onload_ms": 231.1
     },
     {
       "id": "bases-duplicate-finder",
@@ -1579,7 +1904,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 2003.4
+      "onload_ms": 225.1
     },
     {
       "id": "bases-duplicate-guard",
@@ -1604,7 +1929,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 400.3
+      "onload_ms": 99.7
     },
     {
       "id": "bases-equipment-calib",
@@ -1629,7 +1954,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 200.7
     },
     {
       "id": "bases-ethics-irb-tracker",
@@ -1654,7 +1979,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 256.5
     },
     {
       "id": "bases-event-planner",
@@ -1679,7 +2004,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 495.5
+      "onload_ms": 228.5
     },
     {
       "id": "bases-expense-splitter",
@@ -1704,7 +2029,32 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 559.8
+      "onload_ms": 229.5
+    },
+    {
+      "id": "bases-feature-flags",
+      "name": "Bases Feature Flags",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 23.8,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-feature-flags/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-feature-flags.png",
+      "desc": "Audits feature flag lifecycles, stale 100-percent flags, cleanup due dates, rollout percentages, and kill-switch owners in Bases.",
+      "score": 100,
+      "expects": 133,
+      "commands": [
+        "Audit feature flags and update report",
+        "Open feature flag audit summary",
+        "Export feature flag CSV and Bases registry"
+      ],
+      "cmd_count": 3,
+      "settings_count": 12,
+      "onload_ms": 254.6
     },
     {
       "id": "bases-feature-prioritizer",
@@ -1729,7 +2079,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 533.9
+      "onload_ms": 267.3
     },
     {
       "id": "bases-filter-presets",
@@ -1754,7 +2104,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 1517.9
+      "onload_ms": 188.2
     },
     {
       "id": "bases-formula-benchmarker",
@@ -1779,7 +2129,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 1810.4
+      "onload_ms": 263.3
     },
     {
       "id": "bases-formula-inspector",
@@ -1804,7 +2154,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 5,
-      "onload_ms": 1876.3
+      "onload_ms": 237.4
     },
     {
       "id": "bases-formula-linter",
@@ -1829,7 +2179,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 2025
+      "onload_ms": 289.6
     },
     {
       "id": "bases-fundraising-crm",
@@ -1854,7 +2204,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": null
+      "onload_ms": 265.1
     },
     {
       "id": "bases-gantt-timeline",
@@ -1879,7 +2229,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 441.2
+      "onload_ms": 209.2
     },
     {
       "id": "bases-grant-tracker",
@@ -1904,7 +2254,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 516.6
+      "onload_ms": 233.8
     },
     {
       "id": "bases-habit-streaks",
@@ -1929,7 +2279,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 2596.6
+      "onload_ms": 262.6
     },
     {
       "id": "bases-hiring-pipeline",
@@ -1954,7 +2304,32 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 2463.5
+      "onload_ms": 244.1
+    },
+    {
+      "id": "bases-hiring-scorecard",
+      "name": "Bases Hiring Scorecard",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 29.7,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-hiring-scorecard/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-hiring-scorecard.png",
+      "desc": "Scores structured interview rubrics, flags interviewer disagreement and stalled stages, computes funnel pass-through rates, and exports debrief reports.",
+      "score": 100,
+      "expects": 162,
+      "commands": [
+        "Open hiring scorecard calibration modal",
+        "Write hiring debrief scorecard report",
+        "Export hiring scorecard CSV and base view"
+      ],
+      "cmd_count": 3,
+      "settings_count": 16,
+      "onload_ms": 236
     },
     {
       "id": "bases-ip-license-ledger",
@@ -1979,7 +2354,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": null
+      "onload_ms": 195.1
     },
     {
       "id": "bases-incident-postmortem",
@@ -2004,7 +2379,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 2531.2
+      "onload_ms": 247
     },
     {
       "id": "bases-inline-property-sync",
@@ -2029,7 +2404,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 4715.4
+      "onload_ms": 237.4
     },
     {
       "id": "bases-inventory-ledger",
@@ -2054,7 +2429,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 299.6
+      "onload_ms": 248.8
     },
     {
       "id": "bases-invoice-aging",
@@ -2079,7 +2454,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 332
+      "onload_ms": 216.2
     },
     {
       "id": "bases-invoice-ledger",
@@ -2104,7 +2479,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 495.1
+      "onload_ms": 195.4
     },
     {
       "id": "bases-json-exporter",
@@ -2132,7 +2507,7 @@
       ],
       "cmd_count": 6,
       "settings_count": 10,
-      "onload_ms": 271.9
+      "onload_ms": 228.3
     },
     {
       "id": "bases-kpi-scorecard",
@@ -2157,7 +2532,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 241.5
+      "onload_ms": 250.6
     },
     {
       "id": "bases-kanban-sync",
@@ -2182,7 +2557,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 5,
-      "onload_ms": 2522
+      "onload_ms": 271.4
     },
     {
       "id": "bases-learning-roadmap",
@@ -2207,7 +2582,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 2785.9
+      "onload_ms": 202.5
     },
     {
       "id": "bases-lease-tracker",
@@ -2232,7 +2607,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": null
+      "onload_ms": 216.5
     },
     {
       "id": "bases-markdown-sync",
@@ -2257,7 +2632,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 2301.3
+      "onload_ms": 201
     },
     {
       "id": "bases-meal-planner",
@@ -2282,7 +2657,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 436.7
+      "onload_ms": 235.7
     },
     {
       "id": "bases-meeting-actions",
@@ -2307,7 +2682,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 1608.1
+      "onload_ms": 194.7
     },
     {
       "id": "bases-nda-register",
@@ -2332,7 +2707,32 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": null
+      "onload_ms": 235.4
+    },
+    {
+      "id": "bases-nps-tracker",
+      "name": "Bases NPS Tracker",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 29.3,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-nps-tracker/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-nps-tracker.png",
+      "desc": "Tracks customer Net Promoter Score responses in vault notes, computes ARR-weighted NPS and period deltas, and ranks detractor themes.",
+      "score": 100,
+      "expects": 197,
+      "commands": [
+        "Open NPS tracker dashboard",
+        "Generate or update NPS report",
+        "Export NPS Base and CSV files"
+      ],
+      "cmd_count": 3,
+      "settings_count": 12,
+      "onload_ms": 256.3
     },
     {
       "id": "bases-net-worth-ledger",
@@ -2357,7 +2757,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": null
+      "onload_ms": 217
     },
     {
       "id": "bases-newsletter-planner",
@@ -2382,7 +2782,32 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 452.6
+      "onload_ms": 266.1
+    },
+    {
+      "id": "bases-okr-cascade",
+      "name": "Bases OKR Cascade",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 24.8,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-okr-cascade/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-okr-cascade.png",
+      "desc": "Aligns company, department, and team OKR trees, detects orphan goals, rolls up weighted progress, and exports cascade maps.",
+      "score": 100,
+      "expects": 155,
+      "commands": [
+        "Open OKR cascade alignment modal",
+        "Write OKR cascade report",
+        "Export OKR cascade CSV and base view"
+      ],
+      "cmd_count": 3,
+      "settings_count": 10,
+      "onload_ms": 199.6
     },
     {
       "id": "bases-okr-tracker",
@@ -2407,7 +2832,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 542.4
+      "onload_ms": 277.2
     },
     {
       "id": "bases-partner-channel",
@@ -2432,7 +2857,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": null
+      "onload_ms": 237.2
     },
     {
       "id": "bases-patent-docket",
@@ -2457,7 +2882,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 1598.6
+      "onload_ms": 254.3
     },
     {
       "id": "bases-podcast-planner",
@@ -2482,7 +2907,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 1788.4
+      "onload_ms": 263.7
     },
     {
       "id": "bases-portfolio-rebalance",
@@ -2507,7 +2932,32 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": null
+      "onload_ms": 253
+    },
+    {
+      "id": "bases-pricing-tiers",
+      "name": "Bases Pricing Tiers",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 21.3,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-pricing-tiers/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-pricing-tiers.png",
+      "desc": "Models SaaS pricing tiers, unit gross margins, annual discount yields, seat-mix ARPU, and pricing matrices from Bases notes.",
+      "score": 100,
+      "expects": 179,
+      "commands": [
+        "Compile pricing tier matrix",
+        "Open pricing tier summary modal",
+        "Export pricing CSV and Bases model"
+      ],
+      "cmd_count": 3,
+      "settings_count": 11,
+      "onload_ms": 236
     },
     {
       "id": "bases-progress-bars",
@@ -2533,7 +2983,7 @@
       ],
       "cmd_count": 4,
       "settings_count": 10,
-      "onload_ms": 992.1
+      "onload_ms": 279.2
     },
     {
       "id": "bases-property-autofill",
@@ -2558,7 +3008,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 18,
-      "onload_ms": 1682.3
+      "onload_ms": 343.2
     },
     {
       "id": "bases-qa-test-matrix",
@@ -2583,7 +3033,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 280
+      "onload_ms": 200.6
     },
     {
       "id": "bases-qbr-deck-builder",
@@ -2608,7 +3058,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 189.7
     },
     {
       "id": "bases-quick-capture-form",
@@ -2633,7 +3083,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 1734.3
+      "onload_ms": 240.2
     },
     {
       "id": "bases-recurring-tasks",
@@ -2658,7 +3108,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 134
+      "onload_ms": 223.7
     },
     {
       "id": "bases-relation-graph",
@@ -2683,7 +3133,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": 463.7
+      "onload_ms": 172.4
     },
     {
       "id": "bases-relational-rollups",
@@ -2708,7 +3158,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 391.9
+      "onload_ms": 76.8
     },
     {
       "id": "bases-release-notes",
@@ -2733,7 +3183,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 1514.4
+      "onload_ms": 186.8
     },
     {
       "id": "bases-retainer-tracker",
@@ -2758,7 +3208,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 365.1
+      "onload_ms": 228
     },
     {
       "id": "bases-risk-register",
@@ -2783,7 +3233,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 2537.9
+      "onload_ms": 185.4
     },
     {
       "id": "bases-roadmap-quarter",
@@ -2808,7 +3258,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 489.5
+      "onload_ms": 208.8
     },
     {
       "id": "bases-rollup-aggregator",
@@ -2833,7 +3283,57 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 539.6
+      "onload_ms": 233.1
+    },
+    {
+      "id": "bases-runbook-auditor",
+      "name": "Bases Runbook Auditor",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 23.9,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-runbook-auditor/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-runbook-auditor.png",
+      "desc": "Audits on-call SRE runbooks for stale game-day drill dates, missing rollback steps, escalation contacts, and alert coverage.",
+      "score": 100,
+      "expects": 155,
+      "commands": [
+        "Compile runbook audit report",
+        "Open runbook readiness modal",
+        "Export runbook catalog and CSV"
+      ],
+      "cmd_count": 3,
+      "settings_count": 10,
+      "onload_ms": 210.2
+    },
+    {
+      "id": "bases-sla-breach-watch",
+      "name": "Bases SLA Breach Watch",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 29.3,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-sla-breach-watch/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-sla-breach-watch.png",
+      "desc": "Tracks service uptime, SLO error budgets, response SLA breaches, and penalty credit liability across Bases notes.",
+      "score": 100,
+      "expects": 206,
+      "commands": [
+        "Open SLA breach watch dashboard",
+        "Update SLA scorecard note",
+        "Export SLA base and CSV"
+      ],
+      "cmd_count": 3,
+      "settings_count": 15,
+      "onload_ms": 299.9
     },
     {
       "id": "bases-sla-monitor",
@@ -2858,7 +3358,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 584.2
+      "onload_ms": 250
     },
     {
       "id": "bases-sow-tracker",
@@ -2883,7 +3383,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 246.9
     },
     {
       "id": "bases-schema-migrator",
@@ -2908,7 +3408,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 2038.5
+      "onload_ms": 227.9
     },
     {
       "id": "bases-split-pivot",
@@ -2933,7 +3433,32 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 2529.6
+      "onload_ms": 248.2
+    },
+    {
+      "id": "bases-sprint-retro",
+      "name": "Bases Sprint Retro",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 25.3,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-sprint-retro/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-sprint-retro.png",
+      "desc": "Aggregates agile sprint retrospective items, recurring friction themes, action-item follow-through rates, and team morale.",
+      "score": 100,
+      "expects": 173,
+      "commands": [
+        "Open sprint retrospective dashboard",
+        "Generate sprint retrospective report",
+        "Export sprint retrospective CSV"
+      ],
+      "cmd_count": 3,
+      "settings_count": 12,
+      "onload_ms": 243.4
     },
     {
       "id": "bases-sprint-velocity",
@@ -2958,7 +3483,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 218.8
+      "onload_ms": 272
     },
     {
       "id": "bases-subscription-audit",
@@ -2983,7 +3508,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 812.7
+      "onload_ms": 264.3
     },
     {
       "id": "bases-subscription-radar",
@@ -3008,7 +3533,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 2536.6
+      "onload_ms": 214.4
     },
     {
       "id": "bases-support-tickets",
@@ -3033,7 +3558,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 16,
-      "onload_ms": null
+      "onload_ms": 169.9
     },
     {
       "id": "bases-tag-matrix",
@@ -3058,7 +3583,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 568.8
+      "onload_ms": 141.6
     },
     {
       "id": "bases-task-bridge",
@@ -3083,7 +3608,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 2736.1
+      "onload_ms": 158.8
     },
     {
       "id": "bases-tax-deductions",
@@ -3108,7 +3633,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": null
+      "onload_ms": 172
     },
     {
       "id": "bases-template-seeder",
@@ -3133,7 +3658,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 527.8
+      "onload_ms": 176.2
     },
     {
       "id": "bases-time-blocker",
@@ -3158,7 +3683,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 243.7
+      "onload_ms": 185.6
     },
     {
       "id": "bases-travel-itinerary",
@@ -3183,7 +3708,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 1583
+      "onload_ms": 27.8
     },
     {
       "id": "bases-vendor-onboarding",
@@ -3208,7 +3733,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 182.8
     },
     {
       "id": "bases-vendor-scorecard",
@@ -3233,7 +3758,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 17,
-      "onload_ms": 552.6
+      "onload_ms": 166.6
     },
     {
       "id": "bases-view-templater",
@@ -3258,7 +3783,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 140.8
     },
     {
       "id": "bases-workout-logger",
@@ -3283,7 +3808,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 290.3
+      "onload_ms": 151.6
     },
     {
       "id": "bibtex-citekey-resolver",
@@ -3310,7 +3835,7 @@
       ],
       "cmd_count": 5,
       "settings_count": 8,
-      "onload_ms": 511.2
+      "onload_ms": 131.1
     },
     {
       "id": "callout-style-gallery",
@@ -3335,7 +3860,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 8,
-      "onload_ms": 168.3
+      "onload_ms": 138.5
     },
     {
       "id": "canvas-api-contract-map",
@@ -3360,7 +3885,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": null
+      "onload_ms": 111.8
     },
     {
       "id": "canvas-architecture-linter",
@@ -3385,7 +3910,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 264.1
+      "onload_ms": 140.7
     },
     {
       "id": "canvas-c4-architecture",
@@ -3410,7 +3935,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": null
+      "onload_ms": 50.7
     },
     {
       "id": "canvas-concept-map-scorer",
@@ -3435,7 +3960,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": null
+      "onload_ms": 123.7
     },
     {
       "id": "canvas-data-lineage",
@@ -3460,7 +3985,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 1710.7
+      "onload_ms": 25.2
     },
     {
       "id": "canvas-decision-tree",
@@ -3485,7 +4010,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 468.6
+      "onload_ms": 27.4
     },
     {
       "id": "canvas-dependency-audit",
@@ -3510,7 +4035,32 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 1643
+      "onload_ms": 26.9
+    },
+    {
+      "id": "canvas-deployment-map",
+      "name": "Canvas Deployment Map",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "canvas",
+      "kb": 29.6,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/canvas-deployment-map/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/canvas-deployment-map.png",
+      "desc": "Audits cloud region and AZ deployment topologies on JSON Canvas for single-AZ SPOFs, DR failover gaps, and monthly cost.",
+      "score": 100,
+      "expects": 145,
+      "commands": [
+        "Audit active deployment canvas",
+        "Insert DR readiness report into active note",
+        "Audit all deployment canvases in vault"
+      ],
+      "cmd_count": 3,
+      "settings_count": 11,
+      "onload_ms": 89.2
     },
     {
       "id": "canvas-diff-viewer",
@@ -3535,7 +4085,32 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 1712.7
+      "onload_ms": 33.8
+    },
+    {
+      "id": "canvas-domain-model",
+      "name": "Canvas Domain Model",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "canvas",
+      "kb": 29.7,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/canvas-domain-model/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/canvas-domain-model.png",
+      "desc": "Validates DDD aggregates, entities, and value objects on JSON Canvas and exports TypeScript interfaces and Mermaid classDiagram.",
+      "score": 100,
+      "expects": 158,
+      "commands": [
+        "Analyze active diagram",
+        "Insert domain report into active note",
+        "Audit all diagrams in vault"
+      ],
+      "cmd_count": 3,
+      "settings_count": 11,
+      "onload_ms": 29.4
     },
     {
       "id": "canvas-erd-designer",
@@ -3560,7 +4135,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 1650.9
+      "onload_ms": 69.7
     },
     {
       "id": "canvas-edge-auditor",
@@ -3585,7 +4160,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 483.4
+      "onload_ms": 72.5
     },
     {
       "id": "canvas-event-storming",
@@ -3610,7 +4185,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": null
+      "onload_ms": 40.8
     },
     {
       "id": "canvas-flow-metrics",
@@ -3635,7 +4210,32 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 423
+      "onload_ms": 31
+    },
+    {
+      "id": "canvas-funnel-metrics",
+      "name": "Canvas Funnel Metrics",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "canvas",
+      "kb": 27.7,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/canvas-funnel-metrics/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/canvas-funnel-metrics.png",
+      "desc": "Computes step-by-step conversion rates, drop-off revenue leaks, and sensitivity lift models from JSON Canvas growth funnels.",
+      "score": 100,
+      "expects": 152,
+      "commands": [
+        "Open funnel report modal",
+        "Upsert funnel CRO report into active note",
+        "Export funnel CSV and Markdown report"
+      ],
+      "cmd_count": 3,
+      "settings_count": 13,
+      "onload_ms": 28.3
     },
     {
       "id": "canvas-incident-timeline",
@@ -3660,7 +4260,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 16,
-      "onload_ms": null
+      "onload_ms": 29
     },
     {
       "id": "canvas-kanban-wip-audit",
@@ -3685,7 +4285,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 38.8
     },
     {
       "id": "canvas-mermaid-bridge",
@@ -3710,7 +4310,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": 439.5
+      "onload_ms": 29
     },
     {
       "id": "canvas-microservice-mesh",
@@ -3735,7 +4335,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 81.2
     },
     {
       "id": "canvas-migration-planner",
@@ -3760,7 +4360,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": null
+      "onload_ms": 23.1
     },
     {
       "id": "canvas-mindmap-export",
@@ -3785,7 +4385,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 1754
+      "onload_ms": 47
     },
     {
       "id": "canvas-network-topology",
@@ -3810,7 +4410,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 293
+      "onload_ms": 32.2
     },
     {
       "id": "canvas-org-chart",
@@ -3835,7 +4435,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 274.9
+      "onload_ms": 29.4
     },
     {
       "id": "canvas-outline-sync",
@@ -3860,7 +4460,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 266.7
+      "onload_ms": 38.5
     },
     {
       "id": "canvas-presentation-notes",
@@ -3885,7 +4485,32 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 2283.6
+      "onload_ms": 25.8
+    },
+    {
+      "id": "canvas-risk-bowtie",
+      "name": "Canvas Risk Bowtie",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "canvas",
+      "kb": 24.6,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/canvas-risk-bowtie/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/canvas-risk-bowtie.png",
+      "desc": "Audits Bowtie risk diagrams in JSON Canvas for unguarded threat paths, degraded barriers, and residual consequence exposure.",
+      "score": 100,
+      "expects": 146,
+      "commands": [
+        "Audit active canvas bowtie risk",
+        "Export bowtie risk report to Markdown",
+        "Export bowtie risk paths to CSV"
+      ],
+      "cmd_count": 3,
+      "settings_count": 9,
+      "onload_ms": 48.7
     },
     {
       "id": "canvas-swot-matrix",
@@ -3910,7 +4535,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 2689.5
+      "onload_ms": 27.9
     },
     {
       "id": "canvas-search-jump",
@@ -3935,7 +4560,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": 2399
+      "onload_ms": 24.7
     },
     {
       "id": "canvas-sequence-flow",
@@ -3960,7 +4585,32 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 210.7
+      "onload_ms": 27.6
+    },
+    {
+      "id": "canvas-service-blueprint",
+      "name": "Canvas Service Blueprint",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "canvas",
+      "kb": 29.9,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/canvas-service-blueprint/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/canvas-service-blueprint.png",
+      "desc": "Audits JSON Canvas service blueprints across five canonical lanes, measuring journey duration, handoff friction, unbacked frontstage steps, and fail-point bottlenecks.",
+      "score": 100,
+      "expects": 163,
+      "commands": [
+        "Audit active service blueprint canvas",
+        "Export service blueprint audit report",
+        "Audit all service blueprints in vault"
+      ],
+      "cmd_count": 3,
+      "settings_count": 12,
+      "onload_ms": 27.2
     },
     {
       "id": "canvas-slide-presenter",
@@ -3985,7 +4635,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 8,
-      "onload_ms": 2391.7
+      "onload_ms": 43
     },
     {
       "id": "canvas-smart-align",
@@ -4012,7 +4662,7 @@
       ],
       "cmd_count": 5,
       "settings_count": 11,
-      "onload_ms": 145.3
+      "onload_ms": 40.3
     },
     {
       "id": "canvas-sprint-board-lint",
@@ -4037,7 +4687,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": null
+      "onload_ms": 53
     },
     {
       "id": "canvas-state-machine",
@@ -4062,7 +4712,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 2536
+      "onload_ms": 72.3
     },
     {
       "id": "canvas-threat-model",
@@ -4087,7 +4737,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 25.2
     },
     {
       "id": "canvas-timeline-mapper",
@@ -4112,7 +4762,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 988.8
+      "onload_ms": 27.9
     },
     {
       "id": "canvas-user-journey",
@@ -4137,7 +4787,57 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 2709
+      "onload_ms": 51.2
+    },
+    {
+      "id": "canvas-user-story-map",
+      "name": "Canvas User Story Map",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "canvas",
+      "kb": 29.6,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/canvas-user-story-map/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/canvas-user-story-map.png",
+      "desc": "Slices Jeff Patton JSON Canvas user story maps into MVP, R1, R2, and backlog releases with backbone gap checks, dependency inversion audits, Mermaid diagrams, and CSV exports.",
+      "score": 100,
+      "expects": 190,
+      "commands": [
+        "Inspect active story map",
+        "Export release plan to Markdown",
+        "Export stories to CSV"
+      ],
+      "cmd_count": 3,
+      "settings_count": 12,
+      "onload_ms": 43.9
+    },
+    {
+      "id": "canvas-wardley-map",
+      "name": "Canvas Wardley Map",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "canvas",
+      "kb": 29.5,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/canvas-wardley-map/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/canvas-wardley-map.png",
+      "desc": "Audits JSON Canvas Wardley Maps for evolution stages, value chain visibility, strategic anti-patterns, and build-vs-buy posture, with Markdown, Mermaid, and CSV exports.",
+      "score": 100,
+      "expects": 160,
+      "commands": [
+        "Audit active strategy diagram",
+        "Export Markdown strategy brief",
+        "Audit all strategy diagrams in vault"
+      ],
+      "cmd_count": 3,
+      "settings_count": 15,
+      "onload_ms": 40.4
     },
     {
       "id": "canvas-wireframe-export",
@@ -4162,7 +4862,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 3670.9
+      "onload_ms": 74.8
     },
     {
       "id": "codeblock-fence-auditor",
@@ -4187,7 +4887,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 1298.2
+      "onload_ms": 345
     },
     {
       "id": "daily-rollup-digest",
@@ -4212,7 +4912,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 3,
-      "onload_ms": 2171.1
+      "onload_ms": 40.9
     },
     {
       "id": "focus-reading-telemetry",
@@ -4237,7 +4937,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": null
+      "onload_ms": 637.4
     },
     {
       "id": "footnote-renumber-tidy",
@@ -4262,7 +4962,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": null
+      "onload_ms": 200.9
     },
     {
       "id": "frontmatter-schema-lint",
@@ -4289,7 +4989,7 @@
       ],
       "cmd_count": 5,
       "settings_count": 9,
-      "onload_ms": null
+      "onload_ms": 1512.6
     },
     {
       "id": "heading-hierarchy-linter",
@@ -4315,7 +5015,7 @@
       ],
       "cmd_count": 4,
       "settings_count": 8,
-      "onload_ms": null
+      "onload_ms": 289
     },
     {
       "id": "vault-link-rot-guard",
@@ -4365,7 +5065,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": null
+      "onload_ms": 1464.9
     },
     {
       "id": "markdown-footnote-inspector",
@@ -4391,7 +5091,7 @@
       ],
       "cmd_count": 4,
       "settings_count": 7,
-      "onload_ms": null
+      "onload_ms": 149.9
     },
     {
       "id": "markdown-table-formulas",
@@ -4820,6 +5520,31 @@
       "onload_ms": null
     },
     {
+      "id": "vault-orphan-attachments",
+      "name": "Vault Orphan Attachments",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "hygiene",
+      "kb": 29.8,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/vault-orphan-attachments/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/vault-orphan-attachments.png",
+      "desc": "Audits vault binary attachments against Markdown wikilinks, Markdown links, and Canvas file nodes to surface orphans, broken links, and duplicate filenames.",
+      "score": 100,
+      "expects": 167,
+      "commands": [
+        "Open orphan attachment audit modal",
+        "Write orphan attachment hygiene report",
+        "Export orphan attachment CSV and base view"
+      ],
+      "cmd_count": 3,
+      "settings_count": 10,
+      "onload_ms": null
+    },
+    {
       "id": "vault-orphan-media-radar",
       "name": "Vault Orphan Media Radar",
       "version": "1.0.0",
@@ -4942,6 +5667,31 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
+      "onload_ms": null
+    },
+    {
+      "id": "vault-yaml-schema-diff",
+      "name": "Vault YAML Schema Diff",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "hygiene",
+      "kb": 29.3,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/vault-yaml-schema-diff/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/vault-yaml-schema-diff.png",
+      "desc": "Infers dominant YAML frontmatter schemas per folder or tag class, detects type collisions and casing drift, scores schema health, and exports migration rules.",
+      "score": 100,
+      "expects": 189,
+      "commands": [
+        "Open YAML schema diff modal",
+        "Write YAML schema diff report",
+        "Export YAML schema diff CSV and base view"
+      ],
+      "cmd_count": 3,
+      "settings_count": 15,
       "onload_ms": null
     },
     {
