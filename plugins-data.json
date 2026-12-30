@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-30T10:02:48+08:00",
-  "total": 253,
+  "updated_at": "2026-12-30T10:16:06+08:00",
+  "total": 258,
   "live_count": 1,
-  "avg_kb": 26.0,
+  "avg_kb": 26.1,
   "plugins": [
     {
       "id": "bases-milestone-roadmap",
@@ -27,7 +27,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": null
+      "onload_ms": 238.7
     },
     {
       "id": "academic-abbreviations-index",
@@ -853,6 +853,31 @@
       "cmd_count": 3,
       "settings_count": 10,
       "onload_ms": 28.2
+    },
+    {
+      "id": "academic-reproducibility",
+      "name": "Academic Reproducibility",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "academic",
+      "kb": 29.7,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/academic-reproducibility/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/academic-reproducibility.png",
+      "desc": "Audits academic paper notes for ACM, NeurIPS, and Nature reproducibility readiness, badge eligibility, checklist gaps, and artifact appendices.",
+      "score": 100,
+      "expects": 222,
+      "commands": [
+        "Open reproducibility audit",
+        "Upsert artifact appendix in active paper",
+        "Export reproducibility report, base, and CSV"
+      ],
+      "cmd_count": 3,
+      "settings_count": 14,
+      "onload_ms": null
     },
     {
       "id": "academic-review-matrix",
@@ -1882,6 +1907,31 @@
       "onload_ms": 81.3
     },
     {
+      "id": "bases-content-roi",
+      "name": "Bases Content ROI",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 29.9,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-content-roi/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-content-roi.png",
+      "desc": "Computes SEO and content-marketing ROI, cost per signup, RPM, decay refresh queues, and compounding assets across Bases notes.",
+      "score": 100,
+      "expects": 205,
+      "commands": [
+        "Open content ROI dashboard",
+        "Generate content ROI Markdown report",
+        "Export content ROI CSV and base view"
+      ],
+      "cmd_count": 3,
+      "settings_count": 17,
+      "onload_ms": null
+    },
+    {
       "id": "bases-contract-renewals",
       "name": "Bases Contract Renewals",
       "version": "1.0.0",
@@ -1943,17 +1993,17 @@
       "url": "/plugins/bases-data-retention/",
       "repo_url": "https://github.com/void-vera",
       "release_url": "https://github.com/void-vera",
-      "img": "",
+      "img": "assets/previews/bases-data-retention.png",
       "desc": "Tracks data retention schedules, legal holds, auto-purge gaps, and storage risk scores across Bases dataset notes.",
-      "score": 95,
-      "expects": 30,
+      "score": 100,
+      "expects": 204,
       "commands": [
         "Open data retention compliance dashboard",
         "Generate data retention compliance register",
         "Export data retention base view and CSV"
       ],
       "cmd_count": 3,
-      "settings_count": 3,
+      "settings_count": 12,
       "onload_ms": null
     },
     {
@@ -2703,7 +2753,7 @@
         "Export investor updates CSV and base view"
       ],
       "cmd_count": 3,
-      "settings_count": 6,
+      "settings_count": 15,
       "onload_ms": 221.9
     },
     {
@@ -2907,7 +2957,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 251.6
     },
     {
       "id": "bases-meal-planner",
@@ -2932,7 +2982,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 221.7
     },
     {
       "id": "bases-meeting-actions",
@@ -2957,7 +3007,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 205.3
     },
     {
       "id": "bases-nda-register",
@@ -2982,7 +3032,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": null
+      "onload_ms": 221.6
     },
     {
       "id": "bases-nps-tracker",
@@ -3007,7 +3057,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 210.4
     },
     {
       "id": "bases-net-worth-ledger",
@@ -3032,7 +3082,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": null
+      "onload_ms": 238.9
     },
     {
       "id": "bases-newsletter-planner",
@@ -3057,7 +3107,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": null
+      "onload_ms": 252.5
     },
     {
       "id": "bases-okr-cascade",
@@ -3082,7 +3132,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 204.2
     },
     {
       "id": "bases-okr-tracker",
@@ -3107,7 +3157,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": null
+      "onload_ms": 239.5
     },
     {
       "id": "bases-partner-channel",
@@ -3132,7 +3182,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": null
+      "onload_ms": 230.6
     },
     {
       "id": "bases-partner-commissions",
@@ -3157,7 +3207,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": null
+      "onload_ms": 212.6
     },
     {
       "id": "bases-patent-docket",
@@ -3182,7 +3232,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": null
+      "onload_ms": 242.4
     },
     {
       "id": "bases-podcast-planner",
@@ -3207,7 +3257,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 238.6
     },
     {
       "id": "bases-portfolio-rebalance",
@@ -3232,7 +3282,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": null
+      "onload_ms": 217.8
     },
     {
       "id": "bases-pricing-tiers",
@@ -3257,6 +3307,31 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
+      "onload_ms": 292.5
+    },
+    {
+      "id": "bases-product-launch",
+      "name": "Bases Product Launch",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 29.6,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-product-launch/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-product-launch.png",
+      "desc": "Tracks product launch readiness, GA blockers, workstream completion, overdue items, and slip risk across Bases notes.",
+      "score": 100,
+      "expects": 197,
+      "commands": [
+        "Open product launch war room",
+        "Generate product launch war-room brief",
+        "Export launch Bases YAML and CSV snapshot"
+      ],
+      "cmd_count": 3,
+      "settings_count": 12,
       "onload_ms": null
     },
     {
@@ -3283,7 +3358,7 @@
       ],
       "cmd_count": 4,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 334.1
     },
     {
       "id": "bases-property-autofill",
@@ -3308,7 +3383,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 18,
-      "onload_ms": null
+      "onload_ms": 340
     },
     {
       "id": "bases-qa-test-matrix",
@@ -3333,7 +3408,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": null
+      "onload_ms": 213.2
     },
     {
       "id": "bases-qbr-deck-builder",
@@ -3358,7 +3433,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 216.4
     },
     {
       "id": "bases-quick-capture-form",
@@ -3383,7 +3458,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": null
+      "onload_ms": 210
     },
     {
       "id": "bases-recurring-tasks",
@@ -3408,7 +3483,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 223.8
     },
     {
       "id": "bases-relation-graph",
@@ -3433,7 +3508,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": null
+      "onload_ms": 195.6
     },
     {
       "id": "bases-relational-rollups",
@@ -3458,7 +3533,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": null
+      "onload_ms": 274.6
     },
     {
       "id": "bases-release-notes",
@@ -3483,7 +3558,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": null
+      "onload_ms": 188.5
     },
     {
       "id": "bases-retainer-tracker",
@@ -3508,7 +3583,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 199.5
     },
     {
       "id": "bases-risk-register",
@@ -3533,7 +3608,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": null
+      "onload_ms": 185.9
     },
     {
       "id": "bases-roadmap-quarter",
@@ -3558,7 +3633,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 248.6
     },
     {
       "id": "bases-rollup-aggregator",
@@ -3583,7 +3658,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": null
+      "onload_ms": 207.7
     },
     {
       "id": "bases-runbook-auditor",
@@ -3608,7 +3683,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 213.7
     },
     {
       "id": "bases-sla-breach-watch",
@@ -3633,7 +3708,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": null
+      "onload_ms": 223.8
     },
     {
       "id": "bases-sla-monitor",
@@ -3658,7 +3733,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": null
+      "onload_ms": 226.3
     },
     {
       "id": "bases-soc2-evidence",
@@ -3683,7 +3758,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": null
+      "onload_ms": 219
     },
     {
       "id": "bases-sow-tracker",
@@ -3708,7 +3783,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 237.5
     },
     {
       "id": "bases-saas-unit-econ",
@@ -3733,7 +3808,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 195.2
     },
     {
       "id": "bases-sales-comp",
@@ -3783,7 +3858,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": null
+      "onload_ms": 215.2
     },
     {
       "id": "bases-security-vulns",
@@ -3807,8 +3882,8 @@
         "Export security vulnerabilities base and CSV"
       ],
       "cmd_count": 3,
-      "settings_count": 5,
-      "onload_ms": null
+      "settings_count": 13,
+      "onload_ms": 295.2
     },
     {
       "id": "bases-split-pivot",
@@ -3833,7 +3908,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": null
+      "onload_ms": 328.4
     },
     {
       "id": "bases-sprint-retro",
@@ -3858,7 +3933,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 262.9
     },
     {
       "id": "bases-sprint-velocity",
@@ -3883,7 +3958,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 230.1
     },
     {
       "id": "bases-subscription-audit",
@@ -3908,7 +3983,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": null
+      "onload_ms": 219.2
     },
     {
       "id": "bases-subscription-radar",
@@ -3933,7 +4008,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": null
+      "onload_ms": 217.6
     },
     {
       "id": "bases-support-tickets",
@@ -3958,7 +4033,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 16,
-      "onload_ms": null
+      "onload_ms": 148.1
     },
     {
       "id": "bases-support-triage",
@@ -3983,7 +4058,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": null
+      "onload_ms": 167.3
     },
     {
       "id": "bases-tag-matrix",
@@ -4008,7 +4083,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 164.2
     },
     {
       "id": "bases-task-bridge",
@@ -4033,7 +4108,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 155.5
     },
     {
       "id": "bases-tax-deductions",
@@ -4056,9 +4131,9 @@
         "Open tax deduction summary modal",
         "Export tax CSV and Bases view"
       ],
-      "cmd_count": 3,
-      "settings_count": 11,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 166.7
     },
     {
       "id": "bases-template-seeder",
@@ -4081,9 +4156,9 @@
         "Seed default preset into vault",
         "Audit vault base files"
       ],
-      "cmd_count": 3,
-      "settings_count": 7,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 178
     },
     {
       "id": "bases-time-blocker",
@@ -4106,9 +4181,9 @@
         "Insert time-block digest into active note",
         "Audit schedule overlaps and focus gaps"
       ],
-      "cmd_count": 3,
-      "settings_count": 12,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 225
     },
     {
       "id": "bases-travel-itinerary",
@@ -4131,9 +4206,9 @@
         "Audit booking overlaps and multi-currency budget",
         "Scaffold Bases travel dashboard"
       ],
-      "cmd_count": 3,
-      "settings_count": 7,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 185.9
     },
     {
       "id": "bases-vendor-onboarding",
@@ -4156,9 +4231,9 @@
         "Insert vendor audit report into active note",
         "Create vendor onboarding base view"
       ],
-      "cmd_count": 3,
-      "settings_count": 12,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 204.2
     },
     {
       "id": "bases-vendor-scorecard",
@@ -4181,9 +4256,9 @@
         "Insert vendor scorecard into active note",
         "Audit high-risk and non-compliant vendors"
       ],
-      "cmd_count": 3,
-      "settings_count": 17,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 147.7
     },
     {
       "id": "bases-view-templater",
@@ -4206,9 +4281,9 @@
         "Scaffold base view from active folder",
         "Export bases blueprint catalog and CSV"
       ],
-      "cmd_count": 3,
-      "settings_count": 12,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 166.4
     },
     {
       "id": "bases-workout-logger",
@@ -4231,9 +4306,9 @@
         "Compute 1RM progression table",
         "Scaffold Bases workout tracker"
       ],
-      "cmd_count": 3,
-      "settings_count": 9,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 202.9
     },
     {
       "id": "bibtex-citekey-resolver",
@@ -4258,9 +4333,9 @@
         "Open citekey resolver",
         "Export bibliography as CSV"
       ],
-      "cmd_count": 5,
-      "settings_count": 8,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 142.6
     },
     {
       "id": "callout-style-gallery",
@@ -4283,9 +4358,9 @@
         "Toggle callout fold state",
         "Convert callout type"
       ],
-      "cmd_count": 3,
-      "settings_count": 8,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 141.5
     },
     {
       "id": "canvas-api-contract-map",
@@ -4308,9 +4383,9 @@
         "Export OpenAPI YAML skeleton",
         "Upsert contract matrix into active note"
       ],
-      "cmd_count": 3,
-      "settings_count": 11,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 116.6
     },
     {
       "id": "canvas-architecture-linter",
@@ -4333,9 +4408,9 @@
         "Insert architecture audit report into active note",
         "Audit all system diagrams in vault"
       ],
-      "cmd_count": 3,
-      "settings_count": 12,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 135.9
     },
     {
       "id": "canvas-c4-architecture",
@@ -4358,9 +4433,9 @@
         "Export C4 architecture catalog to note",
         "Export C4 Structurizr DSL and CSV"
       ],
-      "cmd_count": 3,
-      "settings_count": 11,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 34
     },
     {
       "id": "canvas-c4-container",
@@ -4383,9 +4458,9 @@
         "Export C4 container architecture spec",
         "Audit all C4 container canvases in vault"
       ],
-      "cmd_count": 3,
-      "settings_count": 11,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 24.5
     },
     {
       "id": "canvas-concept-map-scorer",
@@ -4408,9 +4483,9 @@
         "Open concept map scorer modal",
         "Export concept map study rubric and CSV"
       ],
-      "cmd_count": 3,
-      "settings_count": 14,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 108.7
     },
     {
       "id": "canvas-data-lineage",
@@ -4433,9 +4508,9 @@
         "Export lineage report to note",
         "Export lineage table to CSV"
       ],
-      "cmd_count": 3,
-      "settings_count": 11,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 27.6
     },
     {
       "id": "canvas-decision-tree",
@@ -4458,9 +4533,9 @@
         "Insert decision memo into active note",
         "Audit probability sums in Canvas trees"
       ],
-      "cmd_count": 3,
-      "settings_count": 12,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 33.6
     },
     {
       "id": "canvas-dependency-audit",
@@ -4483,9 +4558,9 @@
         "Insert topological build order into active note",
         "Audit circular and redundant Canvas edges"
       ],
-      "cmd_count": 3,
-      "settings_count": 10,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 118.4
     },
     {
       "id": "canvas-deployment-map",
@@ -4508,9 +4583,9 @@
         "Insert DR readiness report into active note",
         "Audit all deployment canvases in vault"
       ],
-      "cmd_count": 3,
-      "settings_count": 11,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 168.1
     },
     {
       "id": "canvas-diff-viewer",
@@ -4533,9 +4608,9 @@
         "Save snapshot of active canvas",
         "Export canvas diff report to Markdown"
       ],
-      "cmd_count": 3,
-      "settings_count": 10,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 34.8
     },
     {
       "id": "canvas-domain-model",
@@ -4558,9 +4633,9 @@
         "Insert domain report into active note",
         "Audit all diagrams in vault"
       ],
-      "cmd_count": 3,
-      "settings_count": 11,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 77.5
     },
     {
       "id": "canvas-erd-designer",
@@ -4583,9 +4658,9 @@
         "Export canvas ERD report to note",
         "Copy PostgreSQL DDL from canvas"
       ],
-      "cmd_count": 3,
-      "settings_count": 11,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 31.8
     },
     {
       "id": "canvas-edge-auditor",
@@ -4608,9 +4683,9 @@
         "Insert canvas graph health report",
         "Audit all canvas files in vault"
       ],
-      "cmd_count": 3,
-      "settings_count": 9,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 23.6
     },
     {
       "id": "canvas-event-storming",
@@ -4633,9 +4708,9 @@
         "Export AsyncAPI spec and domain catalog",
         "Audit event storming flows and hotspots"
       ],
-      "cmd_count": 3,
-      "settings_count": 13,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 64
     },
     {
       "id": "canvas-fault-tree",
@@ -4658,8 +4733,8 @@
         "Export fault tree analysis brief",
         "Audit all fault tree canvases in vault"
       ],
-      "cmd_count": 3,
-      "settings_count": 11,
+      "cmd_count": 0,
+      "settings_count": 0,
       "onload_ms": null
     },
     {
@@ -4683,9 +4758,9 @@
         "Insert workflow metrics digest into active note",
         "Audit workflow bottlenecks and zero-slack steps"
       ],
-      "cmd_count": 3,
-      "settings_count": 13,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 24.6
     },
     {
       "id": "canvas-funnel-metrics",
@@ -4708,9 +4783,9 @@
         "Upsert funnel CRO report into active note",
         "Export funnel CSV and Markdown report"
       ],
-      "cmd_count": 3,
-      "settings_count": 13,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 28.8
     },
     {
       "id": "canvas-incident-timeline",
@@ -4733,9 +4808,9 @@
         "Export blameless postmortem to note",
         "Export incident timeline to CSV"
       ],
-      "cmd_count": 3,
-      "settings_count": 16,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 44.3
     },
     {
       "id": "canvas-kanban-wip-audit",
@@ -4758,9 +4833,9 @@
         "Upsert Kanban WIP audit report to note",
         "Export Kanban WIP audit to CSV"
       ],
-      "cmd_count": 3,
-      "settings_count": 12,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 28.8
     },
     {
       "id": "canvas-mermaid-bridge",
@@ -4783,9 +4858,9 @@
         "Import Mermaid from active note to canvas",
         "Open Mermaid and canvas converter"
       ],
-      "cmd_count": 3,
-      "settings_count": 6,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 41.9
     },
     {
       "id": "canvas-microservice-mesh",
@@ -4808,9 +4883,9 @@
         "Export resilience report",
         "Select file to audit"
       ],
-      "cmd_count": 3,
-      "settings_count": 10,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 41
     },
     {
       "id": "canvas-migration-planner",
@@ -4833,9 +4908,9 @@
         "Export migration runbook to note",
         "Export migration plan as CSV"
       ],
-      "cmd_count": 3,
-      "settings_count": 14,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 22.8
     },
     {
       "id": "canvas-mindmap-export",
@@ -4858,9 +4933,9 @@
         "Export Canvas mindmap to Markdown outline",
         "Export Canvas mindmap to OPML file"
       ],
-      "cmd_count": 3,
-      "settings_count": 14,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 55.5
     },
     {
       "id": "canvas-network-topology",
@@ -4883,9 +4958,9 @@
         "Export network security audit to note",
         "Export network topology inventory CSV"
       ],
-      "cmd_count": 3,
-      "settings_count": 12,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 142.2
     },
     {
       "id": "canvas-org-chart",
@@ -4908,9 +4983,9 @@
         "Export org chart report to note",
         "Copy org chart Mermaid diagram"
       ],
-      "cmd_count": 3,
-      "settings_count": 12,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 28.1
     },
     {
       "id": "canvas-outline-sync",
@@ -4933,9 +5008,9 @@
         "Copy canvas outline to clipboard",
         "Preview canvas to outline sync diff"
       ],
-      "cmd_count": 3,
-      "settings_count": 11,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 37.4
     },
     {
       "id": "canvas-presentation-notes",
@@ -4958,9 +5033,9 @@
         "Export Canvas rehearsal script to Markdown",
         "Audit Canvas slide timing budget"
       ],
-      "cmd_count": 3,
-      "settings_count": 9,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 26.7
     },
     {
       "id": "canvas-risk-bowtie",
@@ -4983,9 +5058,9 @@
         "Export bowtie risk report to Markdown",
         "Export bowtie risk paths to CSV"
       ],
-      "cmd_count": 3,
-      "settings_count": 9,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 25.5
     },
     {
       "id": "canvas-swot-matrix",
@@ -5008,9 +5083,9 @@
         "Export executive strategy brief to note",
         "Export TOWS action matrix as CSV"
       ],
-      "cmd_count": 3,
-      "settings_count": 14,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 54.5
     },
     {
       "id": "canvas-search-jump",
@@ -5033,9 +5108,9 @@
         "Search nodes in active canvas",
         "Show canvas vault summary"
       ],
-      "cmd_count": 3,
-      "settings_count": 6,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 28.1
     },
     {
       "id": "canvas-sequence-flow",
@@ -5058,9 +5133,9 @@
         "Export sequence protocol spec to note",
         "Export sequence interactions to CSV"
       ],
-      "cmd_count": 3,
-      "settings_count": 12,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 26.9
     },
     {
       "id": "canvas-service-blueprint",
@@ -5083,9 +5158,9 @@
         "Export service blueprint audit report",
         "Audit all service blueprints in vault"
       ],
-      "cmd_count": 3,
-      "settings_count": 12,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 42.3
     },
     {
       "id": "canvas-slide-presenter",
@@ -5108,9 +5183,9 @@
         "Choose canvas file to present",
         "Insert or refresh canvas slide outline"
       ],
-      "cmd_count": 3,
-      "settings_count": 8,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 60.2
     },
     {
       "id": "canvas-smart-align",
@@ -5135,9 +5210,9 @@
         "Inspect active canvas layout summary",
         "Copy active canvas layout audit report"
       ],
-      "cmd_count": 5,
-      "settings_count": 11,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 26.3
     },
     {
       "id": "canvas-sprint-board-lint",
@@ -5160,9 +5235,9 @@
         "Upsert sprint standup digest",
         "Export sprint audit CSV"
       ],
-      "cmd_count": 3,
-      "settings_count": 11,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 48.1
     },
     {
       "id": "canvas-state-machine",
@@ -5185,8 +5260,33 @@
         "Export state machine report to note",
         "Export transition matrix CSV"
       ],
-      "cmd_count": 3,
-      "settings_count": 12,
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 44.4
+    },
+    {
+      "id": "canvas-system-context",
+      "name": "Canvas System Context",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "canvas",
+      "kb": 29.6,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/canvas-system-context/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/canvas-system-context.png",
+      "desc": "Audits JSON Canvas C4 Level-1 system context diagrams for external dependency risks, PII flows, and SPOFs, and exports Markdown, Mermaid, and CSV.",
+      "score": 100,
+      "expects": 165,
+      "commands": [
+        "Audit active C4 context diagram",
+        "Export Markdown, Mermaid, and CSV report",
+        "Audit all vault canvases for SPOF risks"
+      ],
+      "cmd_count": 0,
+      "settings_count": 0,
       "onload_ms": null
     },
     {
@@ -5210,9 +5310,9 @@
         "Insert threat report into active note",
         "Audit all diagrams in vault"
       ],
-      "cmd_count": 3,
-      "settings_count": 12,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 59.3
     },
     {
       "id": "canvas-timeline-mapper",
@@ -5235,9 +5335,9 @@
         "Insert Canvas roadmap into active note",
         "Audit timeline date mismatches and overlaps"
       ],
-      "cmd_count": 3,
-      "settings_count": 11,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 33.5
     },
     {
       "id": "canvas-user-journey",
@@ -5260,9 +5360,9 @@
         "Insert journey friction report into active note",
         "Audit high-friction and dead-end touchpoints"
       ],
-      "cmd_count": 3,
-      "settings_count": 14,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 48.7
     },
     {
       "id": "canvas-user-story-map",
@@ -5285,9 +5385,9 @@
         "Export release plan to Markdown",
         "Export stories to CSV"
       ],
-      "cmd_count": 3,
-      "settings_count": 12,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 48.2
     },
     {
       "id": "canvas-value-stream",
@@ -5310,8 +5410,8 @@
         "Export value stream brief",
         "Audit all value stream canvases in vault"
       ],
-      "cmd_count": 3,
-      "settings_count": 10,
+      "cmd_count": 0,
+      "settings_count": 0,
       "onload_ms": null
     },
     {
@@ -5335,9 +5435,9 @@
         "Export Markdown strategy brief",
         "Audit all strategy diagrams in vault"
       ],
-      "cmd_count": 3,
-      "settings_count": 15,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 32.9
     },
     {
       "id": "canvas-wireframe-export",
@@ -5360,9 +5460,9 @@
         "Insert component spec into active note",
         "Audit wireframe layout and accessibility"
       ],
-      "cmd_count": 3,
-      "settings_count": 12,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 33.6
     },
     {
       "id": "codeblock-fence-auditor",
@@ -5385,9 +5485,9 @@
         "Normalize code block fences",
         "Audit folder code block fences"
       ],
-      "cmd_count": 3,
-      "settings_count": 7,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 407.4
     },
     {
       "id": "daily-rollup-digest",
@@ -5410,9 +5510,9 @@
         "Insert today summary block",
         "Insert custom range summary block"
       ],
-      "cmd_count": 3,
-      "settings_count": 3,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 67.7
     },
     {
       "id": "focus-reading-telemetry",
@@ -5435,9 +5535,9 @@
         "Export local writing log as CSV",
         "Insert reading session digest into active note"
       ],
-      "cmd_count": 3,
-      "settings_count": 11,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 24506.5
     },
     {
       "id": "footnote-renumber-tidy",
@@ -5460,9 +5560,9 @@
         "Audit orphaned footnotes",
         "Preview footnote renumbering diff"
       ],
-      "cmd_count": 3,
-      "settings_count": 6,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 8511.6
     },
     {
       "id": "frontmatter-schema-lint",
@@ -5487,9 +5587,9 @@
         "Validate vault frontmatter",
         "Open schema compliance linter"
       ],
-      "cmd_count": 5,
-      "settings_count": 9,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 3118.5
     },
     {
       "id": "heading-hierarchy-linter",
@@ -5513,9 +5613,9 @@
         "Audit folder heading hierarchy",
         "Audit vault heading hierarchy"
       ],
-      "cmd_count": 4,
-      "settings_count": 8,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 308.8
     },
     {
       "id": "vault-link-rot-guard",
@@ -5538,9 +5638,9 @@
         "Generate vault broken link report",
         "Insert broken link health report into active note"
       ],
-      "cmd_count": 3,
-      "settings_count": 8,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 106.2
     },
     {
       "id": "manuscript-scene-tracker",
@@ -5563,9 +5663,9 @@
         "Insert chapter progress table into active note",
         "Audit POV balance and under-target scenes"
       ],
-      "cmd_count": 3,
-      "settings_count": 14,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 2914.9
     },
     {
       "id": "markdown-footnote-inspector",
@@ -5589,9 +5689,9 @@
         "Insert missing footnote stubs in active note",
         "Remove unused footnote definitions in active note"
       ],
-      "cmd_count": 4,
-      "settings_count": 7,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 2669.2
     },
     {
       "id": "markdown-table-formulas",
@@ -5614,9 +5714,9 @@
         "Show table formula diagnostics",
         "Preview Markdown table formula results"
       ],
-      "cmd_count": 3,
-      "settings_count": 11,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 312.4
     },
     {
       "id": "pdf-annotation-harvester",
@@ -5639,9 +5739,9 @@
         "Format clipboard PDF highlights",
         "Insert grouped PDF highlights into active note"
       ],
-      "cmd_count": 3,
-      "settings_count": 10,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 2787.3
     },
     {
       "id": "property-bulk-refactor",
@@ -5664,9 +5764,9 @@
         "Apply saved property refactor",
         "Insert property refactor audit into active note"
       ],
-      "cmd_count": 3,
-      "settings_count": 12,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 7138.1
     },
     {
       "id": "reading-queue-scheduler",
@@ -5689,9 +5789,9 @@
         "Insert or refresh reading queue digest",
         "Record good review for active literature note"
       ],
-      "cmd_count": 3,
-      "settings_count": 6,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 186.5
     },
     {
       "id": "task-deadline-radar",
@@ -5715,9 +5815,9 @@
         "Insert overdue deadline digest into active note",
         "Open interactive deadline triage modal"
       ],
-      "cmd_count": 4,
-      "settings_count": 9,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 3231.9
     },
     {
       "id": "vault-attachment-sizer",
@@ -5740,8 +5840,33 @@
         "Insert storage audit report into active note",
         "Export attachment cleanup queue to CSV"
       ],
-      "cmd_count": 3,
-      "settings_count": 15,
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 690.2
+    },
+    {
+      "id": "vault-backlink-health",
+      "name": "Vault Backlink Health",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "hygiene",
+      "kb": 29.9,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/vault-backlink-health/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/vault-backlink-health.png",
+      "desc": "Audits vault wikilink topology, PageRank, zero-inlink orphans, dead-end sinks, micro-clusters, and over-dense MOC hubs with Markdown, Bases, and CSV reports.",
+      "score": 100,
+      "expects": 239,
+      "commands": [
+        "Open backlink health inspector",
+        "Write backlink health Markdown report",
+        "Export backlink health Bases and CSV"
+      ],
+      "cmd_count": 0,
+      "settings_count": 0,
       "onload_ms": null
     },
     {
@@ -5765,9 +5890,9 @@
         "Insert broken anchor report into active note",
         "Export broken anchor report to CSV"
       ],
-      "cmd_count": 3,
-      "settings_count": 10,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 71.3
     },
     {
       "id": "vault-broken-wikilinks",
@@ -5790,9 +5915,9 @@
         "Write broken wikilinks repair report",
         "Export broken wikilinks CSV and base view"
       ],
-      "cmd_count": 3,
-      "settings_count": 12,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 66.5
     },
     {
       "id": "vault-codeblock-extract",
@@ -5815,9 +5940,9 @@
         "Compile codeblock library into active note",
         "Export extracted codeblocks to CSV"
       ],
-      "cmd_count": 3,
-      "settings_count": 15,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 98.1
     },
     {
       "id": "vault-diff-snapshots",
@@ -5840,9 +5965,9 @@
         "Show diff against latest snapshot",
         "Compare note against saved snapshot"
       ],
-      "cmd_count": 3,
-      "settings_count": 8,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 761.4
     },
     {
       "id": "vault-duplicate-finder",
@@ -5865,9 +5990,9 @@
         "Insert duplicate report into active note",
         "Export duplicate clusters to CSV"
       ],
-      "cmd_count": 3,
-      "settings_count": 13,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 90.3
     },
     {
       "id": "vault-frontmatter-diff",
@@ -5890,9 +6015,9 @@
         "Insert frontmatter drift report into active note",
         "Audit frontmatter type inconsistencies"
       ],
-      "cmd_count": 3,
-      "settings_count": 13,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 102.7
     },
     {
       "id": "vault-frontmatter-linter",
@@ -5915,9 +6040,9 @@
         "Lint frontmatter across vault notes",
         "Upsert vault frontmatter lint report"
       ],
-      "cmd_count": 3,
-      "settings_count": 13,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 97.6
     },
     {
       "id": "vault-frontmatter-presets",
@@ -5940,9 +6065,9 @@
         "Preview and apply frontmatter preset to folder",
         "Insert frontmatter preset dry-run report"
       ],
-      "cmd_count": 3,
-      "settings_count": 6,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 85.2
     },
     {
       "id": "vault-frontmatter-stats",
@@ -5958,15 +6083,15 @@
       "release_url": "https://github.com/void-vera",
       "img": "assets/previews/vault-frontmatter-stats.png",
       "desc": "Profiles YAML frontmatter property fill rates, distinct value cardinality, numeric distributions, null key bloat, and folder coverage across your vault.",
-      "score": 95,
-      "expects": 30,
+      "score": 100,
+      "expects": 217,
       "commands": [
         "Open frontmatter stats profiler",
         "Generate frontmatter stats report",
         "Export frontmatter stats base and CSV"
       ],
-      "cmd_count": 3,
-      "settings_count": 3,
+      "cmd_count": 0,
+      "settings_count": 0,
       "onload_ms": null
     },
     {
@@ -5990,9 +6115,9 @@
         "Open table of contents drift audit",
         "Sync all drifted tables of contents in vault"
       ],
-      "cmd_count": 3,
-      "settings_count": 10,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 100.8
     },
     {
       "id": "vault-image-alt-audit",
@@ -6015,8 +6140,8 @@
         "Write image alt WCAG report",
         "Export image alt CSV and base view"
       ],
-      "cmd_count": 3,
-      "settings_count": 16,
+      "cmd_count": 0,
+      "settings_count": 0,
       "onload_ms": null
     },
     {
@@ -6040,9 +6165,9 @@
         "Auto-format active note",
         "Audit all Markdown notes in vault"
       ],
-      "cmd_count": 3,
-      "settings_count": 13,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 605.5
     },
     {
       "id": "vault-mermaid-validator",
@@ -6065,9 +6190,9 @@
         "Validate Mermaid diagrams in active note",
         "Insert Mermaid lint report in active note"
       ],
-      "cmd_count": 3,
-      "settings_count": 11,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 383
     },
     {
       "id": "vault-note-entropy-audit",
@@ -6090,9 +6215,9 @@
         "Write note entropy audit report",
         "Export note entropy CSV and base view"
       ],
-      "cmd_count": 3,
-      "settings_count": 10,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 2041.5
     },
     {
       "id": "vault-orphan-attachments",
@@ -6115,9 +6240,9 @@
         "Write orphan attachment hygiene report",
         "Export orphan attachment CSV and base view"
       ],
-      "cmd_count": 3,
-      "settings_count": 10,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 204.9
     },
     {
       "id": "vault-orphan-media-radar",
@@ -6140,9 +6265,9 @@
         "Open orphan media quarantine preview",
         "Insert orphan media audit report"
       ],
-      "cmd_count": 3,
-      "settings_count": 10,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 200.6
     },
     {
       "id": "vault-secret-scanner",
@@ -6165,9 +6290,9 @@
         "Redact secrets in active note",
         "Insert masked security audit summary"
       ],
-      "cmd_count": 3,
-      "settings_count": 12,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 471.6
     },
     {
       "id": "vault-stale-note-radar",
@@ -6190,9 +6315,9 @@
         "Insert stale note triage digest into active note",
         "Mark active note as reviewed today"
       ],
-      "cmd_count": 3,
-      "settings_count": 11,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 3716.9
     },
     {
       "id": "vault-tag-taxonomy",
@@ -6215,9 +6340,9 @@
         "Preview safe bulk tag rename",
         "Insert tag taxonomy audit report"
       ],
-      "cmd_count": 3,
-      "settings_count": 6,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 635.5
     },
     {
       "id": "vault-wikilink-graph",
@@ -6240,9 +6365,9 @@
         "Insert topology report into active note",
         "Create or update standalone topology report note"
       ],
-      "cmd_count": 3,
-      "settings_count": 11,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 6433.4
     },
     {
       "id": "vault-yaml-schema-diff",
@@ -6265,9 +6390,9 @@
         "Write YAML schema diff report",
         "Export YAML schema diff CSV and base view"
       ],
-      "cmd_count": 3,
-      "settings_count": 15,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 1766.5
     },
     {
       "id": "vault-yaml-type-guard",
@@ -6290,9 +6415,9 @@
         "Export YAML type safety report and CSV",
         "Upsert YAML type drift summary into active note"
       ],
-      "cmd_count": 3,
-      "settings_count": 13,
-      "onload_ms": null
+      "cmd_count": 0,
+      "settings_count": 0,
+      "onload_ms": 1619.1
     },
     {
       "id": "yaml-alias-normalizer",
@@ -6315,8 +6440,8 @@
         "Preview folder alias cleanup",
         "Audit vault alias collisions"
       ],
-      "cmd_count": 3,
-      "settings_count": 8,
+      "cmd_count": 0,
+      "settings_count": 0,
       "onload_ms": null
     },
     {
@@ -6340,8 +6465,8 @@
         "Insert Zettelkasten health digest into active note",
         "Audit oversized and unlinked atomic notes"
       ],
-      "cmd_count": 3,
-      "settings_count": 15,
+      "cmd_count": 0,
+      "settings_count": 0,
       "onload_ms": null
     }
   ]

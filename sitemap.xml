@@ -85,6 +85,26 @@
   <url><loc>https://voidvera.com/guides/obsidian-bases-nda-confidentiality-survival-audit/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/guides/obsidian-bases-lab-chemical-inventory-ghs-safety/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/guides/obsidian-bases-irb-ethics-clinical-trial-tracking/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/guides/obsidian-bases-saas-cohort-retention/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/guides/obsidian-bases-board-deck-kpi-dashboard/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/guides/obsidian-bases-soc2-evidence-vault/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/guides/obsidian-bases-gdpr-article-30-ropa/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/guides/obsidian-bases-ab-test-statistical-ledger/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/guides/obsidian-bases-sales-compensation-ote/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/guides/obsidian-bases-cloud-finops-tracker/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/guides/obsidian-bases-api-deprecation-calendar/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/guides/obsidian-bases-incident-sla-error-budget/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/guides/obsidian-bases-product-launch-war-room/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/guides/obsidian-json-canvas-c4-architecture-guide/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/guides/obsidian-json-canvas-wardley-mapping/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/guides/obsidian-json-canvas-value-stream-mapping/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/guides/obsidian-json-canvas-fault-tree-reliability/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/guides/obsidian-json-canvas-user-story-mapping/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/guides/obsidian-academic-meta-analysis-workflow/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/guides/obsidian-academic-reproducibility-checklist/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/guides/obsidian-academic-bibtex-deduplication/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/guides/obsidian-large-vault-broken-wikilinks-audit/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/guides/obsidian-publish-wcag-image-alt-audit/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-milestone-roadmap/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/academic-abbreviations-index/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/academic-abstract-scorer/</loc><lastmod>2026-12-30</lastmod></url>
@@ -119,6 +139,7 @@
   <url><loc>https://voidvera.com/plugins/academic-protocol-diff/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/academic-reading-matrix/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/academic-rebuttal-tracker/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/plugins/academic-reproducibility/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/academic-review-matrix/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/academic-syllabus-builder/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/academic-table-latex-export/</loc><lastmod>2026-12-30</lastmod></url>
@@ -160,6 +181,7 @@
   <url><loc>https://voidvera.com/plugins/bases-compliance-audit/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-conditional-rules/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-content-calendar/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/plugins/bases-content-roi/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-contract-renewals/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-customer-health/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-data-retention/</loc><lastmod>2026-12-30</lastmod></url>
@@ -215,6 +237,7 @@
   <url><loc>https://voidvera.com/plugins/bases-podcast-planner/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-portfolio-rebalance/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-pricing-tiers/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/plugins/bases-product-launch/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-progress-bars/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-property-autofill/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-qa-test-matrix/</loc><lastmod>2026-12-30</lastmod></url>
@@ -292,6 +315,7 @@
   <url><loc>https://voidvera.com/plugins/canvas-smart-align/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/canvas-sprint-board-lint/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/canvas-state-machine/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/plugins/canvas-system-context/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/canvas-threat-model/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/canvas-timeline-mapper/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/canvas-user-journey/</loc><lastmod>2026-12-30</lastmod></url>
@@ -314,6 +338,7 @@
   <url><loc>https://voidvera.com/plugins/reading-queue-scheduler/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/task-deadline-radar/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/vault-attachment-sizer/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/plugins/vault-backlink-health/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/vault-broken-anchor-fix/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/vault-broken-wikilinks/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/vault-codeblock-extract/</loc><lastmod>2026-12-30</lastmod></url>
