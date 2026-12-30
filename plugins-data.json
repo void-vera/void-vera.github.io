@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T10:47:25+08:00",
-  "total": 277,
+  "updated_at": "2026-12-30T10:51:19+08:00",
+  "total": 279,
   "live_count": 1,
   "avg_kb": 26.4,
   "plugins": [
@@ -3385,6 +3385,31 @@
       "onload_ms": 251.2
     },
     {
+      "id": "bases-okr-scorecard",
+      "name": "Bases OKR Scorecard",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 28.4,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-okr-scorecard/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-okr-scorecard.png",
+      "desc": "Grades quarterly Google-style 0.0-1.0 OKRs, flags sandbagging and confidence divergence, and exports Bases briefs and CSVs.",
+      "score": 100,
+      "expects": 235,
+      "commands": [
+        "Open OKR scorecard dashboard",
+        "Upsert quarterly OKR grading brief",
+        "Export OKR base view and CSV"
+      ],
+      "cmd_count": 3,
+      "settings_count": 5,
+      "onload_ms": null
+    },
+    {
       "id": "bases-okr-tracker",
       "name": "Bases OKR Tracker",
       "version": "1.0.0",
@@ -4838,6 +4863,31 @@
       "onload_ms": 140
     },
     {
+      "id": "canvas-capability-map",
+      "name": "Canvas Capability Map",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "canvas",
+      "kb": 29.7,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/canvas-capability-map/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/canvas-capability-map.png",
+      "desc": "Audits JSON Canvas business capability maps for IT maturity heatmaps, investment priorities, over-invested commodities, ownerless capabilities, and dependency cycles, with Markdown, Mermaid, and CSV exports.",
+      "score": 100,
+      "expects": 219,
+      "commands": [
+        "Audit active capability map",
+        "Export heatmap brief for active canvas",
+        "Audit all capability maps in vault"
+      ],
+      "cmd_count": 3,
+      "settings_count": 12,
+      "onload_ms": null
+    },
+    {
       "id": "canvas-concept-map-scorer",
       "name": "Canvas Concept Map Scorer",
       "version": "1.0.0",
@@ -5074,17 +5124,17 @@
       "url": "/plugins/canvas-event-flow/",
       "repo_url": "https://github.com/void-vera",
       "release_url": "https://github.com/void-vera",
-      "img": "",
+      "img": "assets/previews/canvas-event-flow.png",
       "desc": "Audits JSON Canvas event-driven architectures for missing consumer idempotency, unbound dead-letter queues, orphan topics, unversioned schemas, event-storm cycles, and peak fan-out, with Markdown, Mermaid, and CSV exports.",
-      "score": 95,
-      "expects": 30,
+      "score": 100,
+      "expects": 203,
       "commands": [
         "Audit active event-flow canvas",
         "Export event-flow Markdown brief",
         "Audit all vault event-flow canvases"
       ],
       "cmd_count": 3,
-      "settings_count": 3,
+      "settings_count": 7,
       "onload_ms": null
     },
     {
@@ -6667,7 +6717,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 8652.8
     },
     {
       "id": "vault-orphan-attachments",
@@ -6692,7 +6742,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 174.2
     },
     {
       "id": "vault-orphan-media-radar",
@@ -6717,7 +6767,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 195.2
     },
     {
       "id": "vault-property-normalizer",
@@ -6767,7 +6817,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 428.8
     },
     {
       "id": "vault-stale-note-radar",
@@ -6792,7 +6842,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": null
+      "onload_ms": 5023
     },
     {
       "id": "vault-tag-taxonomy",
@@ -6817,7 +6867,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": null
+      "onload_ms": 362
     },
     {
       "id": "vault-wikilink-graph",
@@ -6842,7 +6892,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": null
+      "onload_ms": 6663
     },
     {
       "id": "vault-yaml-schema-diff",
@@ -6867,7 +6917,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": null
+      "onload_ms": 2395.5
     },
     {
       "id": "vault-yaml-type-guard",
@@ -6892,7 +6942,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": null
+      "onload_ms": 2257.3
     },
     {
       "id": "yaml-alias-normalizer",
@@ -6917,7 +6967,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 8,
-      "onload_ms": null
+      "onload_ms": 2353.4
     },
     {
       "id": "zettel-density-auditor",
@@ -6942,7 +6992,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": null
+      "onload_ms": 6354.5
     }
   ]
 }

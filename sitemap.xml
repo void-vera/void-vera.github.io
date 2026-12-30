@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://voidvera.com/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/starter-vaults/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/oss/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/methodology/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/changelog/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/guides/</loc><lastmod>2026-12-30</lastmod></url>
@@ -250,6 +251,7 @@
   <url><loc>https://voidvera.com/plugins/bases-net-worth-ledger/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-newsletter-planner/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-okr-cascade/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/plugins/bases-okr-scorecard/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-okr-tracker/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-partner-channel/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-partner-commissions/</loc><lastmod>2026-12-30</lastmod></url>
@@ -308,6 +310,7 @@
   <url><loc>https://voidvera.com/plugins/canvas-architecture-linter/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/canvas-c4-architecture/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/canvas-c4-container/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/plugins/canvas-capability-map/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/canvas-concept-map-scorer/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/canvas-data-lineage/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/canvas-decision-tree/</loc><lastmod>2026-12-30</lastmod></url>
