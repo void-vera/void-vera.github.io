@@ -249,6 +249,7 @@
   <url><loc>https://voidvera.com/plugins/bases-cap-table-sim/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-capacity-planner/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-cashflow-forecast/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/plugins/bases-change-advisory-log/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-changelog-builder/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-changelog-diff/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-chemical-inventory/</loc><lastmod>2026-12-30</lastmod></url>
@@ -288,6 +289,7 @@
   <url><loc>https://voidvera.com/plugins/bases-duplicate-finder/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-duplicate-guard/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-enterprise-deal-desk/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/plugins/bases-enterprise-poc-tracker/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-equipment-calib/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-equity-vesting/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-error-budget/</loc><lastmod>2026-12-30</lastmod></url>
@@ -304,6 +306,7 @@
   <url><loc>https://voidvera.com/plugins/bases-formula-linter/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-fundraising-crm/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-gdpr-ropa/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/plugins/bases-gtm-cac-payback/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-gantt-timeline/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-grant-tracker/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-habit-streaks/</loc><lastmod>2026-12-30</lastmod></url>
@@ -422,6 +425,7 @@
   <url><loc>https://voidvera.com/plugins/canvas-dependency-audit/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/canvas-deployment-map/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/canvas-diff-viewer/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/plugins/canvas-disaster-recovery-rto/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/canvas-domain-bounded-ctx/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/canvas-domain-model/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/canvas-erd-designer/</loc><lastmod>2026-12-30</lastmod></url>
@@ -452,6 +456,7 @@
   <url><loc>https://voidvera.com/plugins/canvas-search-jump/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/canvas-sequence-flow/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/canvas-service-blueprint/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/plugins/canvas-service-mesh-topology/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/canvas-slide-presenter/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/canvas-smart-align/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/canvas-sprint-board-lint/</loc><lastmod>2026-12-30</lastmod></url>
