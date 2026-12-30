@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-30T08:05:35+08:00",
-  "total": 170,
+  "updated_at": "2026-12-30T08:23:38+08:00",
+  "total": 200,
   "live_count": 1,
-  "avg_kb": 25.4,
+  "avg_kb": 25.5,
   "plugins": [
     {
       "id": "bases-milestone-roadmap",
@@ -855,6 +855,31 @@
       "onload_ms": 684.2
     },
     {
+      "id": "bases-agency-capacity",
+      "name": "Bases Agency Capacity",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 27.9,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-agency-capacity/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-agency-capacity.png",
+      "desc": "Forecasts weekly agency team utilization, billable bench capacity, overbooking alerts, and hiring triggers from Bases notes.",
+      "score": 100,
+      "expects": 149,
+      "commands": [
+        "Open agency capacity planner",
+        "Generate agency capacity report",
+        "Export agency capacity CSV and base view"
+      ],
+      "cmd_count": 3,
+      "settings_count": 10,
+      "onload_ms": null
+    },
+    {
       "id": "bases-asset-inventory",
       "name": "Bases Asset Inventory",
       "version": "1.0.0",
@@ -903,6 +928,31 @@
       "cmd_count": 3,
       "settings_count": 19,
       "onload_ms": 1416.9
+    },
+    {
+      "id": "bases-board-pack",
+      "name": "Bases Board Pack",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 23.5,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-board-pack/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-board-pack.png",
+      "desc": "Compiles quarterly board packets, SaaS Rule-of-40 metrics, burn multiple, cash runway, and executive highlights from Bases.",
+      "score": 100,
+      "expects": 164,
+      "commands": [
+        "Compile quarterly board packet",
+        "Open board metrics summary modal",
+        "Export board metrics CSV and Bases view"
+      ],
+      "cmd_count": 3,
+      "settings_count": 11,
+      "onload_ms": null
     },
     {
       "id": "bases-book-pipeline",
@@ -1156,6 +1206,31 @@
       "onload_ms": 2681.6
     },
     {
+      "id": "bases-chemical-inventory",
+      "name": "Bases Chemical Inventory",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 27.2,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-chemical-inventory/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-chemical-inventory.png",
+      "desc": "Tracks lab reagent CAS numbers, GHS hazard classes, incompatible storage cabinets, SDS links, and expiry dates in Bases.",
+      "score": 100,
+      "expects": 123,
+      "commands": [
+        "Open chemical inventory dashboard modal",
+        "Write chemical inventory report to note",
+        "Export reagent Bases dashboard and CSV"
+      ],
+      "cmd_count": 3,
+      "settings_count": 14,
+      "onload_ms": null
+    },
+    {
       "id": "bases-churn-tracker",
       "name": "Bases Churn Tracker",
       "version": "1.0.0",
@@ -1229,6 +1304,56 @@
       "cmd_count": 3,
       "settings_count": 15,
       "onload_ms": 186.7
+    },
+    {
+      "id": "bases-clinical-trials",
+      "name": "Bases Clinical Trials",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 26.4,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-clinical-trials/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-clinical-trials.png",
+      "desc": "Tracks clinical trial cohorts, enrollment velocity, adverse-event flags, protocol deviations, and milestone gates in Bases.",
+      "score": 100,
+      "expects": 148,
+      "commands": [
+        "Open clinical trials overview",
+        "Sync clinical trials dashboard and base view",
+        "Export clinical trials CSV"
+      ],
+      "cmd_count": 3,
+      "settings_count": 16,
+      "onload_ms": null
+    },
+    {
+      "id": "bases-compliance-audit",
+      "name": "Bases Compliance Audit",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 24.8,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-compliance-audit/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-compliance-audit.png",
+      "desc": "Tracks SOC 2, ISO 27001, and GDPR control evidence, owner signoffs, expiring attestations, and audit readiness in Bases.",
+      "score": 100,
+      "expects": 158,
+      "commands": [
+        "Open compliance audit dashboard",
+        "Insert compliance audit report into active note",
+        "Generate compliance matrix base file"
+      ],
+      "cmd_count": 3,
+      "settings_count": 12,
+      "onload_ms": null
     },
     {
       "id": "bases-conditional-rules",
@@ -1305,6 +1430,31 @@
       "cmd_count": 3,
       "settings_count": 13,
       "onload_ms": 2705.9
+    },
+    {
+      "id": "bases-customer-health",
+      "name": "Bases Customer Health",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 28.6,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-customer-health/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-customer-health.png",
+      "desc": "Computes weighted B2B customer health scores, ARR-at-risk alerts, adoption dips, and expansion signals across Bases accounts.",
+      "score": 100,
+      "expects": 161,
+      "commands": [
+        "Open customer health dashboard modal",
+        "Write customer health report to note",
+        "Export Bases health dashboard and CSV"
+      ],
+      "cmd_count": 3,
+      "settings_count": 18,
+      "onload_ms": null
     },
     {
       "id": "bases-dataview-migrator",
@@ -1455,6 +1605,56 @@
       "cmd_count": 3,
       "settings_count": 13,
       "onload_ms": 400.3
+    },
+    {
+      "id": "bases-equipment-calib",
+      "name": "Bases Equipment Calib",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 24.1,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-equipment-calib/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-equipment-calib.png",
+      "desc": "Audits lab and hardware calibration schedules, out-of-tolerance drift flags, NIST certificate expiry, and service logs in Bases.",
+      "score": 100,
+      "expects": 177,
+      "commands": [
+        "Open equipment calibration dashboard",
+        "Write equipment calibration report to note",
+        "Export Bases calibration schedule and CSV"
+      ],
+      "cmd_count": 3,
+      "settings_count": 10,
+      "onload_ms": null
+    },
+    {
+      "id": "bases-ethics-irb-tracker",
+      "name": "Bases Ethics IRB Tracker",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 28.9,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-ethics-irb-tracker/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-ethics-irb-tracker.png",
+      "desc": "Manages IRB and research ethics protocols, continuing review renewals, consent form versions, and amendment logs in Bases.",
+      "score": 100,
+      "expects": 155,
+      "commands": [
+        "Open IRB protocol tracker modal",
+        "Write IRB compliance report to note",
+        "Export Bases IRB ledger and CSV"
+      ],
+      "cmd_count": 3,
+      "settings_count": 10,
+      "onload_ms": null
     },
     {
       "id": "bases-event-planner",
@@ -1632,6 +1832,31 @@
       "onload_ms": 2025
     },
     {
+      "id": "bases-fundraising-crm",
+      "name": "Bases Fundraising CRM",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 28.4,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-fundraising-crm/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-fundraising-crm.png",
+      "desc": "Manages startup investor pipelines, check-size commitments, round coverage ratios, warm intros, and diligence stages in Bases.",
+      "score": 100,
+      "expects": 182,
+      "commands": [
+        "Open fundraising pipeline board",
+        "Export pipeline view and reports",
+        "Update fundraising pipeline digest note"
+      ],
+      "cmd_count": 3,
+      "settings_count": 13,
+      "onload_ms": null
+    },
+    {
       "id": "bases-gantt-timeline",
       "name": "Bases Gantt Timeline",
       "version": "1.0.0",
@@ -1730,6 +1955,31 @@
       "cmd_count": 3,
       "settings_count": 14,
       "onload_ms": 2463.5
+    },
+    {
+      "id": "bases-ip-license-ledger",
+      "name": "Bases IP License Ledger",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 25.6,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-ip-license-ledger/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-ip-license-ledger.png",
+      "desc": "Tracks software and patent IP licenses, royalty rates, minimum guarantees, territory exclusivity, and audit dates in Bases.",
+      "score": 100,
+      "expects": 148,
+      "commands": [
+        "Open IP license ledger dashboard",
+        "Sync IP license ledger note",
+        "Export IP license base view and CSV"
+      ],
+      "cmd_count": 3,
+      "settings_count": 9,
+      "onload_ms": null
     },
     {
       "id": "bases-incident-postmortem",
@@ -1960,6 +2210,31 @@
       "onload_ms": 2785.9
     },
     {
+      "id": "bases-lease-tracker",
+      "name": "Bases Lease Tracker",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 26.0,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-lease-tracker/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-lease-tracker.png",
+      "desc": "Tracks commercial and residential leases, rent escalations, notice deadlines, security deposits, and occupancy rollups in Bases.",
+      "score": 100,
+      "expects": 190,
+      "commands": [
+        "Open lease portfolio tracker",
+        "Upsert lease summary into active note",
+        "Generate lease portfolio base"
+      ],
+      "cmd_count": 3,
+      "settings_count": 13,
+      "onload_ms": null
+    },
+    {
       "id": "bases-markdown-sync",
       "name": "Bases Markdown Sync",
       "version": "1.0.0",
@@ -2035,6 +2310,56 @@
       "onload_ms": 1608.1
     },
     {
+      "id": "bases-nda-register",
+      "name": "Bases NDA Register",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 25.2,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-nda-register/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-nda-register.png",
+      "desc": "Audits mutual and one-way NDA agreements, confidentiality survival periods, governing jurisdictions, and expiry alerts in Bases.",
+      "score": 100,
+      "expects": 174,
+      "commands": [
+        "Open NDA register audit",
+        "Generate NDA register base file",
+        "Export NDA register report and CSV"
+      ],
+      "cmd_count": 3,
+      "settings_count": 14,
+      "onload_ms": null
+    },
+    {
+      "id": "bases-net-worth-ledger",
+      "name": "Bases Net Worth Ledger",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 23.0,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-net-worth-ledger/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-net-worth-ledger.png",
+      "desc": "Tracks personal assets, liabilities, liquid net worth, multi-currency FX conversion, and monthly balance snapshots in Bases.",
+      "score": 100,
+      "expects": 173,
+      "commands": [
+        "Update net worth ledger note",
+        "Open net worth summary modal",
+        "Export balance sheet CSV and Bases view"
+      ],
+      "cmd_count": 3,
+      "settings_count": 14,
+      "onload_ms": null
+    },
+    {
       "id": "bases-newsletter-planner",
       "name": "Bases Newsletter Planner",
       "version": "1.0.0",
@@ -2085,6 +2410,31 @@
       "onload_ms": 542.4
     },
     {
+      "id": "bases-partner-channel",
+      "name": "Bases Partner Channel",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 25.4,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-partner-channel/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-partner-channel.png",
+      "desc": "Tracks affiliate and reseller partner referrals, commission tiers, payout ledgers, and partner-sourced ARR in Bases notes.",
+      "score": 100,
+      "expects": 175,
+      "commands": [
+        "Open partner channel dashboard",
+        "Sync partner payout ledger",
+        "Export partner base view and payout CSV"
+      ],
+      "cmd_count": 3,
+      "settings_count": 14,
+      "onload_ms": null
+    },
+    {
       "id": "bases-patent-docket",
       "name": "Bases Patent Docket",
       "version": "1.0.0",
@@ -2133,6 +2483,31 @@
       "cmd_count": 3,
       "settings_count": 12,
       "onload_ms": 1788.4
+    },
+    {
+      "id": "bases-portfolio-rebalance",
+      "name": "Bases Portfolio Rebalance",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 25.7,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-portfolio-rebalance/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-portfolio-rebalance.png",
+      "desc": "Computes investment allocation drift, tax-aware buy-only rebalance orders, expense ratios, and asset-class rollups in Bases.",
+      "score": 100,
+      "expects": 190,
+      "commands": [
+        "Open portfolio rebalance dashboard",
+        "Upsert rebalance summary into active note",
+        "Generate portfolio Bases view"
+      ],
+      "cmd_count": 3,
+      "settings_count": 9,
+      "onload_ms": null
     },
     {
       "id": "bases-progress-bars",
@@ -2211,6 +2586,31 @@
       "onload_ms": 280
     },
     {
+      "id": "bases-qbr-deck-builder",
+      "name": "Bases QBR Deck Builder",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 25.7,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-qbr-deck-builder/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-qbr-deck-builder.png",
+      "desc": "Assembles client Quarterly Business Review slide decks, ROI scorecards, delivered milestones, and next-quarter goals from Bases.",
+      "score": 100,
+      "expects": 179,
+      "commands": [
+        "Open QBR deck builder",
+        "Upsert QBR scorecard into active note",
+        "Generate QBR Bases archive"
+      ],
+      "cmd_count": 3,
+      "settings_count": 12,
+      "onload_ms": null
+    },
+    {
       "id": "bases-quick-capture-form",
       "name": "Bases Quick Capture Form",
       "version": "1.0.0",
@@ -2283,7 +2683,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": null
+      "onload_ms": 463.7
     },
     {
       "id": "bases-relational-rollups",
@@ -2308,7 +2708,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": null
+      "onload_ms": 391.9
     },
     {
       "id": "bases-release-notes",
@@ -2333,7 +2733,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": null
+      "onload_ms": 1514.4
     },
     {
       "id": "bases-retainer-tracker",
@@ -2358,7 +2758,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 365.1
     },
     {
       "id": "bases-risk-register",
@@ -2383,7 +2783,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": null
+      "onload_ms": 2537.9
     },
     {
       "id": "bases-roadmap-quarter",
@@ -2408,7 +2808,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 489.5
     },
     {
       "id": "bases-rollup-aggregator",
@@ -2433,7 +2833,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": null
+      "onload_ms": 539.6
     },
     {
       "id": "bases-sla-monitor",
@@ -2458,6 +2858,31 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
+      "onload_ms": 584.2
+    },
+    {
+      "id": "bases-sow-tracker",
+      "name": "Bases SOW Tracker",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 26.8,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-sow-tracker/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-sow-tracker.png",
+      "desc": "Tracks client statements of work, milestone billing gates, scope-creep change orders, and margin variance across Bases notes.",
+      "score": 100,
+      "expects": 170,
+      "commands": [
+        "Open statement of work dashboard",
+        "Generate statement of work ledger file",
+        "Export statement of work report and CSV"
+      ],
+      "cmd_count": 3,
+      "settings_count": 12,
       "onload_ms": null
     },
     {
@@ -2483,7 +2908,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": null
+      "onload_ms": 2038.5
     },
     {
       "id": "bases-split-pivot",
@@ -2508,7 +2933,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": null
+      "onload_ms": 2529.6
     },
     {
       "id": "bases-sprint-velocity",
@@ -2533,7 +2958,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 218.8
     },
     {
       "id": "bases-subscription-audit",
@@ -2558,7 +2983,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": null
+      "onload_ms": 812.7
     },
     {
       "id": "bases-subscription-radar",
@@ -2583,6 +3008,31 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
+      "onload_ms": 2536.6
+    },
+    {
+      "id": "bases-support-tickets",
+      "name": "Bases Support Tickets",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 28.6,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-support-tickets/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-support-tickets.png",
+      "desc": "Audits customer support ticket queues, first-response SLA breaches, escalation backlog, and CSAT trends across Bases notes.",
+      "score": 100,
+      "expects": 153,
+      "commands": [
+        "Open support ticket queue audit",
+        "Update support SLA audit report note",
+        "Export support queue base view and CSV"
+      ],
+      "cmd_count": 3,
+      "settings_count": 16,
       "onload_ms": null
     },
     {
@@ -2608,7 +3058,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 568.8
     },
     {
       "id": "bases-task-bridge",
@@ -2633,6 +3083,31 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
+      "onload_ms": 2736.1
+    },
+    {
+      "id": "bases-tax-deductions",
+      "name": "Bases Tax Deductions",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 23.9,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-tax-deductions/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-tax-deductions.png",
+      "desc": "Categorizes deductible business expenses, receipt attachments, Schedule C buckets, and quarterly tax estimates from Bases.",
+      "score": 100,
+      "expects": 142,
+      "commands": [
+        "Compile tax deduction ledger",
+        "Open tax deduction summary modal",
+        "Export tax CSV and Bases view"
+      ],
+      "cmd_count": 3,
+      "settings_count": 11,
       "onload_ms": null
     },
     {
@@ -2658,7 +3133,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": null
+      "onload_ms": 527.8
     },
     {
       "id": "bases-time-blocker",
@@ -2683,7 +3158,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 243.7
     },
     {
       "id": "bases-travel-itinerary",
@@ -2708,6 +3183,31 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
+      "onload_ms": 1583
+    },
+    {
+      "id": "bases-vendor-onboarding",
+      "name": "Bases Vendor Onboarding",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 24.5,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-vendor-onboarding/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-vendor-onboarding.png",
+      "desc": "Audits third-party vendor security questionnaires, DPA signatures, subprocessor lists, and procurement approvals in Bases.",
+      "score": 100,
+      "expects": 148,
+      "commands": [
+        "Audit vendor onboarding vault",
+        "Insert vendor audit report into active note",
+        "Create vendor onboarding base view"
+      ],
+      "cmd_count": 3,
+      "settings_count": 12,
       "onload_ms": null
     },
     {
@@ -2733,7 +3233,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 17,
-      "onload_ms": null
+      "onload_ms": 552.6
     },
     {
       "id": "bases-view-templater",
@@ -2783,7 +3283,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": null
+      "onload_ms": 290.3
     },
     {
       "id": "bibtex-citekey-resolver",
@@ -2810,7 +3310,7 @@
       ],
       "cmd_count": 5,
       "settings_count": 8,
-      "onload_ms": null
+      "onload_ms": 511.2
     },
     {
       "id": "callout-style-gallery",
@@ -2835,7 +3335,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 8,
-      "onload_ms": null
+      "onload_ms": 168.3
     },
     {
       "id": "canvas-api-contract-map",
@@ -2885,7 +3385,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 264.1
     },
     {
       "id": "canvas-c4-architecture",
@@ -2960,7 +3460,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": null
+      "onload_ms": 1710.7
     },
     {
       "id": "canvas-decision-tree",
@@ -2985,7 +3485,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 468.6
     },
     {
       "id": "canvas-dependency-audit",
@@ -3010,7 +3510,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 1643
     },
     {
       "id": "canvas-diff-viewer",
@@ -3035,7 +3535,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 1712.7
     },
     {
       "id": "canvas-erd-designer",
@@ -3060,7 +3560,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": null
+      "onload_ms": 1650.9
     },
     {
       "id": "canvas-edge-auditor",
@@ -3085,7 +3585,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": null
+      "onload_ms": 483.4
     },
     {
       "id": "canvas-event-storming",
@@ -3135,7 +3635,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": null
+      "onload_ms": 423
     },
     {
       "id": "canvas-incident-timeline",
@@ -3210,7 +3710,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": null
+      "onload_ms": 439.5
     },
     {
       "id": "canvas-microservice-mesh",
@@ -3285,7 +3785,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": null
+      "onload_ms": 1754
     },
     {
       "id": "canvas-network-topology",
@@ -3310,7 +3810,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 293
     },
     {
       "id": "canvas-org-chart",
@@ -3335,7 +3835,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 274.9
     },
     {
       "id": "canvas-outline-sync",
@@ -3360,7 +3860,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": null
+      "onload_ms": 266.7
     },
     {
       "id": "canvas-presentation-notes",
@@ -3385,7 +3885,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": null
+      "onload_ms": 2283.6
     },
     {
       "id": "canvas-swot-matrix",
@@ -3410,7 +3910,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": null
+      "onload_ms": 2689.5
     },
     {
       "id": "canvas-search-jump",
@@ -3435,7 +3935,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": null
+      "onload_ms": 2399
     },
     {
       "id": "canvas-sequence-flow",
@@ -3460,7 +3960,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 210.7
     },
     {
       "id": "canvas-slide-presenter",
@@ -3485,7 +3985,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 8,
-      "onload_ms": null
+      "onload_ms": 2391.7
     },
     {
       "id": "canvas-smart-align",
@@ -3512,7 +4012,7 @@
       ],
       "cmd_count": 5,
       "settings_count": 11,
-      "onload_ms": null
+      "onload_ms": 145.3
     },
     {
       "id": "canvas-sprint-board-lint",
@@ -3562,7 +4062,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 2536
     },
     {
       "id": "canvas-threat-model",
@@ -3612,7 +4112,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": null
+      "onload_ms": 988.8
     },
     {
       "id": "canvas-user-journey",
@@ -3637,7 +4137,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": null
+      "onload_ms": 2709
     },
     {
       "id": "canvas-wireframe-export",
@@ -3662,7 +4162,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 3670.9
     },
     {
       "id": "codeblock-fence-auditor",
@@ -3687,7 +4187,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": null
+      "onload_ms": 1298.2
     },
     {
       "id": "daily-rollup-digest",
@@ -3712,7 +4212,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 3,
-      "onload_ms": null
+      "onload_ms": 2171.1
     },
     {
       "id": "focus-reading-telemetry",
@@ -4020,6 +4520,81 @@
       "onload_ms": null
     },
     {
+      "id": "vault-attachment-sizer",
+      "name": "Vault Attachment Sizer",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "hygiene",
+      "kb": 24.3,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/vault-attachment-sizer/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/vault-attachment-sizer.png",
+      "desc": "Audits vault storage bloat by extension, folder, oversized media, and sync-limit violations to build safe cleanup queues.",
+      "score": 100,
+      "expects": 162,
+      "commands": [
+        "Audit vault attachment storage",
+        "Insert storage audit report into active note",
+        "Export attachment cleanup queue to CSV"
+      ],
+      "cmd_count": 3,
+      "settings_count": 15,
+      "onload_ms": null
+    },
+    {
+      "id": "vault-broken-anchor-fix",
+      "name": "Vault Broken Anchor Fix",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "hygiene",
+      "kb": 27.9,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/vault-broken-anchor-fix/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/vault-broken-anchor-fix.png",
+      "desc": "Finds broken heading and block-ID wikilink anchors across a vault and suggests fuzzy repairs with dry-run diff previews.",
+      "score": 100,
+      "expects": 150,
+      "commands": [
+        "Scan vault for broken anchors",
+        "Insert broken anchor report into active note",
+        "Export broken anchor report to CSV"
+      ],
+      "cmd_count": 3,
+      "settings_count": 10,
+      "onload_ms": null
+    },
+    {
+      "id": "vault-codeblock-extract",
+      "name": "Vault Codeblock Extract",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "hygiene",
+      "kb": 26.0,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/vault-codeblock-extract/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/vault-codeblock-extract.png",
+      "desc": "Indexes fenced code snippets across Markdown notes by language, detects duplicate snippets, and compiles snippet libraries.",
+      "score": 100,
+      "expects": 165,
+      "commands": [
+        "Open codeblock extract explorer",
+        "Compile codeblock library into active note",
+        "Export extracted codeblocks to CSV"
+      ],
+      "cmd_count": 3,
+      "settings_count": 15,
+      "onload_ms": null
+    },
+    {
       "id": "vault-diff-snapshots",
       "name": "Vault Diff Snapshots",
       "version": "1.0.0",
@@ -4095,6 +4670,31 @@
       "onload_ms": null
     },
     {
+      "id": "vault-frontmatter-linter",
+      "name": "Vault Frontmatter Linter",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "hygiene",
+      "kb": 27.4,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/vault-frontmatter-linter/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/vault-frontmatter-linter.png",
+      "desc": "Lints YAML frontmatter syntax across vault notes for tabs, duplicate keys, unquoted colons, invalid dates, and bad casing.",
+      "score": 100,
+      "expects": 153,
+      "commands": [
+        "Lint active note frontmatter",
+        "Lint frontmatter across vault notes",
+        "Upsert vault frontmatter lint report"
+      ],
+      "cmd_count": 3,
+      "settings_count": 13,
+      "onload_ms": null
+    },
+    {
       "id": "vault-frontmatter-presets",
       "name": "Vault Frontmatter Presets",
       "version": "1.0.0",
@@ -4117,6 +4717,106 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
+      "onload_ms": null
+    },
+    {
+      "id": "vault-heading-toc-sync",
+      "name": "Vault Heading TOC Sync",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "hygiene",
+      "kb": 21.5,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/vault-heading-toc-sync/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/vault-heading-toc-sync.png",
+      "desc": "Generates and synchronizes fenced Markdown tables of contents with depth filters, wikilink anchors, and drift detection.",
+      "score": 100,
+      "expects": 135,
+      "commands": [
+        "Sync table of contents in active note",
+        "Open table of contents drift audit",
+        "Sync all drifted tables of contents in vault"
+      ],
+      "cmd_count": 3,
+      "settings_count": 10,
+      "onload_ms": null
+    },
+    {
+      "id": "vault-markdown-lint-pro",
+      "name": "Vault Markdown Lint Pro",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "hygiene",
+      "kb": 25.4,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/vault-markdown-lint-pro/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/vault-markdown-lint-pro.png",
+      "desc": "Audits and auto-formats Markdown notes for trailing whitespace, list markers, blank lines, bare URLs, and heading spacing.",
+      "score": 100,
+      "expects": 139,
+      "commands": [
+        "Audit active note",
+        "Auto-format active note",
+        "Audit all Markdown notes in vault"
+      ],
+      "cmd_count": 3,
+      "settings_count": 13,
+      "onload_ms": null
+    },
+    {
+      "id": "vault-mermaid-validator",
+      "name": "Vault Mermaid Validator",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "hygiene",
+      "kb": 22.8,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/vault-mermaid-validator/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/vault-mermaid-validator.png",
+      "desc": "Lints fenced Mermaid diagrams across Markdown notes for invalid headers, unclosed subgraphs, broken brackets, and bad arrows.",
+      "score": 100,
+      "expects": 137,
+      "commands": [
+        "Validate Mermaid diagrams across vault",
+        "Validate Mermaid diagrams in active note",
+        "Insert Mermaid lint report in active note"
+      ],
+      "cmd_count": 3,
+      "settings_count": 11,
+      "onload_ms": null
+    },
+    {
+      "id": "vault-note-entropy-audit",
+      "name": "Vault Note Entropy Audit",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "hygiene",
+      "kb": 24.4,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/vault-note-entropy-audit/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/vault-note-entropy-audit.png",
+      "desc": "Scores Markdown notes for empty stubs, boilerplate ratio, link starvation, missing titles, and knowledge decay triage queues.",
+      "score": 100,
+      "expects": 140,
+      "commands": [
+        "Open note entropy audit triage modal",
+        "Write note entropy audit report",
+        "Export note entropy CSV and base view"
+      ],
+      "cmd_count": 3,
+      "settings_count": 10,
       "onload_ms": null
     },
     {
@@ -4217,6 +4917,56 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
+      "onload_ms": null
+    },
+    {
+      "id": "vault-wikilink-graph",
+      "name": "Vault Wikilink Graph",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "hygiene",
+      "kb": 22.8,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/vault-wikilink-graph/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/vault-wikilink-graph.png",
+      "desc": "Analyzes vault wikilink topology for connected components, bridge notes, shortest paths, dead-ends, and clustering metrics.",
+      "score": 100,
+      "expects": 153,
+      "commands": [
+        "Analyze vault wikilink topology",
+        "Insert topology report into active note",
+        "Create or update standalone topology report note"
+      ],
+      "cmd_count": 3,
+      "settings_count": 11,
+      "onload_ms": null
+    },
+    {
+      "id": "vault-yaml-type-guard",
+      "name": "Vault YAML Type Guard",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "hygiene",
+      "kb": 26.5,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/vault-yaml-type-guard/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/vault-yaml-type-guard.png",
+      "desc": "Detects cross-note YAML frontmatter type drift where the same property mixes strings, numbers, dates, booleans, and lists.",
+      "score": 100,
+      "expects": 163,
+      "commands": [
+        "Open YAML type drift audit board",
+        "Export YAML type safety report and CSV",
+        "Upsert YAML type drift summary into active note"
+      ],
+      "cmd_count": 3,
+      "settings_count": 13,
       "onload_ms": null
     },
     {
