@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T14:22:53+08:00",
-  "total": 321,
+  "updated_at": "2026-12-30T14:24:20+08:00",
+  "total": 322,
   "live_count": 1,
   "avg_kb": 26.8,
   "plugins": [
@@ -777,7 +777,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 164.3
     },
     {
       "id": "academic-prisma-screening",
@@ -802,7 +802,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 115.3
     },
     {
       "id": "academic-peer-review",
@@ -827,7 +827,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": null
+      "onload_ms": 83.6
     },
     {
       "id": "academic-peer-review-kit",
@@ -852,7 +852,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": null
+      "onload_ms": 77.2
     },
     {
       "id": "academic-peer-review-log",
@@ -877,7 +877,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 129.4
     },
     {
       "id": "academic-poster-planner",
@@ -902,7 +902,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 111.1
     },
     {
       "id": "academic-power-calc",
@@ -927,7 +927,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": null
+      "onload_ms": 98.9
     },
     {
       "id": "academic-prereg-audit",
@@ -952,7 +952,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": null
+      "onload_ms": 111.8
     },
     {
       "id": "academic-protocol-diff",
@@ -977,7 +977,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 478.4
     },
     {
       "id": "academic-reading-matrix",
@@ -1002,7 +1002,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": null
+      "onload_ms": 204.2
     },
     {
       "id": "academic-rebuttal-tracker",
@@ -1027,7 +1027,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 71.8
     },
     {
       "id": "academic-reproducibility",
@@ -1052,7 +1052,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": null
+      "onload_ms": 86.7
     },
     {
       "id": "academic-review-matrix",
@@ -1077,7 +1077,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": null
+      "onload_ms": 95
     },
     {
       "id": "academic-syllabus-builder",
@@ -1102,7 +1102,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": null
+      "onload_ms": 86.8
     },
     {
       "id": "academic-systematic-bias",
@@ -1127,7 +1127,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 163.8
     },
     {
       "id": "academic-table-latex-export",
@@ -1152,7 +1152,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 18,
-      "onload_ms": null
+      "onload_ms": 112.6
     },
     {
       "id": "academic-thesis-outline",
@@ -1177,7 +1177,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 88.7
     },
     {
       "id": "academic-zotero-audit",
@@ -1202,7 +1202,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": null
+      "onload_ms": 120.1
     },
     {
       "id": "academic-zotero-note-tidy",
@@ -7442,6 +7442,31 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
+      "onload_ms": null
+    },
+    {
+      "id": "vault-duplicate-note-detector",
+      "name": "Vault Duplicate Note Detector",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "hygiene",
+      "kb": 29.8,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/vault-duplicate-note-detector/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "",
+      "desc": "Detects exact duplicate notes via normalized FNV-1a 64-bit hashes, near-duplicate clusters via k-shingle Jaccard similarity, and duplicate titles or aliases across vaults with merge-queue reports.",
+      "score": 95,
+      "expects": 30,
+      "commands": [
+        "Open duplicate note audit",
+        "Check active note for duplicates",
+        "Export duplicate reports"
+      ],
+      "cmd_count": 3,
+      "settings_count": 3,
       "onload_ms": null
     },
     {
