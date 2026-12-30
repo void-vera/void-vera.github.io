@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-30T09:46:22+08:00",
-  "total": 243,
+  "updated_at": "2026-12-30T10:02:48+08:00",
+  "total": 253,
   "live_count": 1,
-  "avg_kb": 25.9,
+  "avg_kb": 26.0,
   "plugins": [
     {
       "id": "bases-milestone-roadmap",
@@ -52,7 +52,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 1372.9
+      "onload_ms": 10.5
     },
     {
       "id": "academic-abstract-scorer",
@@ -77,7 +77,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 5252.8
+      "onload_ms": 24.8
     },
     {
       "id": "academic-bibtex-dedupe",
@@ -102,7 +102,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 5150.3
+      "onload_ms": 41.8
     },
     {
       "id": "academic-citation-graph",
@@ -127,7 +127,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 2015.1
+      "onload_ms": 24.9
     },
     {
       "id": "academic-citation-style-lint",
@@ -152,7 +152,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": 6859.7
+      "onload_ms": 32.3
     },
     {
       "id": "academic-claim-evidence-map",
@@ -177,7 +177,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 1264.4
+      "onload_ms": 23.2
     },
     {
       "id": "academic-coauthor-tracker",
@@ -202,7 +202,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 2107
+      "onload_ms": 19.2
     },
     {
       "id": "academic-code-repro",
@@ -227,7 +227,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 3990.8
+      "onload_ms": 25.7
     },
     {
       "id": "academic-conference-tracker",
@@ -252,7 +252,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 1893.5
+      "onload_ms": 18.9
     },
     {
       "id": "academic-doi-enricher",
@@ -277,7 +277,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": 1214.2
+      "onload_ms": 32.5
     },
     {
       "id": "academic-dataset-card",
@@ -302,7 +302,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 1011.8
+      "onload_ms": 42.6
     },
     {
       "id": "academic-equation-index",
@@ -327,7 +327,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 4123.4
+      "onload_ms": 47.5
     },
     {
       "id": "academic-ethics-checklist",
@@ -352,7 +352,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": null
+      "onload_ms": 27.4
     },
     {
       "id": "academic-experiment-tracker",
@@ -377,7 +377,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 17,
-      "onload_ms": null
+      "onload_ms": 40.5
     },
     {
       "id": "academic-figure-index",
@@ -402,7 +402,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 22.8
     },
     {
       "id": "academic-footnote-checker",
@@ -427,7 +427,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": null
+      "onload_ms": 46.8
     },
     {
       "id": "academic-glossary-builder",
@@ -452,7 +452,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 16,
-      "onload_ms": null
+      "onload_ms": 34.4
     },
     {
       "id": "academic-grant-budget",
@@ -477,7 +477,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": null
+      "onload_ms": 49.1
     },
     {
       "id": "academic-grant-milestones",
@@ -502,7 +502,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 44
     },
     {
       "id": "academic-journal-fit-matrix",
@@ -527,7 +527,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 19,
-      "onload_ms": null
+      "onload_ms": 44.7
     },
     {
       "id": "academic-lab-notebook",
@@ -552,7 +552,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": null
+      "onload_ms": 42
     },
     {
       "id": "academic-literature-matrix",
@@ -577,7 +577,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 46.1
     },
     {
       "id": "academic-manuscript-linter",
@@ -602,7 +602,32 @@
       ],
       "cmd_count": 3,
       "settings_count": 17,
-      "onload_ms": null
+      "onload_ms": 52.1
+    },
+    {
+      "id": "academic-meta-analysis",
+      "name": "Academic Meta Analysis",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "academic",
+      "kb": 29.8,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/academic-meta-analysis/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/academic-meta-analysis.png",
+      "desc": "Runs fixed-effects and DerSimonian-Laird random-effects meta-analyses on study notes with Cochran Q, I-squared, forest-plot tables, and Bases or CSV export.",
+      "score": 100,
+      "expects": 208,
+      "commands": [
+        "Open meta-analysis summary modal",
+        "Generate meta-analysis Markdown report",
+        "Export meta-analysis Base and CSV"
+      ],
+      "cmd_count": 3,
+      "settings_count": 11,
+      "onload_ms": 38.2
     },
     {
       "id": "academic-pdf-outline-sync",
@@ -627,7 +652,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 24.2
     },
     {
       "id": "academic-prisma-screening",
@@ -652,7 +677,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 25.7
     },
     {
       "id": "academic-peer-review",
@@ -677,7 +702,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": null
+      "onload_ms": 49.8
     },
     {
       "id": "academic-peer-review-kit",
@@ -702,7 +727,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": null
+      "onload_ms": 50.4
     },
     {
       "id": "academic-peer-review-log",
@@ -727,7 +752,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 46.8
     },
     {
       "id": "academic-poster-planner",
@@ -752,7 +777,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 50.8
     },
     {
       "id": "academic-protocol-diff",
@@ -777,7 +802,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 47
     },
     {
       "id": "academic-reading-matrix",
@@ -802,7 +827,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": null
+      "onload_ms": 43.1
     },
     {
       "id": "academic-rebuttal-tracker",
@@ -827,7 +852,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 28.2
     },
     {
       "id": "academic-review-matrix",
@@ -852,7 +877,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": null
+      "onload_ms": 49.7
     },
     {
       "id": "academic-syllabus-builder",
@@ -877,7 +902,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": null
+      "onload_ms": 49.9
     },
     {
       "id": "academic-table-latex-export",
@@ -902,7 +927,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 18,
-      "onload_ms": null
+      "onload_ms": 52.2
     },
     {
       "id": "academic-thesis-outline",
@@ -927,7 +952,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 29
     },
     {
       "id": "academic-zotero-audit",
@@ -952,7 +977,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": null
+      "onload_ms": 26.8
     },
     {
       "id": "academic-zotero-note-tidy",
@@ -977,7 +1002,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 8,
-      "onload_ms": null
+      "onload_ms": 28.3
     },
     {
       "id": "attachment-dedup-cleaner",
@@ -1002,7 +1027,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 28.1
     },
     {
       "id": "bases-ab-test-ledger",
@@ -1027,7 +1052,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": null
+      "onload_ms": 25.3
     },
     {
       "id": "bases-adr-ledger",
@@ -1052,7 +1077,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": null
+      "onload_ms": 25.8
     },
     {
       "id": "bases-api-changelog",
@@ -1077,7 +1102,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": null
+      "onload_ms": 51.6
     },
     {
       "id": "bases-api-deprecation",
@@ -1102,7 +1127,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 25.7
     },
     {
       "id": "bases-agency-capacity",
@@ -1127,7 +1152,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 29.1
     },
     {
       "id": "bases-architecture-radar",
@@ -1152,7 +1177,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": null
+      "onload_ms": 32.1
     },
     {
       "id": "bases-asset-inventory",
@@ -1177,7 +1202,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 39.5
     },
     {
       "id": "bases-backlink-rollup",
@@ -1202,7 +1227,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 19,
-      "onload_ms": null
+      "onload_ms": 30.9
     },
     {
       "id": "bases-board-deck-kpi",
@@ -1227,7 +1252,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 16,
-      "onload_ms": null
+      "onload_ms": 41.4
     },
     {
       "id": "bases-board-pack",
@@ -1252,7 +1277,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": null
+      "onload_ms": 20.9
     },
     {
       "id": "bases-book-pipeline",
@@ -1277,7 +1302,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": null
+      "onload_ms": 28
     },
     {
       "id": "bases-book-tracker",
@@ -1302,7 +1327,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 25.6
     },
     {
       "id": "bases-budget-tracker",
@@ -1327,7 +1352,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": null
+      "onload_ms": 30.5
     },
     {
       "id": "bases-bug-triage",
@@ -1352,7 +1377,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": null
+      "onload_ms": 37.8
     },
     {
       "id": "bases-crm-deal-room",
@@ -1377,7 +1402,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": null
+      "onload_ms": 153.5
     },
     {
       "id": "bases-crm-pipeline",
@@ -1402,7 +1427,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": null
+      "onload_ms": 191.8
     },
     {
       "id": "bases-csv-sync-bridge",
@@ -1427,7 +1452,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": null
+      "onload_ms": 118.9
     },
     {
       "id": "bases-calendar-heatmap",
@@ -1453,7 +1478,7 @@
       ],
       "cmd_count": 4,
       "settings_count": 8,
-      "onload_ms": null
+      "onload_ms": 21.9
     },
     {
       "id": "bases-cap-table-sim",
@@ -1478,7 +1503,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 40.6
     },
     {
       "id": "bases-capacity-planner",
@@ -1503,7 +1528,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": null
+      "onload_ms": 31
     },
     {
       "id": "bases-cashflow-forecast",
@@ -1528,7 +1553,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": null
+      "onload_ms": 44.4
     },
     {
       "id": "bases-changelog-builder",
@@ -1553,7 +1578,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 183.6
     },
     {
       "id": "bases-changelog-diff",
@@ -1578,7 +1603,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": null
+      "onload_ms": 149.6
     },
     {
       "id": "bases-chemical-inventory",
@@ -1603,7 +1628,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": null
+      "onload_ms": 155.4
     },
     {
       "id": "bases-churn-reasons",
@@ -1628,7 +1653,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 169
     },
     {
       "id": "bases-churn-tracker",
@@ -1653,7 +1678,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": null
+      "onload_ms": 78.7
     },
     {
       "id": "bases-client-onboarding",
@@ -1678,7 +1703,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 225.7
     },
     {
       "id": "bases-client-retainers",
@@ -1703,7 +1728,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": null
+      "onload_ms": 219.9
     },
     {
       "id": "bases-clinical-trials",
@@ -1728,7 +1753,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 16,
-      "onload_ms": null
+      "onload_ms": 227.6
     },
     {
       "id": "bases-cloud-finops",
@@ -1753,7 +1778,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": null
+      "onload_ms": 171.7
     },
     {
       "id": "bases-cohort-retention",
@@ -1778,7 +1803,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": null
+      "onload_ms": 82.5
     },
     {
       "id": "bases-compliance-audit",
@@ -1803,7 +1828,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 168.3
     },
     {
       "id": "bases-conditional-rules",
@@ -1829,7 +1854,7 @@
       ],
       "cmd_count": 4,
       "settings_count": 15,
-      "onload_ms": null
+      "onload_ms": 218.4
     },
     {
       "id": "bases-content-calendar",
@@ -1854,7 +1879,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 81.3
     },
     {
       "id": "bases-contract-renewals",
@@ -1879,7 +1904,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": null
+      "onload_ms": 129.8
     },
     {
       "id": "bases-customer-health",
@@ -1904,6 +1929,31 @@
       ],
       "cmd_count": 3,
       "settings_count": 18,
+      "onload_ms": 213.2
+    },
+    {
+      "id": "bases-data-retention",
+      "name": "Bases Data Retention",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 29.4,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-data-retention/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "",
+      "desc": "Tracks data retention schedules, legal holds, auto-purge gaps, and storage risk scores across Bases dataset notes.",
+      "score": 95,
+      "expects": 30,
+      "commands": [
+        "Open data retention compliance dashboard",
+        "Generate data retention compliance register",
+        "Export data retention base view and CSV"
+      ],
+      "cmd_count": 3,
+      "settings_count": 3,
       "onload_ms": null
     },
     {
@@ -1929,7 +1979,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": null
+      "onload_ms": 132
     },
     {
       "id": "bases-date-math-helper",
@@ -1954,7 +2004,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 16,
-      "onload_ms": null
+      "onload_ms": 193.4
     },
     {
       "id": "bases-deal-velocity",
@@ -1979,7 +2029,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": null
+      "onload_ms": 149.3
     },
     {
       "id": "bases-decision-log",
@@ -2004,7 +2054,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": null
+      "onload_ms": 223.4
     },
     {
       "id": "bases-dependency-matrix",
@@ -2029,7 +2079,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": null
+      "onload_ms": 153.5
     },
     {
       "id": "bases-design-system-audit",
@@ -2054,7 +2104,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 16,
-      "onload_ms": null
+      "onload_ms": 211.8
     },
     {
       "id": "bases-duplicate-finder",
@@ -2079,7 +2129,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": null
+      "onload_ms": 214
     },
     {
       "id": "bases-duplicate-guard",
@@ -2104,7 +2154,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": null
+      "onload_ms": 270.5
     },
     {
       "id": "bases-equipment-calib",
@@ -2129,7 +2179,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 192.3
     },
     {
       "id": "bases-ethics-irb-tracker",
@@ -2154,7 +2204,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 277
     },
     {
       "id": "bases-event-planner",
@@ -2179,7 +2229,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 292.8
     },
     {
       "id": "bases-expense-splitter",
@@ -2204,7 +2254,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": null
+      "onload_ms": 302.8
     },
     {
       "id": "bases-feature-flags",
@@ -2229,7 +2279,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 221.6
     },
     {
       "id": "bases-feature-prioritizer",
@@ -2254,7 +2304,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": null
+      "onload_ms": 170.9
     },
     {
       "id": "bases-filter-presets",
@@ -2279,7 +2329,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": null
+      "onload_ms": 188.8
     },
     {
       "id": "bases-formula-benchmarker",
@@ -2304,7 +2354,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": null
+      "onload_ms": 272.4
     },
     {
       "id": "bases-formula-inspector",
@@ -2329,7 +2379,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 5,
-      "onload_ms": null
+      "onload_ms": 271.2
     },
     {
       "id": "bases-formula-linter",
@@ -2354,7 +2404,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": null
+      "onload_ms": 326.8
     },
     {
       "id": "bases-fundraising-crm",
@@ -2379,7 +2429,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": null
+      "onload_ms": 355.7
     },
     {
       "id": "bases-gdpr-ropa",
@@ -2404,7 +2454,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": null
+      "onload_ms": 264.8
     },
     {
       "id": "bases-gantt-timeline",
@@ -2429,7 +2479,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": null
+      "onload_ms": 300.2
     },
     {
       "id": "bases-grant-tracker",
@@ -2454,7 +2504,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": null
+      "onload_ms": 246.6
     },
     {
       "id": "bases-habit-streaks",
@@ -2479,7 +2529,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": null
+      "onload_ms": 248.5
     },
     {
       "id": "bases-hiring-pipeline",
@@ -2504,7 +2554,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": null
+      "onload_ms": 238
     },
     {
       "id": "bases-hiring-scorecard",
@@ -2529,7 +2579,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 16,
-      "onload_ms": null
+      "onload_ms": 218.9
     },
     {
       "id": "bases-ip-license-ledger",
@@ -2554,7 +2604,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": null
+      "onload_ms": 201.4
     },
     {
       "id": "bases-incident-postmortem",
@@ -2579,7 +2629,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": null
+      "onload_ms": 216
     },
     {
       "id": "bases-inline-property-sync",
@@ -2604,7 +2654,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": null
+      "onload_ms": 310.7
     },
     {
       "id": "bases-inventory-ledger",
@@ -2629,7 +2679,32 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": null
+      "onload_ms": 293.8
+    },
+    {
+      "id": "bases-investor-updates",
+      "name": "Bases Investor Updates",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 29.8,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-investor-updates/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-investor-updates.png",
+      "desc": "Compiles monthly founder-to-investor email updates, MoM MRR growth, runway, net customer adds, and overdue reminders from Bases notes.",
+      "score": 100,
+      "expects": 202,
+      "commands": [
+        "Open investor updates dashboard",
+        "Compile latest monthly investor email",
+        "Export investor updates CSV and base view"
+      ],
+      "cmd_count": 3,
+      "settings_count": 6,
+      "onload_ms": 221.9
     },
     {
       "id": "bases-invoice-aging",
@@ -2654,7 +2729,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 238.9
     },
     {
       "id": "bases-invoice-ledger",
@@ -2679,7 +2754,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": null
+      "onload_ms": 227
     },
     {
       "id": "bases-json-exporter",
@@ -2707,7 +2782,7 @@
       ],
       "cmd_count": 6,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 188.7
     },
     {
       "id": "bases-kpi-scorecard",
@@ -2732,7 +2807,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": null
+      "onload_ms": 304.5
     },
     {
       "id": "bases-kanban-sync",
@@ -2757,7 +2832,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 5,
-      "onload_ms": null
+      "onload_ms": 266.5
     },
     {
       "id": "bases-learning-roadmap",
@@ -2782,7 +2857,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": null
+      "onload_ms": 208.6
     },
     {
       "id": "bases-lease-tracker",
@@ -2807,7 +2882,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": null
+      "onload_ms": 204.7
     },
     {
       "id": "bases-markdown-sync",
@@ -3636,6 +3711,56 @@
       "onload_ms": null
     },
     {
+      "id": "bases-saas-unit-econ",
+      "name": "Bases SaaS Unit Econ",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 29.2,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-saas-unit-econ/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-saas-unit-econ.png",
+      "desc": "Computes SaaS LTV, LTV:CAC ratios, payback months, magic number proxies, and cohort health bands across Bases notes.",
+      "score": 100,
+      "expects": 215,
+      "commands": [
+        "Open SaaS unit economics dashboard",
+        "Generate SaaS unit economics report",
+        "Export Bases YAML and CSV snapshot"
+      ],
+      "cmd_count": 3,
+      "settings_count": 12,
+      "onload_ms": null
+    },
+    {
+      "id": "bases-sales-comp",
+      "name": "Bases Sales Comp",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 28.7,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-sales-comp/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-sales-comp.png",
+      "desc": "Computes SaaS sales commissions, OTE attainment, tiered marginal accelerators, and net payouts across Bases notes.",
+      "score": 100,
+      "expects": 209,
+      "commands": [
+        "Open sales comp dashboard",
+        "Upsert sales comp statement",
+        "Export sales comp base view and CSV"
+      ],
+      "cmd_count": 3,
+      "settings_count": 16,
+      "onload_ms": null
+    },
+    {
       "id": "bases-schema-migrator",
       "name": "Bases Schema Migrator",
       "version": "1.0.0",
@@ -3658,6 +3783,31 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
+      "onload_ms": null
+    },
+    {
+      "id": "bases-security-vulns",
+      "name": "Bases Security Vulns",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 29.9,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-security-vulns/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-security-vulns.png",
+      "desc": "Tracks AppSec CVEs, CVSS severity tiers, remediation SLAs, known-exploit blockers, MTTR, and per-service risk across Bases notes.",
+      "score": 100,
+      "expects": 201,
+      "commands": [
+        "Open security vulnerability dashboard",
+        "Write security posture brief",
+        "Export security vulnerabilities base and CSV"
+      ],
+      "cmd_count": 3,
+      "settings_count": 5,
       "onload_ms": null
     },
     {
@@ -4488,6 +4638,31 @@
       "onload_ms": null
     },
     {
+      "id": "canvas-fault-tree",
+      "name": "Canvas Fault Tree",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "canvas",
+      "kb": 29.9,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/canvas-fault-tree/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/canvas-fault-tree.png",
+      "desc": "Evaluates JSON Canvas fault trees bottom-up for top-event failure probability, single-point-of-failure cut sets, cyclic gates, Birnbaum and Fussell-Vesely importance, and exports Markdown briefs, Mermaid, and CSV.",
+      "score": 100,
+      "expects": 152,
+      "commands": [
+        "Analyze active fault tree canvas",
+        "Export fault tree analysis brief",
+        "Audit all fault tree canvases in vault"
+      ],
+      "cmd_count": 3,
+      "settings_count": 11,
+      "onload_ms": null
+    },
+    {
       "id": "canvas-flow-metrics",
       "name": "Canvas Flow Metrics",
       "version": "1.0.0",
@@ -5112,6 +5287,31 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
+      "onload_ms": null
+    },
+    {
+      "id": "canvas-value-stream",
+      "name": "Canvas Value Stream",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "canvas",
+      "kb": 29.8,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/canvas-value-stream/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/canvas-value-stream.png",
+      "desc": "Audits JSON Canvas value stream maps for lead time, process time, flow efficiency, rolled first-pass yield, wait bottlenecks, and rework loops, with Markdown, Mermaid, and CSV exports.",
+      "score": 100,
+      "expects": 179,
+      "commands": [
+        "Audit active value stream canvas",
+        "Export value stream brief",
+        "Audit all value stream canvases in vault"
+      ],
+      "cmd_count": 3,
+      "settings_count": 10,
       "onload_ms": null
     },
     {
@@ -5745,6 +5945,31 @@
       "onload_ms": null
     },
     {
+      "id": "vault-frontmatter-stats",
+      "name": "Vault Frontmatter Stats",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "hygiene",
+      "kb": 29.3,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/vault-frontmatter-stats/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/vault-frontmatter-stats.png",
+      "desc": "Profiles YAML frontmatter property fill rates, distinct value cardinality, numeric distributions, null key bloat, and folder coverage across your vault.",
+      "score": 95,
+      "expects": 30,
+      "commands": [
+        "Open frontmatter stats profiler",
+        "Generate frontmatter stats report",
+        "Export frontmatter stats base and CSV"
+      ],
+      "cmd_count": 3,
+      "settings_count": 3,
+      "onload_ms": null
+    },
+    {
       "id": "vault-heading-toc-sync",
       "name": "Vault Heading TOC Sync",
       "version": "1.0.0",
@@ -5767,6 +5992,31 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
+      "onload_ms": null
+    },
+    {
+      "id": "vault-image-alt-audit",
+      "name": "Vault Image Alt Audit",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "hygiene",
+      "kb": 29.9,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/vault-image-alt-audit/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/vault-image-alt-audit.png",
+      "desc": "Audits Markdown images and embeds for WCAG 1.1.1 alt text quality, filename-only labels, length limits, and broken local paths with Markdown, CSV, and base reports.",
+      "score": 100,
+      "expects": 181,
+      "commands": [
+        "Open image alt audit modal",
+        "Write image alt WCAG report",
+        "Export image alt CSV and base view"
+      ],
+      "cmd_count": 3,
+      "settings_count": 16,
       "onload_ms": null
     },
     {
