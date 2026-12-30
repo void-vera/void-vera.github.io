@@ -58,7 +58,16 @@
   .pill-primary { background: var(--vv-accent); color: #FFF; }
   .pill-primary:hover { background: var(--vv-accent-hover); }
   .pill-ghost { background: var(--vv-surface); color: var(--vv-text); border-color: var(--vv-border); }
+  .pill-ghost:hover { background: #EBEBF0; }
+  .pill-copied { background: var(--vv-success-bg); color: var(--vv-success); border-color: var(--vv-success); }
   .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin: 20px 0 32px; align-items: center; }
+  .action-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 14px 16px; background: var(--vv-surface); border: 1px solid #E5E5EA; border-radius: var(--r-card); margin: 20px 0 32px; max-width: 100%; }
+  .action-bar .pill { max-width: 100%; white-space: nowrap; }
+  .action-bar .pill-ghost { background: var(--vv-bg); }
+  .action-bar .pill-ghost:hover { background: #EFEFF4; }
+  .brat-chip { font-family: var(--font-mono); font-size: 12px; color: var(--vv-text-sec); background: var(--vv-bg); border: 1px solid var(--vv-border); border-radius: 10px; padding: 6px 10px; max-width: 100%; overflow-wrap: anywhere; }
+  .action-note { flex-basis: 100%; margin: 2px 0 0; font-size: 13px; color: var(--vv-text-sec); }
+  .action-note code { font-family: var(--font-mono); font-size: 12px; color: var(--vv-text); }
   .kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin: 24px 0 32px; }
   .kpi { background: var(--vv-surface); border: 1px solid #E5E5EA; border-radius: 14px; padding: 16px 24px; }
   .kpi-v { font-family: var(--font-display); font-size: 24px; font-weight: 700; font-variant-numeric: tabular-nums; }
@@ -92,7 +101,7 @@
   footer a { color: var(--vv-text-sec); text-decoration: none; }
   footer a:hover { color: var(--vv-text); text-decoration: underline; }
   @media (max-width: 820px) { .kpis, .grid-2, .grid-3 { grid-template-columns: 1fr; } }
-  @media (max-width: 640px) { .gnav-in { padding: 0 14px; } .nav-links a { padding: 0 7px; font-size: 12px; } .nav-links .hide-sm { display: none; } .wrap { padding: 32px 16px 64px; } }
+  @media (max-width: 640px) { .gnav-in { padding: 0 14px; } .nav-links a { padding: 0 7px; font-size: 12px; } .nav-links .hide-sm { display: none; } .wrap { padding: 32px 16px 64px; } .action-bar { padding: 12px; } .action-bar .pill { flex: 1 1 auto; } }
 </style>
 </head>
 <body>
@@ -115,14 +124,12 @@
   <div style="margin-bottom:12px"><span class="chip-q">72h Queue</span></div>
   <h1>Academic Peer Review Kit</h1>
   <p class="lead">Structures academic manuscript peer reviews, major and minor comment matrices, rubric scores, and point-by-point response letters.</p>
-  <div class="cta-row">
-    <a class="pill pill-primary" href="https://github.com/void-vera">Follow 72h Release Queue</a>
-    <button class="pill pill-ghost" id="copyBrat" type="button">Copy BRAT URL</button>
-    <span class="mono" id="copyNote" style="font-size:12px;color:var(--vv-success)"></span>
+  <div class="action-bar" role="region" aria-label="Plugin install actions">
+    <button class="pill pill-primary" id="copyBrat" type="button" data-repo="void-vera/academic-peer-review-kit" onclick="(function(b){var r=b.getAttribute(&#x27;data-repo&#x27;);var ok=function(){b.textContent=&#x27;Copied!&#x27;;b.classList.add(&#x27;pill-copied&#x27;);clearTimeout(b._t);b._t=setTimeout(function(){b.textContent=&#x27;Copy BRAT Repo&#x27;;b.classList.remove(&#x27;pill-copied&#x27;);},1800);};if(navigator.clipboard&amp;&amp;navigator.clipboard.writeText){navigator.clipboard.writeText(r).then(ok);}else{var t=document.createElement(&#x27;textarea&#x27;);t.value=r;document.body.appendChild(t);t.select();document.execCommand(&#x27;copy&#x27;);document.body.removeChild(t);ok();}})(this)">Copy BRAT Repo</button><a class="pill pill-ghost" href="https://github.com/void-vera">Follow 72h Release Queue</a><code class="brat-chip">void-vera/academic-peer-review-kit</code><p class="action-note">Install via BRAT: queued for the 72-hour release window. Copy <code>void-vera/academic-peer-review-kit</code> and add it in Obsidian BRAT once published.</p>
   </div>
   <div class="kpis">
     <div class="kpi"><div class="kpi-v">26.6 KB</div><div class="kpi-l">Minified main.js</div></div>
-    <div class="kpi"><div class="kpi-v">Under 35 ms</div><div class="kpi-l">Obsidian v1.16.2 cold load</div></div>
+    <div class="kpi"><div class="kpi-v">4189.1 ms</div><div class="kpi-l">Obsidian v1.16.2 cold load</div></div>
     <div class="kpi"><div class="kpi-v">100/100</div><div class="kpi-l">Code depth audit (156 assertions)</div></div>
     <div class="kpi"><div class="kpi-v">Mobile + Desktop</div><div class="kpi-l">0 Node built-ins · 0 telemetry</div></div>
   </div>
@@ -138,8 +145,8 @@
     <div class="card">
       <div>
         <h3>Install via BRAT or Manual Release</h3>
-        <p style="margin-bottom:12px">Add the repository URL in Obsidian BRAT or download main.js, manifest.json, and styles.css from GitHub Releases.</p>
-        <div class="code-box">https://github.com/void-vera/academic-peer-review-kit</div>
+        <p style="margin-bottom:12px">Add the repository slug in Obsidian BRAT or download main.js, manifest.json, and styles.css from GitHub Releases.</p>
+        <div class="code-box">void-vera/academic-peer-review-kit</div>
       </div>
       <div class="mono" style="font-size:12px;color:var(--vv-text-sec)">License: MIT · Theme-safe CSS custom properties</div>
     </div>
@@ -149,7 +156,7 @@
     <p>Academic Peer Review Kit passes all ten automated Ubuntu Linux verification gates before every release tag: strict TypeScript compilation, minified CommonJS bundling under 25 KB, behavioral Vitest suites covering 10,000-note scale and malformed YAML, positive-control mutation testing, zero-warning official Obsidian ESLint checks, mobile Node-builtin scanning, and live command execution inside Obsidian v1.16.2 over CDP.</p>
   </div>
   <h2>Related Academic Plugins</h2>
-  <div class="grid-3"><article class="card"><div><span class="mono" style="font-size:12px;color:var(--vv-text-sec)">19.2 KB</span><h3 style="margin-top:8px">Academic Abbreviations Index</h3><p>Extract, verify, and generate sorted acronym and abbreviation glossaries for academic manuscripts.</p></div><a class="pill pill-ghost" href="/plugins/academic-abbreviations-index/">Read details</a></article><article class="card"><div><span class="mono" style="font-size:12px;color:var(--vv-text-sec)">18.4 KB</span><h3 style="margin-top:8px">Academic Citation Graph</h3><p>Maps internal @citekey and wikilink citations across literature notes to surface foundational papers, citation hubs, and uncited drafts locally.</p></div><a class="pill pill-ghost" href="/plugins/academic-citation-graph/">Read details</a></article><article class="card"><div><span class="mono" style="font-size:12px;color:var(--vv-text-sec)">14.5 KB</span><h3 style="margin-top:8px">Academic DOI Enricher</h3><p>Parses DOIs, arXiv identifiers, and ISBNs in literature notes and normalizes structured CSL-YAML citation frontmatter locally.</p></div><a class="pill pill-ghost" href="/plugins/academic-doi-enricher/">Read details</a></article></div>
+  <div class="grid-3"><article class="card"><div><span class="mono" style="font-size:12px;color:var(--vv-text-sec)">19.2 KB</span><h3 style="margin-top:8px">Academic Abbreviations Index</h3><p>Extract, verify, and generate sorted acronym and abbreviation glossaries for academic manuscripts.</p></div><a class="pill pill-ghost" href="/plugins/academic-abbreviations-index/">Read details</a></article><article class="card"><div><span class="mono" style="font-size:12px;color:var(--vv-text-sec)">29.5 KB</span><h3 style="margin-top:8px">Academic Abstract Scorer</h3><p>Scores scientific abstracts for IMRaD structure, venue word limits, jargon density, undefined acronyms, and readability offline.</p></div><a class="pill pill-ghost" href="/plugins/academic-abstract-scorer/">Read details</a></article><article class="card"><div><span class="mono" style="font-size:12px;color:var(--vv-text-sec)">18.4 KB</span><h3 style="margin-top:8px">Academic Citation Graph</h3><p>Maps internal @citekey and wikilink citations across literature notes to surface foundational papers, citation hubs, and uncited drafts locally.</p></div><a class="pill pill-ghost" href="/plugins/academic-citation-graph/">Read details</a></article></div>
 
 </main>
 <footer>
@@ -158,6 +165,6 @@
     <span><a href="/">Home</a> · <a href="/guides/">Guides</a> · <a href="/methodology/">Methodology</a> · <a href="/changelog/">Changelog</a> · <a href="https://github.com/sponsors/void-vera">Sponsors</a></span>
   </div>
 </footer>
-<script>document.getElementById("copyBrat").addEventListener("click",function(){if(navigator.clipboard){navigator.clipboard.writeText("https://github.com/void-vera/academic-peer-review-kit").then(function(){document.getElementById("copyNote").textContent="Copied BRAT URL";});}});</script>
+
 </body>
 </html>

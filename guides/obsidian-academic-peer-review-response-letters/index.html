@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Structuring Academic Peer Reviews and Response Letters in Obsidian | Void Vera</title>
+<meta name="description" content="Break multi-reviewer journal critiques into atomic response items, link every revision to manuscript sections and BibTeX citekeys, and compile clean rebuttal letters offline.">
+<link rel="canonical" href="https://voidvera.com/guides/obsidian-academic-peer-review-response-letters/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Void Vera">
+<meta property="og:title" content="Structuring Academic Peer Reviews and Response Letters in Obsidian | Void Vera">
+<meta property="og:description" content="Break multi-reviewer journal critiques into atomic response items, link every revision to manuscript sections and BibTeX citekeys, and compile clean rebuttal letters offline.">
+<meta property="og:url" content="https://voidvera.com/guides/obsidian-academic-peer-review-response-letters/">
+<meta property="og:image" content="https://voidvera.com/assets/previews/academic-peer-review-kit.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Structuring Academic Peer Reviews and Response Letters in Obsidian | Void Vera">
+<meta name="twitter:description" content="Break multi-reviewer journal critiques into atomic response items, link every revision to manuscript sections and BibTeX citekeys, and compile clean rebuttal letters offline.">
+<meta name="twitter:image" content="https://voidvera.com/assets/previews/academic-peer-review-kit.png">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231D1D1F'/%3E%3Ctext x='16' y='22' text-anchor='middle' fill='%23FFFFFF' font-family='sans-serif' font-weight='700' font-size='18'%3EV%3C/text%3E%3C/svg%3E">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PN06YXVC2F"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-PN06YXVC2F");</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600&family=Geist+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Structuring Academic Peer Reviews and Response Letters in Obsidian", "description": "Break multi-reviewer journal critiques into atomic response items, link every revision to manuscript sections and BibTeX citekeys, and compile clean rebuttal letters offline.", "url": "https://voidvera.com/guides/obsidian-academic-peer-review-response-letters/", "image": "https://voidvera.com/assets/previews/academic-peer-review-kit.png", "datePublished": "2026-12-30", "dateModified": "2026-12-30", "author": {"@type": "Organization", "name": "Void Vera Studio", "url": "https://voidvera.com/"}, "publisher": {"@type": "Organization", "name": "Void Vera Studio", "url": "https://voidvera.com/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://voidvera.com/guides/obsidian-academic-peer-review-response-letters/"}}</script>
+<style>
+  :root {
+    --vv-bg: #FFFFFF; --vv-surface: #F5F5F7; --vv-dark-bg: #000000; --vv-dark-surface: #1D1D1F;
+    --vv-text: #1D1D1F; --vv-text-sec: #6E6E73; --vv-border: #D2D2D7;
+    --vv-accent: #0071E3; --vv-accent-hover: #0077ED; --vv-success: #1D8A4E;
+    --vv-success-bg: rgba(29, 138, 78, 0.12);
+    --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    --r-card: 18px; --r-pill: 980px;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--vv-bg); color: var(--vv-text); font-family: var(--font-sans); font-size: 15px; line-height: 1.6; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+  h1, h2, h3, .brand { font-family: var(--font-display); }
+  .mono { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+  a { color: inherit; }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--vv-accent); outline-offset: 2px; }
+  .gnav { position: sticky; top: 0; z-index: 40; background: rgba(255,255,255,0.84); backdrop-filter: saturate(180%) blur(20px); border-bottom: 1px solid rgba(0,0,0,0.08); }
+  .gnav-in { max-width: 1080px; margin: 0 auto; padding: 0 24px; min-height: 52px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .brand { display: inline-flex; align-items: center; gap: 9px; text-decoration: none; font-weight: 700; font-size: 16px; letter-spacing: -0.02em; min-height: 48px; }
+  .brand-dot { width: 22px; height: 22px; border-radius: 6px; background: var(--vv-text); color: #FFF; display: inline-flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700; }
+  .nav-links { display: flex; align-items: center; gap: 4px; }
+  .nav-links a { display: inline-flex; align-items: center; min-height: 48px; padding: 0 11px; font-size: 13px; font-weight: 500; color: var(--vv-text-sec); text-decoration: none; }
+  .nav-links a:hover, .nav-links a.cur { color: var(--vv-text); }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 48px 24px 88px; }
+  .crumb { font-family: var(--font-mono); font-size: 12px; color: var(--vv-text-sec); margin-bottom: 16px; }
+  .crumb a { text-decoration: none; color: var(--vv-accent); }
+  h1 { margin: 0 0 14px; font-size: clamp(32px, 5vw, 52px); font-weight: 700; line-height: 1.06; letter-spacing: -0.035em; }
+  h2 { margin: 44px 0 14px; font-size: clamp(22px, 3vw, 30px); font-weight: 700; letter-spacing: -0.025em; }
+  h3 { margin: 0 0 8px; font-size: 18px; font-weight: 600; letter-spacing: -0.015em; }
+  .lead { font-size: 18px; color: var(--vv-text-sec); max-width: 64ch; margin: 0 0 28px; }
+  .pill { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 22px; border-radius: var(--r-pill); font-size: 14px; font-weight: 600; text-decoration: none; cursor: pointer; border: 1px solid transparent; }
+  .pill-primary { background: var(--vv-accent); color: #FFF; }
+  .pill-primary:hover { background: var(--vv-accent-hover); }
+  .pill-ghost { background: var(--vv-surface); color: var(--vv-text); border-color: var(--vv-border); }
+  .pill-ghost:hover { background: #EBEBF0; }
+  .pill-copied { background: var(--vv-success-bg); color: var(--vv-success); border-color: var(--vv-success); }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin: 20px 0 32px; align-items: center; }
+  .action-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 14px 16px; background: var(--vv-surface); border: 1px solid #E5E5EA; border-radius: var(--r-card); margin: 20px 0 32px; max-width: 100%; }
+  .action-bar .pill { max-width: 100%; white-space: nowrap; }
+  .action-bar .pill-ghost { background: var(--vv-bg); }
+  .action-bar .pill-ghost:hover { background: #EFEFF4; }
+  .brat-chip { font-family: var(--font-mono); font-size: 12px; color: var(--vv-text-sec); background: var(--vv-bg); border: 1px solid var(--vv-border); border-radius: 10px; padding: 6px 10px; max-width: 100%; overflow-wrap: anywhere; }
+  .action-note { flex-basis: 100%; margin: 2px 0 0; font-size: 13px; color: var(--vv-text-sec); }
+  .action-note code { font-family: var(--font-mono); font-size: 12px; color: var(--vv-text); }
+  .kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin: 24px 0 32px; }
+  .kpi { background: var(--vv-surface); border: 1px solid #E5E5EA; border-radius: 14px; padding: 16px 24px; }
+  .kpi-v { font-family: var(--font-display); font-size: 24px; font-weight: 700; font-variant-numeric: tabular-nums; }
+  .kpi-l { font-size: 12px; color: var(--vv-text-sec); margin-top: 4px; }
+  .hero-img { width: 100%; border-radius: var(--r-card); display: block; aspect-ratio: 1200 / 760; object-fit: cover; border: 1px solid #E5E5EA; margin: 24px 0 32px; background: #111214; }
+  .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+  .card { background: var(--vv-surface); border: 1px solid #E5E5EA; border-radius: var(--r-card); padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; }
+  .card p { margin: 0; font-size: 14px; color: var(--vv-text-sec); }
+  .code-box { background: #111214; color: #F5F5F7; border-radius: 12px; padding: 18px 20px; font-family: var(--font-mono); font-size: 13px; overflow-x: auto; line-height: 1.6; }
+  pre.code-box { margin: 16px 0 22px; white-space: pre; max-width: 100%; }
+  pre.code-box code { font-family: inherit; font-size: inherit; color: inherit; }
+  .cta-box { background: var(--vv-surface); border: 1px solid #E5E5EA; border-radius: var(--r-card); padding: 28px; margin: 40px 0 12px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; }
+  .cta-box h2 { margin: 0 0 8px; font-size: 22px; }
+  .cta-box p { margin: 0; font-size: 14px; color: var(--vv-text-sec); max-width: 54ch; }
+  .meta-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+  .badge-sha { display: inline-block; padding: 4px 10px; border-radius: 999px; font-family: var(--font-mono); font-size: 11px; background: #FFFFFF; color: var(--vv-text); border: 1px solid var(--vv-border); }
+  .vault-meta { font-family: var(--font-mono); font-size: 12px; color: var(--vv-text-sec); line-height: 1.7; margin-top: 12px; }
+  .chip-ok { display: inline-block; padding: 3px 10px; border-radius: 999px; font-family: var(--font-mono); font-size: 11px; font-weight: 600; background: var(--vv-success-bg); color: var(--vv-success); }
+  .chip-q { display: inline-block; padding: 3px 10px; border-radius: 999px; font-family: var(--font-mono); font-size: 11px; font-weight: 500; background: var(--vv-surface); color: var(--vv-text-sec); border: 1px solid var(--vv-border); }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th { text-align: left; font-family: var(--font-mono); font-size: 11px; text-transform: uppercase; color: var(--vv-text-sec); padding: 10px 8px; border-bottom: 1px solid var(--vv-border); }
+  td { padding: 12px 8px; border-bottom: 1px solid #ECECEF; vertical-align: top; }
+  .table-wrap { width: 100%; overflow-x: auto; }
+  .prose { max-width: 68ch; color: var(--vv-text-sec); }
+  .prose p { margin: 0 0 16px; }
+  .prose ul, .prose ol { margin: 0 0 18px; padding-left: 20px; }
+  .prose li { margin-bottom: 8px; }
+  footer { background: var(--vv-surface); border-top: 1px solid var(--vv-border); padding: 32px 24px; font-size: 13px; color: var(--vv-text-sec); }
+  .foot-in { max-width: 1040px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+  footer a { color: var(--vv-text-sec); text-decoration: none; }
+  footer a:hover { color: var(--vv-text); text-decoration: underline; }
+  @media (max-width: 820px) { .kpis, .grid-2, .grid-3 { grid-template-columns: 1fr; } }
+  @media (max-width: 640px) { .gnav-in { padding: 0 14px; } .nav-links a { padding: 0 7px; font-size: 12px; } .nav-links .hide-sm { display: none; } .wrap { padding: 32px 16px 64px; } .action-bar { padding: 12px; } .action-bar .pill { flex: 1 1 auto; } }
+</style>
+</head>
+<body>
+<header class="gnav">
+  <div class="gnav-in">
+    <a class="brand" href="/"><span class="brand-dot" aria-hidden="true">V</span><span>Void Vera</span></a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="/#directory">Plugins</a>
+      <a href="/starter-vaults/">Vaults</a>
+      <a href="/guides/" class="cur">Guides</a>
+      <a class="hide-sm" href="/methodology/">Methodology</a>
+      <a class="hide-sm" href="/changelog/">Changelog</a>
+      <a href="https://github.com/void-vera">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+
+  <div class="crumb"><a href="/">Home</a> / <a href="/guides/">Guides</a> / obsidian-academic-peer-review-response-letters</div>
+  <div style="margin-bottom:12px"><span class="chip-q">Academic Research</span></div>
+  <h1>Structuring Academic Peer Reviews and Response Letters in Obsidian</h1>
+  <p class="lead">Break multi-reviewer journal critiques into atomic response items, link every revision to manuscript sections and BibTeX citekeys, and compile clean rebuttal letters offline.</p>
+  
+  <div class="prose">
+    <p>Responding to three anonymous journal reviewers inside a single Word document quickly turns into missed sub-questions, broken line numbers, and mismatched citations. Splitting every reviewer comment into a tracked Markdown note inside Obsidian guarantees that every major and minor concern receives a concrete manuscript edit and a verifiable rebuttal paragraph.</p>
+    <h2>1. Assign deterministic IDs to every reviewer comment</h2>
+    <p>Parse the decision letter into atomic items labeled R1-M1 for Reviewer 1 Major 1, R1-m2 for Minor 2, and ED-1 for Editor remarks. Store severity, status, target manuscript section, and added citekeys in YAML frontmatter so <a href="/plugins/academic-peer-review-kit/">Academic Peer Review Kit</a> and <a href="/plugins/academic-peer-review-log/">Academic Peer Review Log</a> can track completion across revision rounds.</p>
+    <pre class="code-box"><code>---
+type: review_comment
+manuscript_id: MS-2026-NEURO-08
+round: R1
+comment_id: R1-M2
+reviewer: Reviewer 1
+severity: major
+target_section: Methods 2.3
+status: revised
+added_citations:
+  - chen2024bayesian
+  - ortega2025sampling
+---
+
+## Reviewer Comment
+The sample size justification omits power calculations for the subgroup interaction test.
+
+## Author Response
+We added an a priori power analysis in Methods 2.3 (lines 184-196) demonstrating 0.86 power at alpha = 0.05 for the interaction term, citing @chen2024bayesian and @ortega2025sampling.</code></pre>
+    <h2>2. Link rebuttal claims directly to citations and manuscript edits</h2>
+    <p>Editors verify whether your response letter matches the revised text. Whenever a reviewer requests additional literature, resolve every BibTeX key immediately with <a href="/plugins/bibtex-citekey-resolver/">BibTeX Citekey Resolver</a> and check how newly added papers connect to your core argument in <a href="/plugins/academic-citation-graph/">Academic Citation Graph</a>. Before exporting the revised draft, run <a href="/plugins/academic-manuscript-linter/">Academic Manuscript Linter</a> to catch broken section cross-references and <a href="/plugins/markdown-footnote-inspector/">Markdown Footnote Inspector</a> to confirm every footnote aligns cleanly.</p>
+    <h2>3. Compile a clean point-by-point response table</h2>
+    <p>Group completed comment notes by reviewer and severity so the handling editor can scan your changes in under two minutes. Include the exact quoted change or updated figure number directly beneath each response so reviewers do not have to hunt through a redlined PDF.</p>
+    <pre class="code-box"><code>filters:
+  and:
+    - 'type == "review_comment"'
+    - 'manuscript_id == "MS-2026-NEURO-08"'
+    - 'round == "R1"'
+views:
+  - type: table
+    name: R1 Rebuttal Checklist
+    order:
+      - comment_id
+      - severity
+      - target_section
+      - status</code></pre>
+    <h2>4. Audit the final package before portal upload</h2>
+    <p>Run four final checks before submitting your revised files to the journal portal:</p>
+    <ul>
+      <li>Confirm zero review_comment notes remain in open or drafting status across all reviewers.</li>
+      <li>Verify every line number cited in your response letter matches the clean compiled PDF, not the working Markdown draft.</li>
+      <li>Check that every newly cited BibTeX key appears in both the response letter bibliography and the main reference list.</li>
+      <li>Archive the entire R1 folder as read-only so Round 2 critiques can reference earlier responses cleanly.</li>
+    </ul>
+    <p>Download the Academic Zettelkasten vault layout from <a href="/starter-vaults/">Starter Vaults</a> to start with ready-made review templates.</p>
+  </div>
+  <section class="cta-box" aria-label="Starter Vaults">
+    <div>
+      <h2>Manage journal revisions cleanly with Academic Zettelkasten OS</h2>
+      <p>Start from a local research vault containing peer-review templates, citation trackers, and manuscript revision logs.</p>
+    </div>
+    <div class="cta-row" style="margin:0">
+      <a class="pill pill-primary" href="/starter-vaults/">Explore Starter Vaults</a>
+      <a class="pill pill-ghost" href="/#directory">Browse All 170 Plugins</a>
+    </div>
+  </section>
+
+</main>
+<footer>
+  <div class="foot-in">
+    <span>Void Vera Studio. Independent MIT Obsidian plugins and starter vaults.</span>
+    <span><a href="/">Home</a> · <a href="/guides/">Guides</a> · <a href="/methodology/">Methodology</a> · <a href="/changelog/">Changelog</a> · <a href="https://github.com/sponsors/void-vera">Sponsors</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
