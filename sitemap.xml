@@ -146,6 +146,26 @@
   <url><loc>https://voidvera.com/guides/obsidian-academic-peer-review-response-matrix/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/guides/obsidian-vault-property-type-linting-guide/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/guides/obsidian-bases-vs-notion-databases-offline/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/guides/obsidian-bases-revops-forecast-accuracy/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/guides/obsidian-bases-sales-cycle-velocity-audit/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/guides/obsidian-bases-account-expansion-whitespace/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/guides/obsidian-bases-sre-slo-error-budget-burn/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/guides/obsidian-bases-postmortem-action-item-sla/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/guides/obsidian-bases-cloud-capacity-forecasting/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/guides/obsidian-canvas-service-mesh-mtls-audit/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/guides/obsidian-canvas-disaster-recovery-rto-rpo/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/guides/obsidian-academic-thesis-chapter-pacing/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/guides/obsidian-academic-dataset-card-documentation/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/guides/obsidian-bases-weekly-executive-review/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/guides/obsidian-bases-engineering-rfc-adr-log/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/guides/obsidian-bases-customer-interview-synthesis/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/guides/obsidian-bases-saas-pricing-packaging-tests/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/guides/obsidian-bases-vendor-soc2-renewal-audit/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/guides/obsidian-bases-cloud-finops-unit-economics/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/guides/obsidian-canvas-api-gateway-security-audit/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/guides/obsidian-canvas-opportunity-solution-tree/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/guides/obsidian-academic-nih-grant-budget-planner/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/guides/obsidian-vault-heading-anchor-link-hygiene/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-milestone-roadmap/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/academic-abbreviations-index/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/academic-abstract-scorer/</loc><lastmod>2026-12-30</lastmod></url>
@@ -160,6 +180,7 @@
   <url><loc>https://voidvera.com/plugins/academic-conference-tracker/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/academic-doi-enricher/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/academic-dataset-card/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/plugins/academic-dataset-card-audit/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/academic-equation-index/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/academic-ethics-checklist/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/academic-experiment-tracker/</loc><lastmod>2026-12-30</lastmod></url>
@@ -195,6 +216,7 @@
   <url><loc>https://voidvera.com/plugins/academic-syllabus-builder/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/academic-systematic-bias/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/academic-table-latex-export/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/plugins/academic-thesis-chapter-pace/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/academic-thesis-outline/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/academic-zotero-audit/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/academic-zotero-note-tidy/</loc><lastmod>2026-12-30</lastmod></url>
@@ -204,6 +226,7 @@
   <url><loc>https://voidvera.com/plugins/bases-api-changelog/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-api-deprecation/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-arr-waterfall/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/plugins/bases-account-expansion-map/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-agency-capacity/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-architecture-radar/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-asset-inventory/</loc><lastmod>2026-12-30</lastmod></url>
@@ -234,6 +257,7 @@
   <url><loc>https://voidvera.com/plugins/bases-client-onboarding/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-client-retainers/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-clinical-trials/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/plugins/bases-cloud-capacity-plan/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-cloud-finops/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-cloud-finops-unit/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-cohort-ltv/</loc><lastmod>2026-12-30</lastmod></url>
@@ -319,6 +343,7 @@
   <url><loc>https://voidvera.com/plugins/bases-pipeline-coverage/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-podcast-planner/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-portfolio-rebalance/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/plugins/bases-postmortem-action-sla/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-pricing-experiment/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-pricing-tiers/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-procurement-rfp/</loc><lastmod>2026-12-30</lastmod></url>
@@ -336,6 +361,7 @@
   <url><loc>https://voidvera.com/plugins/bases-release-notes/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-release-train/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-retainer-tracker/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/plugins/bases-revops-forecast-bias/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-revenue-cohort/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-risk-register/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-roadmap-quarter/</loc><lastmod>2026-12-30</lastmod></url>
@@ -346,9 +372,11 @@
   <url><loc>https://voidvera.com/plugins/bases-sla-monitor/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-soc2-evidence/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-sow-tracker/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/plugins/bases-sre-slo-burn-tracker/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-saas-magic-number/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-saas-unit-econ/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-sales-comp/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://voidvera.com/plugins/bases-sales-cycle-velocity/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-sales-quota-attainment/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-schema-migrator/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://voidvera.com/plugins/bases-security-vulns/</loc><lastmod>2026-12-30</lastmod></url>
