@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Observational Cohort Study STROBE Tracker in Obsidian | Void Vera</title>
+<meta name="description" content="Audit observational cohort studies against all 22 STROBE checklist items in Obsidian with participant flow records, confounder logs, and manuscript links.">
+<link rel="canonical" href="https://voidvera.com/guides/obsidian-academic-cohort-study-strobe/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Void Vera">
+<meta property="og:title" content="Observational Cohort Study STROBE Tracker in Obsidian | Void Vera">
+<meta property="og:description" content="Audit observational cohort studies against all 22 STROBE checklist items in Obsidian with participant flow records, confounder logs, and manuscript links.">
+<meta property="og:url" content="https://voidvera.com/guides/obsidian-academic-cohort-study-strobe/">
+<meta property="og:image" content="https://voidvera.com/assets/previews/academic-experiment-tracker.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Observational Cohort Study STROBE Tracker in Obsidian | Void Vera">
+<meta name="twitter:description" content="Audit observational cohort studies against all 22 STROBE checklist items in Obsidian with participant flow records, confounder logs, and manuscript links.">
+<meta name="twitter:image" content="https://voidvera.com/assets/previews/academic-experiment-tracker.png">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231D1D1F'/%3E%3Ctext x='16' y='22' text-anchor='middle' fill='%23FFFFFF' font-family='sans-serif' font-weight='700' font-size='18'%3EV%3C/text%3E%3C/svg%3E">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PN06YXVC2F"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-PN06YXVC2F");</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600&family=Geist+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Observational Cohort Study STROBE Tracker in Obsidian", "description": "Audit observational cohort studies against all 22 STROBE checklist items in Obsidian with participant flow records, confounder logs, and manuscript links.", "url": "https://voidvera.com/guides/obsidian-academic-cohort-study-strobe/", "image": "https://voidvera.com/assets/previews/academic-experiment-tracker.png", "datePublished": "2026-12-30", "dateModified": "2026-12-30", "author": {"@type": "Organization", "name": "Void Vera Studio", "url": "https://voidvera.com/"}, "publisher": {"@type": "Organization", "name": "Void Vera Studio", "url": "https://voidvera.com/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://voidvera.com/guides/obsidian-academic-cohort-study-strobe/"}}</script>
+<style>
+  :root {
+    --vv-bg: #FFFFFF; --vv-surface: #F5F5F7; --vv-dark-bg: #000000; --vv-dark-surface: #1D1D1F;
+    --vv-text: #1D1D1F; --vv-text-sec: #6E6E73; --vv-border: #D2D2D7;
+    --vv-accent: #0071E3; --vv-accent-hover: #0077ED; --vv-success: #1D8A4E;
+    --vv-success-bg: rgba(29, 138, 78, 0.12);
+    --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    --r-card: 18px; --r-pill: 980px;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--vv-bg); color: var(--vv-text); font-family: var(--font-sans); font-size: 15px; line-height: 1.6; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+  h1, h2, h3, .brand { font-family: var(--font-display); }
+  .mono { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+  a { color: inherit; }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--vv-accent); outline-offset: 2px; }
+  .gnav { position: sticky; top: 0; z-index: 40; background: rgba(255,255,255,0.84); backdrop-filter: saturate(180%) blur(20px); border-bottom: 1px solid rgba(0,0,0,0.08); }
+  .gnav-in { max-width: 1080px; margin: 0 auto; padding: 0 24px; min-height: 52px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .brand { display: inline-flex; align-items: center; gap: 9px; text-decoration: none; font-weight: 700; font-size: 16px; letter-spacing: -0.02em; min-height: 48px; }
+  .brand-dot { width: 22px; height: 22px; border-radius: 6px; background: var(--vv-text); color: #FFF; display: inline-flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700; }
+  .nav-links { display: flex; align-items: center; gap: 4px; }
+  .nav-links a { display: inline-flex; align-items: center; min-height: 48px; padding: 0 11px; font-size: 13px; font-weight: 500; color: var(--vv-text-sec); text-decoration: none; }
+  .nav-links a:hover, .nav-links a.cur { color: var(--vv-text); }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 48px 24px 88px; }
+  .crumb { font-family: var(--font-mono); font-size: 12px; color: var(--vv-text-sec); margin-bottom: 16px; }
+  .crumb a { text-decoration: none; color: var(--vv-accent); }
+  h1 { margin: 0 0 14px; font-size: clamp(32px, 5vw, 52px); font-weight: 700; line-height: 1.06; letter-spacing: -0.035em; }
+  h2 { margin: 44px 0 14px; font-size: clamp(22px, 3vw, 30px); font-weight: 700; letter-spacing: -0.025em; }
+  h3 { margin: 0 0 8px; font-size: 18px; font-weight: 600; letter-spacing: -0.015em; }
+  .lead { font-size: 18px; color: var(--vv-text-sec); max-width: 64ch; margin: 0 0 28px; }
+  .pill { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 22px; border-radius: var(--r-pill); font-size: 14px; font-weight: 600; text-decoration: none; cursor: pointer; border: 1px solid transparent; }
+  .pill-primary { background: var(--vv-accent); color: #FFF; }
+  .pill-primary:hover { background: var(--vv-accent-hover); }
+  .pill-ghost { background: var(--vv-surface); color: var(--vv-text); border-color: var(--vv-border); }
+  .pill-ghost:hover { background: #EBEBF0; }
+  .pill-copied { background: var(--vv-success-bg); color: var(--vv-success); border-color: var(--vv-success); }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin: 20px 0 32px; align-items: center; }
+  .action-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 14px 16px; background: var(--vv-surface); border: 1px solid #E5E5EA; border-radius: var(--r-card); margin: 20px 0 32px; max-width: 100%; }
+  .action-bar .pill { max-width: 100%; white-space: nowrap; }
+  .action-bar .pill-ghost { background: var(--vv-bg); }
+  .action-bar .pill-ghost:hover { background: #EFEFF4; }
+  .brat-chip { font-family: var(--font-mono); font-size: 12px; color: var(--vv-text-sec); background: var(--vv-bg); border: 1px solid var(--vv-border); border-radius: 10px; padding: 6px 10px; max-width: 100%; overflow-wrap: anywhere; }
+  .action-note { flex-basis: 100%; margin: 2px 0 0; font-size: 13px; color: var(--vv-text-sec); }
+  .action-note code { font-family: var(--font-mono); font-size: 12px; color: var(--vv-text); }
+  .kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin: 24px 0 32px; }
+  .kpi { background: var(--vv-surface); border: 1px solid #E5E5EA; border-radius: 14px; padding: 16px 24px; }
+  .kpi-v { font-family: var(--font-display); font-size: 24px; font-weight: 700; font-variant-numeric: tabular-nums; }
+  .kpi-l { font-size: 12px; color: var(--vv-text-sec); margin-top: 4px; }
+  .hero-img { width: 100%; border-radius: var(--r-card); display: block; aspect-ratio: 1200 / 760; object-fit: cover; border: 1px solid #E5E5EA; margin: 24px 0 32px; background: #111214; }
+  .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+  .card { background: var(--vv-surface); border: 1px solid #E5E5EA; border-radius: var(--r-card); padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; }
+  .card p { margin: 0; font-size: 14px; color: var(--vv-text-sec); }
+  .code-box { background: #111214; color: #F5F5F7; border-radius: 12px; padding: 18px 20px; font-family: var(--font-mono); font-size: 13px; overflow-x: auto; line-height: 1.6; }
+  pre.code-box { margin: 16px 0 22px; white-space: pre; max-width: 100%; }
+  pre.code-box code { font-family: inherit; font-size: inherit; color: inherit; }
+  .cta-box { background: var(--vv-surface); border: 1px solid #E5E5EA; border-radius: var(--r-card); padding: 28px; margin: 40px 0 12px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; }
+  .cta-box h2 { margin: 0 0 8px; font-size: 22px; }
+  .cta-box p { margin: 0; font-size: 14px; color: var(--vv-text-sec); max-width: 54ch; }
+  .meta-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+  .badge-sha { display: inline-block; padding: 4px 10px; border-radius: 999px; font-family: var(--font-mono); font-size: 11px; background: #FFFFFF; color: var(--vv-text); border: 1px solid var(--vv-border); }
+  .vault-meta { font-family: var(--font-mono); font-size: 12px; color: var(--vv-text-sec); line-height: 1.7; margin-top: 12px; }
+  .chip-ok { display: inline-block; padding: 3px 10px; border-radius: 999px; font-family: var(--font-mono); font-size: 11px; font-weight: 600; background: var(--vv-success-bg); color: var(--vv-success); }
+  .chip-q { display: inline-block; padding: 3px 10px; border-radius: 999px; font-family: var(--font-mono); font-size: 11px; font-weight: 500; background: var(--vv-surface); color: var(--vv-text-sec); border: 1px solid var(--vv-border); }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th { text-align: left; font-family: var(--font-mono); font-size: 11px; text-transform: uppercase; color: var(--vv-text-sec); padding: 10px 8px; border-bottom: 1px solid var(--vv-border); }
+  td { padding: 12px 8px; border-bottom: 1px solid #ECECEF; vertical-align: top; }
+  .table-wrap { width: 100%; overflow-x: auto; }
+  .prose { max-width: 68ch; color: var(--vv-text-sec); }
+  .prose p { margin: 0 0 16px; }
+  .prose ul, .prose ol { margin: 0 0 18px; padding-left: 20px; }
+  .prose li { margin-bottom: 8px; }
+  footer { background: var(--vv-surface); border-top: 1px solid var(--vv-border); padding: 32px 24px; font-size: 13px; color: var(--vv-text-sec); }
+  .foot-in { max-width: 1040px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+  footer a { color: var(--vv-text-sec); text-decoration: none; }
+  footer a:hover { color: var(--vv-text); text-decoration: underline; }
+  @media (max-width: 820px) { .kpis, .grid-2, .grid-3 { grid-template-columns: 1fr; } }
+  @media (max-width: 640px) { .gnav-in { padding: 0 14px; } .nav-links a { padding: 0 7px; font-size: 12px; } .nav-links .hide-sm { display: none; } .wrap { padding: 32px 16px 64px; } .action-bar { padding: 12px; } .action-bar .pill { flex: 1 1 auto; } }
+</style>
+</head>
+<body>
+<header class="gnav">
+  <div class="gnav-in">
+    <a class="brand" href="/"><span class="brand-dot" aria-hidden="true">V</span><span>Void Vera</span></a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="/#directory">Plugins</a>
+      <a href="/starter-vaults/">Vaults</a>
+      <a href="/guides/" class="cur">Guides</a>
+      <a class="hide-sm" href="/methodology/">Methodology</a>
+      <a class="hide-sm" href="/changelog/">Changelog</a>
+      <a href="https://github.com/void-vera">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+
+  <div class="crumb"><a href="/">Home</a> / <a href="/guides/">Guides</a> / obsidian-academic-cohort-study-strobe</div>
+  <div style="margin-bottom:12px"><span class="chip-q">Academic Research</span></div>
+  <h1>Observational Cohort Study STROBE Tracker in Obsidian</h1>
+  <p class="lead">Audit observational cohort studies against all 22 STROBE checklist items in Obsidian with participant flow records, confounder logs, and manuscript links.</p>
+  
+  <div class="prose">
+    <p>Medical and epidemiology journals routinely bounce observational cohort manuscripts back at desk review because key STROBE reporting items are missing or buried in supplementary PDFs. Reviewers expect exact eligibility dates, loss-to-follow-up counts, confounder selection rationale, and missing-data sensitivity analyses mapped to specific manuscript sections. Managing a STROBE compliance ledger in Obsidian links all 22 checklist items directly to your analysis notebooks, dataset cards, and draft headings.</p>
+    <h2>1. Track each STROBE item as a verifiable compliance note</h2>
+    <p>Create 22 lightweight notes inside <code>Study/STROBE-Checklist/</code> covering Title and Abstract through Funding. Each note records the official item number, section category, draft status, exact manuscript section link, and the underlying analysis script or dataset card that substantiates the reported numbers.</p>
+    <pre class="code-box"><code>---
+type: strobe_item
+item_no: "12d"
+section: methods_statistical
+requirement: "Explain how loss to follow-up was addressed"
+status: verified
+manuscript_anchor: "[[Manuscript-Draft#Statistical Analysis]]"
+evidence_note: "[[Analysis-04-Inverse-Probability-Censoring]]"
+reviewer_owner: "[[Biostatistician Elena]]"
+last_checked: 2026-05-16
+---
+
+## Reported text verification
+- Inverse probability of censoring weights (IPCW) applied for 11.4% 24-month attrition.
+- Complete-case sensitivity model matches primary HR within 0.03 (Supplement Table S3).</code></pre>
+    <h2>2. Monitor submission readiness across all 22 items in a Base</h2>
+    <p>Create <code>Study/STROBE-Compliance.base</code> to filter incomplete checklist items, confirm that every statistical claim links to a real analysis note, and generate the page-and-section table required by journal submission portals.</p>
+    <pre class="code-box"><code>filters:
+  and:
+    - type == "strobe_item"
+formulas:
+  evidence_linked: 'if(evidence_note && manuscript_anchor, "Complete", "Missing Link")'
+  submission_ready: 'if(status == "verified" && evidence_note != "", "Ready", "Action Needed")'
+views:
+  - type: table
+    name: STROBE 22-Item Audit
+    order:
+      - item_no
+      - section
+      - status
+      - formula.evidence_linked
+      - formula.submission_ready</code></pre>
+    <h2>3. Connect dataset provenance, sensitivity runs, and peer review</h2>
+    <p>Document cohort inclusion dates, variable codelists, and missingness rates in <a href="/plugins/academic-dataset-card/">Academic Dataset Card</a> so STROBE items 6, 7, and 12 stay grounded in verifiable metadata. Track primary regression models alongside sensitivity analyses in <a href="/plugins/academic-experiment-tracker/">Academic Experiment Tracker</a> and preserve daily statistical decisions inside <a href="/plugins/academic-lab-notebook/">Academic Lab Notebook</a>.</p>
+    <p>Before uploading to a journal portal, lint headings, tables, and reference consistency with <a href="/plugins/academic-manuscript-linter/">Academic Manuscript Linter</a>. When revisions arrive, map referee critiques directly to affected STROBE items using <a href="/plugins/academic-peer-review-kit/">Academic Peer Review Kit</a>.</p>
+    <h2>4. Four habits that prevent STROBE desk rejections</h2>
+    <ul>
+      <li>Record exact participant counts at every eligibility filter (screened, eligible, enrolled, analyzed) inside a single source-of-truth dataset card.</li>
+      <li>Document why each confounder entered the adjustment model using a directed acyclic graph rather than stepwise p-value selection.</li>
+      <li>Report both unadjusted and confounder-adjusted effect estimates with 95 percent confidence intervals for every primary exposure.</li>
+      <li>Re-verify every <code>manuscript_anchor</code> link after final co-author edits so the submitted STROBE checklist matches final section numbers.</li>
+    </ul>
+    <p>Download academic research vaults in the <a href="/starter-vaults/">Starter Vaults</a> directory.</p>
+  </div>
+
+  <section class="cta-box" aria-label="Starter Vaults">
+    <div>
+      <h2>Pass epidemiology peer review with a verified STROBE audit trail</h2>
+      <p>Download an Obsidian academic starter vault with 22-item STROBE YAML checklists, cohort attrition templates, and reviewer response logs.</p>
+    </div>
+    <div class="cta-row" style="margin:0">
+      <a class="pill pill-primary" href="/starter-vaults/">Explore Starter Vaults</a>
+      <a class="pill pill-ghost" href="/#directory">Browse All 277 Plugins</a>
+    </div>
+  </section>
+
+</main>
+<footer>
+  <div class="foot-in">
+    <span>Void Vera Studio. Independent MIT Obsidian plugins and starter vaults.</span>
+    <span><a href="/">Home</a> · <a href="/guides/">Guides</a> · <a href="/methodology/">Methodology</a> · <a href="/changelog/">Changelog</a> · <a href="https://github.com/sponsors/void-vera">Sponsors</a></span>
+  </div>
+</footer>
+
+</body>
+</html>

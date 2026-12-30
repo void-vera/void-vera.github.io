@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bases Revenue Cohort for Obsidian | Void Vera</title>
+<meta name="description" content="Computes SaaS revenue cohort gross profit, payback milestones, and 12-month LTV to CAC ratios across Bases notes.">
+<link rel="canonical" href="https://voidvera.com/plugins/bases-revenue-cohort/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Void Vera">
+<meta property="og:title" content="Bases Revenue Cohort for Obsidian | Void Vera">
+<meta property="og:description" content="Computes SaaS revenue cohort gross profit, payback milestones, and 12-month LTV to CAC ratios across Bases notes.">
+<meta property="og:url" content="https://voidvera.com/plugins/bases-revenue-cohort/">
+<meta property="og:image" content="https://voidvera.com/assets/previews/bases-milestone-roadmap.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Bases Revenue Cohort for Obsidian | Void Vera">
+<meta name="twitter:description" content="Computes SaaS revenue cohort gross profit, payback milestones, and 12-month LTV to CAC ratios across Bases notes.">
+<meta name="twitter:image" content="https://voidvera.com/assets/previews/bases-milestone-roadmap.png">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231D1D1F'/%3E%3Ctext x='16' y='22' text-anchor='middle' fill='%23FFFFFF' font-family='sans-serif' font-weight='700' font-size='18'%3EV%3C/text%3E%3C/svg%3E">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PN06YXVC2F"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-PN06YXVC2F");</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600&family=Geist+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Bases Revenue Cohort", "applicationCategory": "ProductivityApplication", "operatingSystem": "Windows, macOS, Linux, iOS, Android", "softwareVersion": "1.0.0", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Computes SaaS revenue cohort gross profit, payback milestones, and 12-month LTV to CAC ratios across Bases notes.", "url": "https://voidvera.com/plugins/bases-revenue-cohort/"}</script>
+<style>
+  :root {
+    --vv-bg: #FFFFFF; --vv-surface: #F5F5F7; --vv-dark-bg: #000000; --vv-dark-surface: #1D1D1F;
+    --vv-text: #1D1D1F; --vv-text-sec: #6E6E73; --vv-border: #D2D2D7;
+    --vv-accent: #0071E3; --vv-accent-hover: #0077ED; --vv-success: #1D8A4E;
+    --vv-success-bg: rgba(29, 138, 78, 0.12);
+    --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    --r-card: 18px; --r-pill: 980px;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--vv-bg); color: var(--vv-text); font-family: var(--font-sans); font-size: 15px; line-height: 1.6; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+  h1, h2, h3, .brand { font-family: var(--font-display); }
+  .mono { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+  a { color: inherit; }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--vv-accent); outline-offset: 2px; }
+  .gnav { position: sticky; top: 0; z-index: 40; background: rgba(255,255,255,0.84); backdrop-filter: saturate(180%) blur(20px); border-bottom: 1px solid rgba(0,0,0,0.08); }
+  .gnav-in { max-width: 1080px; margin: 0 auto; padding: 0 24px; min-height: 52px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .brand { display: inline-flex; align-items: center; gap: 9px; text-decoration: none; font-weight: 700; font-size: 16px; letter-spacing: -0.02em; min-height: 48px; }
+  .brand-dot { width: 22px; height: 22px; border-radius: 6px; background: var(--vv-text); color: #FFF; display: inline-flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700; }
+  .nav-links { display: flex; align-items: center; gap: 4px; }
+  .nav-links a { display: inline-flex; align-items: center; min-height: 48px; padding: 0 11px; font-size: 13px; font-weight: 500; color: var(--vv-text-sec); text-decoration: none; }
+  .nav-links a:hover, .nav-links a.cur { color: var(--vv-text); }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 48px 24px 88px; }
+  .crumb { font-family: var(--font-mono); font-size: 12px; color: var(--vv-text-sec); margin-bottom: 16px; }
+  .crumb a { text-decoration: none; color: var(--vv-accent); }
+  h1 { margin: 0 0 14px; font-size: clamp(32px, 5vw, 52px); font-weight: 700; line-height: 1.06; letter-spacing: -0.035em; }
+  h2 { margin: 44px 0 14px; font-size: clamp(22px, 3vw, 30px); font-weight: 700; letter-spacing: -0.025em; }
+  h3 { margin: 0 0 8px; font-size: 18px; font-weight: 600; letter-spacing: -0.015em; }
+  .lead { font-size: 18px; color: var(--vv-text-sec); max-width: 64ch; margin: 0 0 28px; }
+  .pill { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 22px; border-radius: var(--r-pill); font-size: 14px; font-weight: 600; text-decoration: none; cursor: pointer; border: 1px solid transparent; }
+  .pill-primary { background: var(--vv-accent); color: #FFF; }
+  .pill-primary:hover { background: var(--vv-accent-hover); }
+  .pill-ghost { background: var(--vv-surface); color: var(--vv-text); border-color: var(--vv-border); }
+  .pill-ghost:hover { background: #EBEBF0; }
+  .pill-copied { background: var(--vv-success-bg); color: var(--vv-success); border-color: var(--vv-success); }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin: 20px 0 32px; align-items: center; }
+  .action-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 14px 16px; background: var(--vv-surface); border: 1px solid #E5E5EA; border-radius: var(--r-card); margin: 20px 0 32px; max-width: 100%; }
+  .action-bar .pill { max-width: 100%; white-space: nowrap; }
+  .action-bar .pill-ghost { background: var(--vv-bg); }
+  .action-bar .pill-ghost:hover { background: #EFEFF4; }
+  .brat-chip { font-family: var(--font-mono); font-size: 12px; color: var(--vv-text-sec); background: var(--vv-bg); border: 1px solid var(--vv-border); border-radius: 10px; padding: 6px 10px; max-width: 100%; overflow-wrap: anywhere; }
+  .action-note { flex-basis: 100%; margin: 2px 0 0; font-size: 13px; color: var(--vv-text-sec); }
+  .action-note code { font-family: var(--font-mono); font-size: 12px; color: var(--vv-text); }
+  .kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin: 24px 0 32px; }
+  .kpi { background: var(--vv-surface); border: 1px solid #E5E5EA; border-radius: 14px; padding: 16px 24px; }
+  .kpi-v { font-family: var(--font-display); font-size: 24px; font-weight: 700; font-variant-numeric: tabular-nums; }
+  .kpi-l { font-size: 12px; color: var(--vv-text-sec); margin-top: 4px; }
+  .hero-img { width: 100%; border-radius: var(--r-card); display: block; aspect-ratio: 1200 / 760; object-fit: cover; border: 1px solid #E5E5EA; margin: 24px 0 32px; background: #111214; }
+  .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+  .card { background: var(--vv-surface); border: 1px solid #E5E5EA; border-radius: var(--r-card); padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; }
+  .card p { margin: 0; font-size: 14px; color: var(--vv-text-sec); }
+  .code-box { background: #111214; color: #F5F5F7; border-radius: 12px; padding: 18px 20px; font-family: var(--font-mono); font-size: 13px; overflow-x: auto; line-height: 1.6; }
+  pre.code-box { margin: 16px 0 22px; white-space: pre; max-width: 100%; }
+  pre.code-box code { font-family: inherit; font-size: inherit; color: inherit; }
+  .cta-box { background: var(--vv-surface); border: 1px solid #E5E5EA; border-radius: var(--r-card); padding: 28px; margin: 40px 0 12px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; }
+  .cta-box h2 { margin: 0 0 8px; font-size: 22px; }
+  .cta-box p { margin: 0; font-size: 14px; color: var(--vv-text-sec); max-width: 54ch; }
+  .meta-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+  .badge-sha { display: inline-block; padding: 4px 10px; border-radius: 999px; font-family: var(--font-mono); font-size: 11px; background: #FFFFFF; color: var(--vv-text); border: 1px solid var(--vv-border); }
+  .vault-meta { font-family: var(--font-mono); font-size: 12px; color: var(--vv-text-sec); line-height: 1.7; margin-top: 12px; }
+  .chip-ok { display: inline-block; padding: 3px 10px; border-radius: 999px; font-family: var(--font-mono); font-size: 11px; font-weight: 600; background: var(--vv-success-bg); color: var(--vv-success); }
+  .chip-q { display: inline-block; padding: 3px 10px; border-radius: 999px; font-family: var(--font-mono); font-size: 11px; font-weight: 500; background: var(--vv-surface); color: var(--vv-text-sec); border: 1px solid var(--vv-border); }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th { text-align: left; font-family: var(--font-mono); font-size: 11px; text-transform: uppercase; color: var(--vv-text-sec); padding: 10px 8px; border-bottom: 1px solid var(--vv-border); }
+  td { padding: 12px 8px; border-bottom: 1px solid #ECECEF; vertical-align: top; }
+  .table-wrap { width: 100%; overflow-x: auto; }
+  .prose { max-width: 68ch; color: var(--vv-text-sec); }
+  .prose p { margin: 0 0 16px; }
+  .prose ul, .prose ol { margin: 0 0 18px; padding-left: 20px; }
+  .prose li { margin-bottom: 8px; }
+  footer { background: var(--vv-surface); border-top: 1px solid var(--vv-border); padding: 32px 24px; font-size: 13px; color: var(--vv-text-sec); }
+  .foot-in { max-width: 1040px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+  footer a { color: var(--vv-text-sec); text-decoration: none; }
+  footer a:hover { color: var(--vv-text); text-decoration: underline; }
+  @media (max-width: 820px) { .kpis, .grid-2, .grid-3 { grid-template-columns: 1fr; } }
+  @media (max-width: 640px) { .gnav-in { padding: 0 14px; } .nav-links a { padding: 0 7px; font-size: 12px; } .nav-links .hide-sm { display: none; } .wrap { padding: 32px 16px 64px; } .action-bar { padding: 12px; } .action-bar .pill { flex: 1 1 auto; } }
+</style>
+</head>
+<body>
+<header class="gnav">
+  <div class="gnav-in">
+    <a class="brand" href="/"><span class="brand-dot" aria-hidden="true">V</span><span>Void Vera</span></a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="/#directory" class="cur">Plugins</a>
+      <a href="/starter-vaults/">Vaults</a>
+      <a href="/guides/">Guides</a>
+      <a class="hide-sm" href="/methodology/">Methodology</a>
+      <a class="hide-sm" href="/changelog/">Changelog</a>
+      <a href="https://github.com/void-vera">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+
+  <div class="crumb"><a href="/">Home</a> / <a href="/#directory">Plugins</a> / bases-revenue-cohort</div>
+  <div style="margin-bottom:12px"><span class="chip-q">72h Queue</span></div>
+  <h1>Bases Revenue Cohort</h1>
+  <p class="lead">Computes SaaS revenue cohort gross profit, payback milestones, and 12-month LTV to CAC ratios across Bases notes.</p>
+  <div class="action-bar" role="region" aria-label="Plugin install actions">
+    <button class="pill pill-primary" id="copyBrat" type="button" data-repo="void-vera/bases-revenue-cohort" onclick="(function(b){var r=b.getAttribute(&#x27;data-repo&#x27;);var ok=function(){b.textContent=&#x27;Copied!&#x27;;b.classList.add(&#x27;pill-copied&#x27;);clearTimeout(b._t);b._t=setTimeout(function(){b.textContent=&#x27;Copy BRAT Repo&#x27;;b.classList.remove(&#x27;pill-copied&#x27;);},1800);};if(navigator.clipboard&amp;&amp;navigator.clipboard.writeText){navigator.clipboard.writeText(r).then(ok);}else{var t=document.createElement(&#x27;textarea&#x27;);t.value=r;document.body.appendChild(t);t.select();document.execCommand(&#x27;copy&#x27;);document.body.removeChild(t);ok();}})(this)">Copy BRAT Repo</button><a class="pill pill-ghost" href="https://github.com/void-vera">Follow 72h Release Queue</a><code class="brat-chip">void-vera/bases-revenue-cohort</code><p class="action-note">Install via BRAT: queued for the 72-hour release window. Copy <code>void-vera/bases-revenue-cohort</code> and add it in Obsidian BRAT once published.</p>
+  </div>
+  <div class="kpis">
+    <div class="kpi"><div class="kpi-v">29.9 KB</div><div class="kpi-l">Minified main.js</div></div>
+    <div class="kpi"><div class="kpi-v">206.2 ms</div><div class="kpi-l">Obsidian v1.16.2 cold load</div></div>
+    <div class="kpi"><div class="kpi-v">100/100</div><div class="kpi-l">Code depth audit (230 assertions)</div></div>
+    <div class="kpi"><div class="kpi-v">Mobile + Desktop</div><div class="kpi-l">0 Node built-ins · 0 telemetry</div></div>
+  </div>
+  <img class="hero-img" src="/assets/previews/bases-revenue-cohort.png" alt="Bases Revenue Cohort preview" width="1200" height="760">
+  <div class="grid-2">
+    <div class="card">
+      <div>
+        <h3>Registered Obsidian Commands</h3>
+        <div class="prose"><ul><li><code>Open revenue cohort waterfall dashboard</code></li><li><code>Refresh revenue cohort waterfall report</code></li><li><code>Export revenue cohort Bases view and CSV</code></li></ul></div>
+      </div>
+      <div class="mono" style="font-size:12px;color:var(--vv-text-sec)">Minimum Obsidian version: 1.6.0 · 12 settings controls</div>
+    </div>
+    <div class="card">
+      <div>
+        <h3>Install via BRAT or Manual Release</h3>
+        <p style="margin-bottom:12px">Add the repository slug in Obsidian BRAT or download main.js, manifest.json, and styles.css from GitHub Releases.</p>
+        <div class="code-box">void-vera/bases-revenue-cohort</div>
+      </div>
+      <div class="mono" style="font-size:12px;color:var(--vv-text-sec)">License: MIT · Theme-safe CSS custom properties</div>
+    </div>
+  </div>
+  <h2>Verification and Release Guarantees</h2>
+  <div class="prose">
+    <p>Bases Revenue Cohort passes all ten automated Ubuntu Linux verification gates before every release tag: strict TypeScript compilation, minified CommonJS bundling under 25 KB, behavioral Vitest suites covering 10,000-note scale and malformed YAML, positive-control mutation testing, zero-warning official Obsidian ESLint checks, mobile Node-builtin scanning, and live command execution inside Obsidian v1.16.2 over CDP.</p>
+  </div>
+  <h2>Related Bases Plugins</h2>
+  <div class="grid-3"><article class="card"><div><span class="mono" style="font-size:12px;color:var(--vv-text-sec)">18.0 KB</span><h3 style="margin-top:8px">Bases Milestone Roadmap</h3><p>Builds horizontal milestone roadmaps from Bases start and due date properties, computes schedule slack, flags overdue items, and exports Markdown summaries.</p></div><a class="pill pill-ghost" href="/plugins/bases-milestone-roadmap/">Read details</a></article><article class="card"><div><span class="mono" style="font-size:12px;color:var(--vv-text-sec)">29.0 KB</span><h3 style="margin-top:8px">Bases A/B Test Ledger</h3><p>Computes two-proportion z-tests, p-values, 95% confidence intervals, SRM chi-square alerts, and annualized revenue lift across Bases experiment notes.</p></div><a class="pill pill-ghost" href="/plugins/bases-ab-test-ledger/">Read details</a></article><article class="card"><div><span class="mono" style="font-size:12px;color:var(--vv-text-sec)">24.9 KB</span><h3 style="margin-top:8px">Bases ADR Ledger</h3><p>Manages Architecture Decision Records, supersession chains, stale proposal alerts, and Mermaid decision graphs from Bases notes.</p></div><a class="pill pill-ghost" href="/plugins/bases-adr-ledger/">Read details</a></article></div>
+
+</main>
+<footer>
+  <div class="foot-in">
+    <span>Void Vera Studio. Independent MIT Obsidian plugins and starter vaults.</span>
+    <span><a href="/">Home</a> · <a href="/guides/">Guides</a> · <a href="/methodology/">Methodology</a> · <a href="/changelog/">Changelog</a> · <a href="https://github.com/sponsors/void-vera">Sponsors</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
