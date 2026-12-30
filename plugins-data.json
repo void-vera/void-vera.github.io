@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-30T15:04:18+08:00",
-  "total": 330,
+  "updated_at": "2026-12-30T15:33:56+08:00",
+  "total": 339,
   "live_count": 1,
-  "avg_kb": 26.9,
+  "avg_kb": 27.0,
   "plugins": [
     {
       "id": "bases-milestone-roadmap",
@@ -52,7 +52,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 8.2
+      "onload_ms": 8
     },
     {
       "id": "academic-abstract-scorer",
@@ -77,7 +77,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 20.3
+      "onload_ms": 27.2
     },
     {
       "id": "academic-bibtex-dedupe",
@@ -102,7 +102,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 31
+      "onload_ms": 40.3
     },
     {
       "id": "academic-citation-audit",
@@ -127,7 +127,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": 27.4
+      "onload_ms": 28.3
     },
     {
       "id": "academic-citation-graph",
@@ -152,7 +152,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 27.2
+      "onload_ms": 26.6
     },
     {
       "id": "academic-citation-style-lint",
@@ -177,7 +177,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": 48.7
+      "onload_ms": 53.7
     },
     {
       "id": "academic-claim-evidence-map",
@@ -202,7 +202,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 25.7
+      "onload_ms": 28.1
     },
     {
       "id": "academic-coauthor-tracker",
@@ -227,7 +227,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 21.6
+      "onload_ms": 22.6
     },
     {
       "id": "academic-code-repro",
@@ -252,7 +252,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 20.6
+      "onload_ms": 21.3
     },
     {
       "id": "academic-cohort-study",
@@ -277,7 +277,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 17,
-      "onload_ms": 22.4
+      "onload_ms": 25.9
     },
     {
       "id": "academic-conference-tracker",
@@ -302,7 +302,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 25.8
+      "onload_ms": 24.5
     },
     {
       "id": "academic-doi-enricher",
@@ -327,7 +327,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": 23.5
+      "onload_ms": 24.6
     },
     {
       "id": "academic-dataset-card",
@@ -352,7 +352,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 24.8
+      "onload_ms": 20.8
     },
     {
       "id": "academic-equation-index",
@@ -377,7 +377,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 25.6
+      "onload_ms": 44.4
     },
     {
       "id": "academic-ethics-checklist",
@@ -402,7 +402,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": 45.3
+      "onload_ms": 42.1
     },
     {
       "id": "academic-experiment-tracker",
@@ -427,7 +427,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 17,
-      "onload_ms": 29.6
+      "onload_ms": 26.3
     },
     {
       "id": "academic-figure-index",
@@ -452,7 +452,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 45.4
+      "onload_ms": 26.3
     },
     {
       "id": "academic-footnote-checker",
@@ -477,7 +477,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 32.1
+      "onload_ms": 29
     },
     {
       "id": "academic-glossary-builder",
@@ -502,7 +502,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 16,
-      "onload_ms": 45.5
+      "onload_ms": 34.3
     },
     {
       "id": "academic-grant-budget",
@@ -527,7 +527,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 23.8
+      "onload_ms": 25.4
     },
     {
       "id": "academic-grant-budget-calc",
@@ -552,7 +552,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 43.1
+      "onload_ms": 33.9
     },
     {
       "id": "academic-grant-milestones",
@@ -577,7 +577,32 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 22
+      "onload_ms": 27.9
+    },
+    {
+      "id": "academic-irb-protocol-audit",
+      "name": "Academic IRB Protocol Audit",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "academic",
+      "kb": 29.9,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/academic-irb-protocol-audit/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/academic-irb-protocol-audit.png",
+      "desc": "Audit human-subjects IRB protocols in Bases frontmatter, flagging 30/60/90-day expirations, enrollment cap overruns, and consent amendments with Markdown and CSV exports.",
+      "score": 100,
+      "expects": 212,
+      "commands": [
+        "Open IRB protocol audit dashboard",
+        "Export IRB compliance brief and base view",
+        "Export IRB protocol audit CSV"
+      ],
+      "cmd_count": 3,
+      "settings_count": 14,
+      "onload_ms": null
     },
     {
       "id": "academic-journal-fit-matrix",
@@ -602,7 +627,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 19,
-      "onload_ms": 28
+      "onload_ms": 25.4
     },
     {
       "id": "academic-lab-notebook",
@@ -627,7 +652,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 32.8
+      "onload_ms": 40.5
     },
     {
       "id": "academic-literature-gaps",
@@ -652,7 +677,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 25.4
+      "onload_ms": 26.7
     },
     {
       "id": "academic-literature-matrix",
@@ -677,7 +702,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 44
+      "onload_ms": 23.2
     },
     {
       "id": "academic-manuscript-linter",
@@ -702,7 +727,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 17,
-      "onload_ms": 29.9
+      "onload_ms": 29.7
     },
     {
       "id": "academic-meta-analysis",
@@ -727,7 +752,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 30.7
+      "onload_ms": 28.3
     },
     {
       "id": "academic-meta-forest",
@@ -752,7 +777,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 29.4
+      "onload_ms": 30.2
     },
     {
       "id": "academic-pdf-outline-sync",
@@ -777,7 +802,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 28.8
+      "onload_ms": 29.5
     },
     {
       "id": "academic-prisma-screening",
@@ -802,7 +827,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 31.2
+      "onload_ms": 52.1
     },
     {
       "id": "academic-peer-review",
@@ -827,7 +852,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 32.6
+      "onload_ms": 31.5
     },
     {
       "id": "academic-peer-review-kit",
@@ -852,7 +877,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 29.9
+      "onload_ms": 29.8
     },
     {
       "id": "academic-peer-review-log",
@@ -877,7 +902,32 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 30.1
+      "onload_ms": 30.7
+    },
+    {
+      "id": "academic-peer-review-tracker",
+      "name": "Academic Peer Review Tracker",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "academic",
+      "kb": 29.7,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/academic-peer-review-tracker/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/academic-peer-review-tracker.png",
+      "desc": "Tracks journal and conference peer-review revision cycles from Bases reviewer-comment notes, computing revision readiness, blocking major counts, rebuttal letters, base views, and CSV exports.",
+      "score": 100,
+      "expects": 223,
+      "commands": [
+        "Open peer review revision dashboard",
+        "Export rebuttal letter and base view",
+        "Export peer review comments to CSV"
+      ],
+      "cmd_count": 3,
+      "settings_count": 12,
+      "onload_ms": 40.6
     },
     {
       "id": "academic-poster-planner",
@@ -902,7 +952,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 49.6
+      "onload_ms": 30.8
     },
     {
       "id": "academic-power-calc",
@@ -927,7 +977,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": 33.7
+      "onload_ms": 49.8
     },
     {
       "id": "academic-prereg-audit",
@@ -952,7 +1002,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": 50.9
+      "onload_ms": 30.5
     },
     {
       "id": "academic-protocol-diff",
@@ -977,7 +1027,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 50.9
+      "onload_ms": 31.4
     },
     {
       "id": "academic-reading-matrix",
@@ -1002,7 +1052,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 31.1
+      "onload_ms": 55.1
     },
     {
       "id": "academic-rebuttal-tracker",
@@ -1027,7 +1077,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 39.6
+      "onload_ms": 45.5
     },
     {
       "id": "academic-reproducibility",
@@ -1052,7 +1102,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 32.3
+      "onload_ms": 37
     },
     {
       "id": "academic-reproducibility-check",
@@ -1077,7 +1127,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 5,
-      "onload_ms": 55.3
+      "onload_ms": 62.7
     },
     {
       "id": "academic-review-matrix",
@@ -1102,7 +1152,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": 30.1
+      "onload_ms": 30.5
     },
     {
       "id": "academic-syllabus-builder",
@@ -1127,7 +1177,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 31.3
+      "onload_ms": 26.3
     },
     {
       "id": "academic-systematic-bias",
@@ -1152,7 +1202,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 34.4
+      "onload_ms": 34.9
     },
     {
       "id": "academic-table-latex-export",
@@ -1177,7 +1227,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 18,
-      "onload_ms": 37.5
+      "onload_ms": 30
     },
     {
       "id": "academic-thesis-outline",
@@ -1202,7 +1252,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 41.8
+      "onload_ms": 33.2
     },
     {
       "id": "academic-zotero-audit",
@@ -1227,7 +1277,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 25.3
+      "onload_ms": 30.3
     },
     {
       "id": "academic-zotero-note-tidy",
@@ -1252,7 +1302,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 8,
-      "onload_ms": 30.2
+      "onload_ms": 50.8
     },
     {
       "id": "attachment-dedup-cleaner",
@@ -1277,7 +1327,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 26.9
+      "onload_ms": 766.2
     },
     {
       "id": "bases-ab-test-ledger",
@@ -1302,7 +1352,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": 49.9
+      "onload_ms": 128.2
     },
     {
       "id": "bases-adr-ledger",
@@ -1327,7 +1377,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 28.7
+      "onload_ms": 189.6
     },
     {
       "id": "bases-api-changelog",
@@ -1352,7 +1402,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 29.3
+      "onload_ms": 153.1
     },
     {
       "id": "bases-api-deprecation",
@@ -1377,7 +1427,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 27.3
+      "onload_ms": 140.6
     },
     {
       "id": "bases-arr-waterfall",
@@ -1402,7 +1452,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 33
+      "onload_ms": 136.9
     },
     {
       "id": "bases-agency-capacity",
@@ -1427,7 +1477,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 25
+      "onload_ms": 130.8
     },
     {
       "id": "bases-architecture-radar",
@@ -1452,7 +1502,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 42.5
+      "onload_ms": 149.8
     },
     {
       "id": "bases-asset-inventory",
@@ -1477,7 +1527,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 27.3
+      "onload_ms": 114.1
     },
     {
       "id": "bases-backlink-rollup",
@@ -1502,7 +1552,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 19,
-      "onload_ms": 34.2
+      "onload_ms": 161.7
     },
     {
       "id": "bases-board-deck-kpi",
@@ -1527,7 +1577,32 @@
       ],
       "cmd_count": 3,
       "settings_count": 16,
-      "onload_ms": 88
+      "onload_ms": 148.5
+    },
+    {
+      "id": "bases-board-deck-metrics",
+      "name": "Bases Board Deck Metrics",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 29.8,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-board-deck-metrics/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-board-deck-metrics.png",
+      "desc": "Compiles quarterly board-deck scorecards from Bases operating notes, computing Plan vs Actual variance, ARR per FTE, Rule of 40, briefs, and CSVs.",
+      "score": 100,
+      "expects": 217,
+      "commands": [
+        "Open board deck metrics scorecard",
+        "Compile quarterly board deck brief",
+        "Export board deck base view and CSV"
+      ],
+      "cmd_count": 3,
+      "settings_count": 17,
+      "onload_ms": 127.5
     },
     {
       "id": "bases-board-pack",
@@ -1552,7 +1627,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 56.6
+      "onload_ms": 143.5
     },
     {
       "id": "bases-book-pipeline",
@@ -1577,7 +1652,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 51.4
+      "onload_ms": 200.1
     },
     {
       "id": "bases-book-tracker",
@@ -1602,7 +1677,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 67.5
+      "onload_ms": 170.2
     },
     {
       "id": "bases-budget-tracker",
@@ -1627,7 +1702,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 39.1
+      "onload_ms": 142.5
     },
     {
       "id": "bases-budget-variance",
@@ -1652,7 +1727,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 55.1
+      "onload_ms": 169.6
     },
     {
       "id": "bases-bug-triage",
@@ -1677,7 +1752,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 54.9
+      "onload_ms": 145.8
     },
     {
       "id": "bases-bug-triage-sla",
@@ -1702,7 +1777,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 57.1
+      "onload_ms": 157.9
     },
     {
       "id": "bases-burn-runway-model",
@@ -1727,7 +1802,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": 73.6
+      "onload_ms": 182.5
     },
     {
       "id": "bases-crm-deal-room",
@@ -1752,7 +1827,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 239.4
+      "onload_ms": null
     },
     {
       "id": "bases-crm-pipeline",
@@ -1777,7 +1852,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 202.8
+      "onload_ms": null
     },
     {
       "id": "bases-csv-sync-bridge",
@@ -1802,7 +1877,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 259.3
+      "onload_ms": null
     },
     {
       "id": "bases-calendar-heatmap",
@@ -1828,7 +1903,32 @@
       ],
       "cmd_count": 4,
       "settings_count": 8,
-      "onload_ms": 56
+      "onload_ms": 159.2
+    },
+    {
+      "id": "bases-cap-table-dilution",
+      "name": "Bases Cap Table Dilution",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 29.9,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-cap-table-dilution/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-cap-table-dilution.png",
+      "desc": "Models startup cap tables, post-money SAFE conversions, option-pool top-ups, and Series A/B dilution waterfalls from Bases stakeholder notes, computing fully-diluted ownership, exit waterfalls, .base views, and CSVs.",
+      "score": 100,
+      "expects": 156,
+      "commands": [
+        "Open cap table dashboard",
+        "Generate cap table brief",
+        "Export cap table CSVs"
+      ],
+      "cmd_count": 3,
+      "settings_count": 14,
+      "onload_ms": 147.6
     },
     {
       "id": "bases-cap-table-sim",
@@ -1853,7 +1953,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 90.6
+      "onload_ms": 171.5
     },
     {
       "id": "bases-capacity-planner",
@@ -1878,7 +1978,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 148.4
+      "onload_ms": 154.1
     },
     {
       "id": "bases-cashflow-forecast",
@@ -1903,7 +2003,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 120.3
+      "onload_ms": 189.2
     },
     {
       "id": "bases-changelog-builder",
@@ -1928,7 +2028,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 89.6
+      "onload_ms": 173.6
     },
     {
       "id": "bases-changelog-diff",
@@ -1953,7 +2053,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 83.4
+      "onload_ms": 192.7
     },
     {
       "id": "bases-chemical-inventory",
@@ -1978,7 +2078,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 137.3
+      "onload_ms": 182.6
     },
     {
       "id": "bases-churn-reasons",
@@ -2003,7 +2103,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 111.4
+      "onload_ms": 171.4
     },
     {
       "id": "bases-churn-tracker",
@@ -2028,7 +2128,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 106
+      "onload_ms": 283.6
     },
     {
       "id": "bases-client-onboarding",
@@ -2053,7 +2153,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 124.4
+      "onload_ms": 182.5
     },
     {
       "id": "bases-client-retainers",
@@ -2078,7 +2178,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": 163.7
+      "onload_ms": 179.2
     },
     {
       "id": "bases-clinical-trials",
@@ -2103,7 +2203,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 16,
-      "onload_ms": 112.8
+      "onload_ms": 190.8
     },
     {
       "id": "bases-cloud-finops",
@@ -2128,7 +2228,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 136.3
+      "onload_ms": 184.6
     },
     {
       "id": "bases-cloud-finops-unit",
@@ -2153,7 +2253,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": 119
+      "onload_ms": 171.9
     },
     {
       "id": "bases-cohort-ltv",
@@ -2178,7 +2278,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": 156.2
+      "onload_ms": 177.1
     },
     {
       "id": "bases-cohort-ltv-cac",
@@ -2203,7 +2303,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 133.5
+      "onload_ms": 189.1
     },
     {
       "id": "bases-cohort-retention",
@@ -2228,7 +2328,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 177.1
+      "onload_ms": 208.4
     },
     {
       "id": "bases-compliance-audit",
@@ -2253,7 +2353,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 140.9
+      "onload_ms": 192
     },
     {
       "id": "bases-compliance-control-map",
@@ -2278,7 +2378,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 143.6
+      "onload_ms": 202.4
     },
     {
       "id": "bases-conditional-rules",
@@ -2304,7 +2404,7 @@
       ],
       "cmd_count": 4,
       "settings_count": 15,
-      "onload_ms": 179.9
+      "onload_ms": 192.9
     },
     {
       "id": "bases-content-calendar",
@@ -2329,7 +2429,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 158.7
+      "onload_ms": 225.8
     },
     {
       "id": "bases-content-roi",
@@ -2354,7 +2454,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 17,
-      "onload_ms": 165.6
+      "onload_ms": 205.6
     },
     {
       "id": "bases-content-seo-roi",
@@ -2379,7 +2479,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 214.5
+      "onload_ms": 211.6
     },
     {
       "id": "bases-contract-renewal",
@@ -2404,7 +2504,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 16,
-      "onload_ms": 187.1
+      "onload_ms": 216.2
     },
     {
       "id": "bases-contract-renewals",
@@ -2429,7 +2529,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 427.2
+      "onload_ms": 285.7
     },
     {
       "id": "bases-contract-sla",
@@ -2454,7 +2554,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 16,
-      "onload_ms": 204.6
+      "onload_ms": null
     },
     {
       "id": "bases-customer-churn-postmortem",
@@ -2479,7 +2579,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": 242.2
+      "onload_ms": null
     },
     {
       "id": "bases-customer-health",
@@ -2504,7 +2604,32 @@
       ],
       "cmd_count": 3,
       "settings_count": 18,
-      "onload_ms": 240.6
+      "onload_ms": null
+    },
+    {
+      "id": "bases-customer-health-pulse",
+      "name": "Bases Customer Health Pulse",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 29.9,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-customer-health-pulse/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-customer-health-pulse.png",
+      "desc": "Computes weighted B2B customer health scores and churn early-warning alerts from Bases account frontmatter, surfacing ARR-at-risk save queues, CS briefs, .base views, and CSVs.",
+      "score": 100,
+      "expects": 229,
+      "commands": [
+        "Open customer health pulse dashboard",
+        "Refresh customer health brief",
+        "Export customer health .base view and CSVs"
+      ],
+      "cmd_count": 3,
+      "settings_count": 14,
+      "onload_ms": null
     },
     {
       "id": "bases-customer-onboarding",
@@ -2529,7 +2654,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 248.4
+      "onload_ms": null
     },
     {
       "id": "bases-dora-metrics",
@@ -2554,7 +2679,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 282.9
+      "onload_ms": null
     },
     {
       "id": "bases-data-retention",
@@ -2579,7 +2704,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 257.4
+      "onload_ms": null
     },
     {
       "id": "bases-dataview-migrator",
@@ -2604,7 +2729,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 287.8
+      "onload_ms": null
     },
     {
       "id": "bases-date-math-helper",
@@ -2629,7 +2754,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 16,
-      "onload_ms": 311
+      "onload_ms": null
     },
     {
       "id": "bases-deal-velocity",
@@ -2654,7 +2779,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 306.8
+      "onload_ms": null
     },
     {
       "id": "bases-decision-log",
@@ -2679,7 +2804,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 267.7
+      "onload_ms": null
     },
     {
       "id": "bases-dependency-matrix",
@@ -2704,7 +2829,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 252.8
+      "onload_ms": null
     },
     {
       "id": "bases-deploy-frequency",
@@ -2729,7 +2854,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 256.9
+      "onload_ms": null
     },
     {
       "id": "bases-design-system-audit",
@@ -2754,7 +2879,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 16,
-      "onload_ms": 270.2
+      "onload_ms": null
     },
     {
       "id": "bases-duplicate-finder",
@@ -2779,7 +2904,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 296.9
+      "onload_ms": null
     },
     {
       "id": "bases-duplicate-guard",
@@ -2804,7 +2929,32 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 414.6
+      "onload_ms": null
+    },
+    {
+      "id": "bases-enterprise-deal-desk",
+      "name": "Bases Enterprise Deal Desk",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 29.8,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-enterprise-deal-desk/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-enterprise-deal-desk.png",
+      "desc": "Audit B2B deal-desk approvals from Bases quote notes, flagging out-of-policy discounts, Net-60/90 cash-flow drag, and CFO or VP Finance sign-offs with modal filters, memos, .base views, and CSV exports.",
+      "score": 100,
+      "expects": 225,
+      "commands": [
+        "Open enterprise deal-desk audit modal",
+        "Generate or update deal-desk audit memo",
+        "Export Bases view and RFC 4180 CSV"
+      ],
+      "cmd_count": 3,
+      "settings_count": 15,
+      "onload_ms": null
     },
     {
       "id": "bases-equipment-calib",
@@ -4861,6 +5011,31 @@
       "onload_ms": null
     },
     {
+      "id": "bases-saas-magic-number",
+      "name": "Bases SaaS Magic Number",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 29.9,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-saas-magic-number/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-saas-magic-number.png",
+      "desc": "Computes SaaS Magic Number, Bessemer Efficiency Score, GTM payback months, and channel sales efficiency from Bases quarterly finance notes.",
+      "score": 100,
+      "expects": 207,
+      "commands": [
+        "Open SaaS magic number dashboard",
+        "Upsert GTM efficiency memo",
+        "Export Bases view and CSV files"
+      ],
+      "cmd_count": 3,
+      "settings_count": 14,
+      "onload_ms": null
+    },
+    {
       "id": "bases-saas-unit-econ",
       "name": "Bases SaaS Unit Econ",
       "version": "1.0.0",
@@ -5910,6 +6085,31 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
+      "onload_ms": null
+    },
+    {
+      "id": "canvas-data-pipeline-lineage",
+      "name": "Canvas Data Pipeline Lineage",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "canvas",
+      "kb": 29.9,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/canvas-data-pipeline-lineage/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/canvas-data-pipeline-lineage.png",
+      "desc": "Audits ETL and ELT data pipeline lineage graphs in JSON Canvas 1.0 files for circular DAGs, unmasked PII in public marts, broken schema contracts, and high-blast-radius tables.",
+      "score": 100,
+      "expects": 155,
+      "commands": [
+        "Audit active lineage graph",
+        "Upsert governance brief to Markdown note",
+        "Export lineage audit to RFC 4180 CSV"
+      ],
+      "cmd_count": 3,
+      "settings_count": 5,
       "onload_ms": null
     },
     {
@@ -8067,6 +8267,31 @@
       ],
       "cmd_count": 3,
       "settings_count": 20,
+      "onload_ms": null
+    },
+    {
+      "id": "vault-property-type-linter",
+      "name": "Vault Property Type Linter",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "hygiene",
+      "kb": 29.8,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/vault-property-type-linter/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/vault-property-type-linter.png",
+      "desc": "Lints YAML frontmatter property type consistency across vaults, flagging string, number, boolean, list, and ISO-date drift that breaks Bases formulas and filters, with modal review, Markdown reports, .base views, and CSV export.",
+      "score": 100,
+      "expects": 203,
+      "commands": [
+        "Open property type lint report",
+        "Check active note property types",
+        "Export property type lint report, base, and CSV"
+      ],
+      "cmd_count": 3,
+      "settings_count": 6,
       "onload_ms": null
     },
     {
