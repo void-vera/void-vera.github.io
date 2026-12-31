@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "2026-01",
+  "name": "voidvera-obsidian-bases",
+  "displayName": "Void Vera Obsidian Bases Ecosystem",
+  "version": "1.0.0",
+  "description": "Local-first MIT catalog of 420 E2E-verified Obsidian plugins, 16 Starter Vaults, and 6 offline Obsidian Bases converters.",
+  "homepage": "https://voidvera.com/",
+  "license": "MIT",
+  "discovery": {
+    "llmsTxt": "https://voidvera.com/llms.txt",
+    "llmsFullTxt": "https://voidvera.com/llms-full.txt",
+    "catalogJson": "https://voidvera.com/plugins-data.json",
+    "atomFeed": "https://voidvera.com/feed.xml",
+    "sitemap": "https://voidvera.com/sitemap.xml"
+  },
+  "capabilities": [
+    {
+      "id": "dataview-to-bases",
+      "url": "https://voidvera.com/tools/dataview-to-bases/",
+      "mode": "offline-browser"
+    },
+    {
+      "id": "csv-to-bases",
+      "url": "https://voidvera.com/tools/csv-to-bases/",
+      "mode": "offline-browser"
+    },
+    {
+      "id": "notion-to-bases",
+      "url": "https://voidvera.com/tools/notion-to-bases/",
+      "mode": "offline-browser"
+    },
+    {
+      "id": "zotero-bibtex-to-bases",
+      "url": "https://voidvera.com/tools/zotero-bibtex-to-bases/",
+      "mode": "offline-browser"
+    }
+  ],
+  "repositories": {
+    "github": "https://github.com/void-vera",
+    "gitlab": "https://gitlab.com/void-vera"
+  },
+  "updatedAt": "2026-12-31"
+}

@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://voidvera.com/sitemap.xml
+# LLM Index: https://voidvera.com/llms.txt
