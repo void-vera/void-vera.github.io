@@ -621,7 +621,7 @@ views:
       var first=(inp.value.split(/
 ?
 /)[0]||"name,status").split(",").map(function(s){return s.trim().replace(/[^A-Za-z0-9_\-]/g,"_");}).filter(Boolean);
-      var lines=["filters:","  and:",'    - file.inFolder("01-Imports")',"views:","  - type: table","    name: Imported CSV Base","    order:","      - file.name"];
+      var lines=["# Generated locally with https://voidvera.com/tools/csv-to-bases/ (MIT)","filters:","  and:",'    - file.inFolder("01-Imports")',"views:","  - type: table","    name: Imported CSV Base","    order:","      - file.name"];
       first.forEach(function(c){ lines.push("      - "+c); });
       out.textContent=lines.join("
 ");

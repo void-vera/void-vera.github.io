@@ -622,7 +622,7 @@ views:
       var cols=inp.value.split(/
 ?
 /).map(function(s){return s.trim().toLowerCase().replace(/[^a-z0-9]+/g,"_").replace(/^_|_$/g,"");}).filter(Boolean);
-      var lines=["filters:","  and:",'    - file.inFolder("01-Notion-Migration")',"views:","  - type: table","    name: Notion Migrated View","    order:","      - file.name"];
+      var lines=["# Generated locally with https://voidvera.com/tools/notion-to-bases/ (MIT)","filters:","  and:",'    - file.inFolder("01-Notion-Migration")',"views:","  - type: table","    name: Notion Migrated View","    order:","      - file.name"];
       cols.forEach(function(c){ lines.push("      - "+c); });
       out.textContent=lines.join("
 ");
