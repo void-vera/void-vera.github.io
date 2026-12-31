@@ -24,18 +24,18 @@
 - [Obsidian Bases Command OS](https://voidvera.com/starter-vaults/): 47 verified files, $29 standalone or included in the all-access bundle.
 - [Academic Research Citation Vault](https://voidvera.com/starter-vaults/): 42 verified files, $29 standalone or included in the all-access bundle.
 - [Canvas Visual Thinking Studio](https://voidvera.com/starter-vaults/): 28 verified files, $19 standalone or included in the all-access bundle.
-- [Engineering & DevOps Command Vault](https://voidvera.com/starter-vaults/): 28 verified files, $29 standalone or included in the all-access bundle.
-- [Solo Agency Operations Vault](https://voidvera.com/starter-vaults/): 29 verified files, $29 standalone or included in the all-access bundle.
-- [Product Manager OS Vault](https://voidvera.com/starter-vaults/): 28 verified files, $29 standalone or included in the all-access bundle.
-- [PhD Dissertation & Lab Vault](https://voidvera.com/starter-vaults/): 31 verified files, $29 standalone or included in the all-access bundle.
-- [Zotero & LaTeX Paper Factory](https://voidvera.com/starter-vaults/): 33 verified files, $29 standalone or included in the all-access bundle.
-- [Founder & Investor Data Room](https://voidvera.com/starter-vaults/): 33 verified files, $29 standalone or included in the all-access bundle.
-- [Executive Second Brain OS](https://voidvera.com/starter-vaults/): 32 verified files, $29 standalone or included in the all-access bundle.
-- [SaaS Revenue Ops Vault](https://voidvera.com/starter-vaults/): 37 verified files, $29 standalone or included in the all-access bundle.
-- [Security Compliance & GRC Vault](https://voidvera.com/starter-vaults/): 36 verified files, $29 standalone or included in the all-access bundle.
-- [Startup Finance & Board Deck OS](https://voidvera.com/starter-vaults/): 40 verified files, $29 standalone or included in the all-access bundle.
-- [AI Engineering & Prompt Ops Vault](https://voidvera.com/starter-vaults/): 44 verified files, $29 standalone or included in the all-access bundle.
-- [Legal, GRC & Vendor Risk Vault](https://voidvera.com/starter-vaults/): 45 verified files, $29 standalone or included in the all-access bundle.
+- [Engineering & DevOps Command Vault](https://voidvera.com/starter-vaults/): 48 verified files, $29 standalone or included in the all-access bundle.
+- [Solo Agency Operations Vault](https://voidvera.com/starter-vaults/): 49 verified files, $29 standalone or included in the all-access bundle.
+- [Product Manager OS Vault](https://voidvera.com/starter-vaults/): 48 verified files, $29 standalone or included in the all-access bundle.
+- [PhD Dissertation & Lab Vault](https://voidvera.com/starter-vaults/): 51 verified files, $29 standalone or included in the all-access bundle.
+- [Zotero & LaTeX Paper Factory](https://voidvera.com/starter-vaults/): 53 verified files, $29 standalone or included in the all-access bundle.
+- [Founder & Investor Data Room](https://voidvera.com/starter-vaults/): 53 verified files, $29 standalone or included in the all-access bundle.
+- [Executive Second Brain OS](https://voidvera.com/starter-vaults/): 52 verified files, $29 standalone or included in the all-access bundle.
+- [SaaS Revenue Ops Vault](https://voidvera.com/starter-vaults/): 57 verified files, $29 standalone or included in the all-access bundle.
+- [Security Compliance & GRC Vault](https://voidvera.com/starter-vaults/): 56 verified files, $29 standalone or included in the all-access bundle.
+- [Startup Finance & Board Deck OS](https://voidvera.com/starter-vaults/): 60 verified files, $29 standalone or included in the all-access bundle.
+- [AI Engineering & Prompt Ops Vault](https://voidvera.com/starter-vaults/): 64 verified files, $29 standalone or included in the all-access bundle.
+- [Legal, GRC & Vendor Risk Vault](https://voidvera.com/starter-vaults/): 65 verified files, $29 standalone or included in the all-access bundle.
 
 ## Obsidian Guides (220)
 
