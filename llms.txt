@@ -21,9 +21,9 @@
 
 ## Companion Starter Vaults (15)
 
-- [Obsidian Bases Command OS](https://voidvera.com/starter-vaults/): 22 verified files, $29 standalone or included in the all-access bundle.
-- [Academic Research Citation Vault](https://voidvera.com/starter-vaults/): 12 verified files, $29 standalone or included in the all-access bundle.
-- [Canvas Visual Thinking Studio](https://voidvera.com/starter-vaults/): 8 verified files, $19 standalone or included in the all-access bundle.
+- [Obsidian Bases Command OS](https://voidvera.com/starter-vaults/): 47 verified files, $29 standalone or included in the all-access bundle.
+- [Academic Research Citation Vault](https://voidvera.com/starter-vaults/): 42 verified files, $29 standalone or included in the all-access bundle.
+- [Canvas Visual Thinking Studio](https://voidvera.com/starter-vaults/): 28 verified files, $19 standalone or included in the all-access bundle.
 - [Engineering & DevOps Command Vault](https://voidvera.com/starter-vaults/): 28 verified files, $29 standalone or included in the all-access bundle.
 - [Solo Agency Operations Vault](https://voidvera.com/starter-vaults/): 29 verified files, $29 standalone or included in the all-access bundle.
 - [Product Manager OS Vault](https://voidvera.com/starter-vaults/): 28 verified files, $29 standalone or included in the all-access bundle.
