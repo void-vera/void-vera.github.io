@@ -1,6 +1,6 @@
 # Void Vera
 
-> Independent studio publishing 420 offline MIT Obsidian plugins, 220 technical guides, 15 verified Starter Vaults, and zero-backend browser tools for Obsidian Bases, JSON Canvas, and Academic workflows. Updated 2026-12-31.
+> Independent studio publishing 420 offline MIT Obsidian plugins, 220 technical guides, 15 verified Starter Vaults, and zero-backend browser tools for Obsidian Bases, JSON Canvas, and Academic workflows. Updated 2027-01-01.
 
 ## Interactive Browser Tools
 
