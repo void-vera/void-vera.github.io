@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Academic Research, PhD and Zotero LaTeX Vaults for Obsidian | Void Vera</title>
+<meta name="description" content="Minimalist offline Obsidian Bases vaults and MIT plugins for PhD students, post-docs, and university research labs using Zotero and LaTeX.">
+<link rel="canonical" href="https://voidvera.com/academic-lab/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Void Vera">
+<meta property="og:title" content="Academic Research, PhD and Zotero LaTeX Vaults for Obsidian | Void Vera">
+<meta property="og:description" content="Minimalist offline Obsidian Bases vaults and MIT plugins for PhD students, post-docs, and university research labs using Zotero and LaTeX.">
+<meta property="og:url" content="https://voidvera.com/academic-lab/">
+<meta property="og:image" content="https://voidvera.com/assets/previews/bases-milestone-roadmap.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Academic Research, PhD and Zotero LaTeX Vaults for Obsidian | Void Vera">
+<meta name="twitter:description" content="Minimalist offline Obsidian Bases vaults and MIT plugins for PhD students, post-docs, and university research labs using Zotero and LaTeX.">
+<meta name="twitter:image" content="https://voidvera.com/assets/previews/bases-milestone-roadmap.png">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2309090B'/%3E%3Cpath d='M7.5 9h4.3l4.2 11.2L20.2 9h4.3l-6.8 15h-3.4L7.5 9z' fill='%23FFFFFF'/%3E%3C/svg%3E">
+<link rel="alternate" type="application/atom+xml" title="Void Vera Atom Feed" href="https://voidvera.com/feed.xml">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PN06YXVC2F"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-PN06YXVC2F");</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --vv-bg: #FFFFFF;
+    --vv-surface: #FAFAFA;
+    --vv-surface-alt: #F4F4F5;
+    --vv-dark-bg: #09090B;
+    --vv-dark-surface: #18181B;
+    --vv-ink-text: #FAFAFA;
+    --vv-ink-muted: #A1A1AA;
+    --vv-text: #09090B;
+    --vv-text-sec: #52525B;
+    --vv-text-muted: #63636E;
+    --vv-border: #E4E4E7;
+    --vv-border-strong: #D4D4D8;
+    --vv-accent: #09090B;
+    --vv-accent-hover: #27272A;
+    --vv-accent-subtle: #F4F4F5;
+    --vv-accent-dark: #FFFFFF;
+    --vv-accent-dark-hover: #E4E4E7;
+    --vv-success: #15803D;
+    --vv-success-bg: #DCFCE7;
+    --font-display: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --font-sans: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    --r-card: 12px;
+    --r-btn: 8px;
+    --r-pill: 8px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--vv-bg);
+    color: var(--vv-text);
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  h1, h2, h3, .brand { font-family: var(--font-display); color: var(--vv-text); }
+  .mono { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+  a { color: inherit; }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--vv-text); outline-offset: 2px; }
+
+  .gnav {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--vv-border);
+  }
+  .gnav-in {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 24px;
+    min-height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    letter-spacing: -0.02em;
+    min-height: 48px;
+    color: var(--vv-text);
+    flex-shrink: 0;
+  }
+  .brand-mark { width: 24px; height: 24px; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .nav-links { display: flex; align-items: center; gap: 2px; }
+  .nav-links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 48px;
+    padding: 0 12px;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--vv-text-sec);
+    text-decoration: none;
+    border-radius: 6px;
+    transition: color 0.12s ease, background 0.12s ease;
+  }
+  .nav-links a:hover { color: var(--vv-text); background: var(--vv-surface-alt); }
+  .nav-links a.cur { color: var(--vv-text); font-weight: 600; background: var(--vv-surface-alt); }
+  .nav-links a.nav-cta {
+    margin-left: 8px;
+    min-height: 38px;
+    padding: 0 14px;
+    background: var(--vv-accent);
+    color: #FFFFFF;
+    font-weight: 500;
+    border-radius: var(--r-btn);
+  }
+  .nav-links a.nav-cta:hover { background: var(--vv-accent-hover); color: #FFFFFF; }
+
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 48px 24px 96px; }
+  .crumb {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    color: var(--vv-text-muted);
+    margin-bottom: 20px;
+  }
+  .crumb a { text-decoration: none; color: var(--vv-text-sec); border-bottom: 1px solid var(--vv-border-strong); }
+  .crumb a:hover { color: var(--vv-text); border-color: var(--vv-text); }
+
+  h1 {
+    margin: 0 0 16px;
+    font-size: clamp(34px, 4.8vw, 52px);
+    font-weight: 600;
+    line-height: 1.06;
+    letter-spacing: -0.035em;
+  }
+  h2 {
+    margin: 56px 0 16px;
+    font-size: clamp(24px, 3vw, 32px);
+    font-weight: 600;
+    line-height: 1.15;
+    letter-spacing: -0.025em;
+  }
+  h3 {
+    margin: 0 0 8px;
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    line-height: 1.3;
+  }
+  .lead {
+    font-size: 16px;
+    color: var(--vv-text-sec);
+    max-width: 62ch;
+    margin: 0 0 28px;
+    line-height: 1.62;
+  }
+
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 48px;
+    padding: 0 20px;
+    border-radius: var(--r-btn);
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    cursor: pointer;
+    border: 1px solid transparent;
+    transition: background 0.12s ease, border-color 0.12s ease, color 0.12s ease;
+  }
+  .pill-primary { background: var(--vv-accent); color: #FFFFFF; border-color: var(--vv-accent); }
+  .pill-primary:hover { background: var(--vv-accent-hover); border-color: var(--vv-accent-hover); }
+  .pill-dark-primary { background: #FFFFFF; color: #09090B; border-color: #FFFFFF; font-weight: 600; }
+  .pill-dark-primary:hover { background: #E4E4E7; border-color: #E4E4E7; }
+  .pill-ghost { background: #FFFFFF; color: var(--vv-text); border-color: var(--vv-border-strong); }
+  .pill-ghost:hover { background: var(--vv-surface-alt); border-color: var(--vv-text); }
+  .pill-dark-ghost { background: transparent; color: var(--vv-ink-text); border-color: #3F3F46; }
+  .pill-dark-ghost:hover { background: #18181B; border-color: #FAFAFA; }
+  .pill-copied { background: var(--vv-success-bg) !important; color: var(--vv-success) !important; border-color: var(--vv-success) !important; }
+
+  .cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin: 24px 0 32px; align-items: center; }
+  .action-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    padding: 16px;
+    background: var(--vv-surface);
+    border: 1px solid var(--vv-border);
+    border-radius: var(--r-card);
+    margin: 20px 0 32px;
+    max-width: 100%;
+  }
+  .action-bar .pill { max-width: 100%; white-space: nowrap; }
+  .brat-chip {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    color: var(--vv-text-sec);
+    background: #FFFFFF;
+    border: 1px solid var(--vv-border);
+    border-radius: 6px;
+    padding: 8px 12px;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+  .action-note { flex-basis: 100%; margin: 4px 0 0; font-size: 13px; color: var(--vv-text-muted); }
+  .action-note code { font-family: var(--font-mono); font-size: 12px; color: var(--vv-text); }
+
+  .kpis {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    border-top: 1px solid var(--vv-border);
+    border-bottom: 1px solid var(--vv-border);
+    margin: 32px 0 40px;
+    background: #FFFFFF;
+  }
+  .kpi {
+    padding: 20px 22px;
+    border-right: 1px solid var(--vv-border);
+  }
+  .kpi:last-child { border-right: none; }
+  .kpi-v {
+    font-family: var(--font-mono);
+    font-size: 24px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    font-variant-numeric: tabular-nums;
+    color: var(--vv-text);
+  }
+  .kpi-l { font-size: 13px; color: var(--vv-text-muted); margin-top: 4px; }
+
+  .hero-img {
+    width: 100%;
+    border-radius: var(--r-card);
+    display: block;
+    aspect-ratio: 1200 / 760;
+    object-fit: cover;
+    border: 1px solid var(--vv-border);
+    margin: 24px 0 32px;
+    background: var(--vv-dark-bg);
+  }
+
+  .oss-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    gap: 40px;
+    align-items: start;
+    padding: 8px 0 24px;
+  }
+  .eyebrow-meta {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--vv-text-muted);
+    margin-bottom: 14px;
+  }
+  .specimen {
+    background: var(--vv-dark-bg);
+    color: var(--vv-ink-text);
+    border-radius: var(--r-card);
+    border: 1px solid #27272A;
+    overflow: hidden;
+  }
+  .specimen-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 11px 16px;
+    background: var(--vv-dark-surface);
+    border-bottom: 1px solid #27272A;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--vv-ink-muted);
+  }
+  .specimen-tag {
+    padding: 2px 7px;
+    border-radius: 4px;
+    border: 1px solid #3F3F46;
+    color: #E4E4E7;
+    font-size: 11px;
+  }
+  .specimen-pre {
+    margin: 0;
+    padding: 18px 20px;
+    font-family: var(--font-mono);
+    font-size: 13px;
+    line-height: 1.62;
+    color: #E4E4E7;
+    overflow-x: auto;
+  }
+  .specimen-pre .k { color: #FAFAFA; font-weight: 600; }
+  .specimen-pre .s { color: #A1A1AA; }
+  .specimen-pre .c { color: #71717A; }
+  .specimen-foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 16px;
+    background: var(--vv-dark-surface);
+    border-top: 1px solid #27272A;
+    flex-wrap: wrap;
+  }
+  .specimen-cmd {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--vv-ink-text);
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+  .copy-mini {
+    min-height: 38px;
+    padding: 0 12px;
+    border-radius: 6px;
+    border: 1px solid #3F3F46;
+    background: #27272A;
+    color: #FAFAFA;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .copy-mini:hover { background: #3F3F46; border-color: #FAFAFA; }
+
+  .filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 12px 0 24px;
+  }
+  .filter-pill {
+    min-height: 48px;
+    padding: 0 14px;
+    border-radius: 8px;
+    border: 1px solid var(--vv-border);
+    background: #FFFFFF;
+    color: var(--vv-text-sec);
+    font-family: var(--font-sans);
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.12s ease, color 0.12s ease, border-color 0.12s ease;
+  }
+  .filter-pill:hover { border-color: var(--vv-text); color: var(--vv-text); }
+  .filter-pill.active {
+    background: var(--vv-text);
+    color: #FFFFFF;
+    border-color: var(--vv-text);
+  }
+
+  .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .card {
+    background: #FFFFFF;
+    border: 1px solid var(--vv-border);
+    border-radius: var(--r-card);
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 16px;
+    transition: border-color 0.12s ease;
+  }
+  .card:hover { border-color: var(--vv-text); }
+  .card p { margin: 0; font-size: 14px; color: var(--vv-text-sec); line-height: 1.58; }
+  .card-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    padding-top: 12px;
+    border-top: 1px solid var(--vv-border);
+  }
+  .clone-inline {
+    display: inline-flex;
+    align-items: center;
+    min-height: 48px;
+    padding: 0 14px;
+    border-radius: 6px;
+    border: 1px solid var(--vv-border-strong);
+    background: var(--vv-surface);
+    color: var(--vv-text);
+    font-family: var(--font-mono);
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+  }
+  .clone-inline:hover { border-color: var(--vv-text); background: var(--vv-surface-alt); }
+  .text-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 48px;
+    padding: 0 6px;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--vv-text);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    text-decoration-color: var(--vv-border-strong);
+  }
+  .text-link:hover { text-decoration-color: var(--vv-text); }
+
+  .code-box {
+    background: var(--vv-dark-bg);
+    color: var(--vv-ink-text);
+    border-radius: 10px;
+    padding: 18px 20px;
+    font-family: var(--font-mono);
+    font-size: 13px;
+    overflow-x: auto;
+    line-height: 1.6;
+    border: 1px solid #27272A;
+  }
+  pre.code-box { margin: 16px 0 22px; white-space: pre; max-width: 100%; }
+  pre.code-box code { font-family: inherit; font-size: inherit; color: inherit; }
+
+  .cta-box {
+    background: var(--vv-dark-bg);
+    color: var(--vv-ink-text);
+    border: 1px solid #27272A;
+    border-radius: var(--r-card);
+    padding: 36px;
+    margin: 56px 0 16px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+  }
+  .cta-box h2 { margin: 0 0 10px; font-size: clamp(24px, 3vw, 32px); color: #FAFAFA; }
+  .cta-box p { margin: 0; font-size: 15px; color: var(--vv-ink-muted); max-width: 56ch; line-height: 1.6; }
+  .cta-terms { font-family: var(--font-mono); font-size: 12px; color: var(--vv-ink-muted); margin-top: 10px; }
+
+  .meta-row { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0; }
+  .badge-sha {
+    display: inline-block;
+    padding: 4px 9px;
+    border-radius: 6px;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    background: var(--vv-surface);
+    color: var(--vv-text);
+    border: 1px solid var(--vv-border);
+  }
+  .vault-meta {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--vv-text-muted);
+    line-height: 1.65;
+    margin-top: 10px;
+  }
+  .chip-ok {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    font-weight: 500;
+    background: var(--vv-success-bg);
+    color: var(--vv-success);
+  }
+  .chip-q {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    font-weight: 500;
+    background: var(--vv-surface-alt);
+    color: var(--vv-text-sec);
+    border: 1px solid var(--vv-border);
+  }
+
+  table { width: 100%; border-collapse: collapse; font-size: 14px; background: #FFFFFF; }
+  th {
+    text-align: left;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--vv-text-muted);
+    background: var(--vv-surface);
+    padding: 12px 14px;
+    border-bottom: 1px solid var(--vv-border);
+  }
+  td { padding: 14px; border-bottom: 1px solid var(--vv-border); vertical-align: middle; }
+  .table-wrap { width: 100%; overflow-x: auto; border: 1px solid var(--vv-border); border-radius: var(--r-card); }
+
+  .prose { max-width: 66ch; color: var(--vv-text-sec); }
+  .prose p { margin: 0 0 16px; }
+  .prose ul, .prose ol { margin: 0 0 18px; padding-left: 20px; }
+  .prose li { margin-bottom: 8px; }
+
+  footer {
+    background: var(--vv-surface);
+    border-top: 1px solid var(--vv-border);
+    padding: 36px 24px;
+    font-size: 13px;
+    color: var(--vv-text-muted);
+  }
+  .foot-in { max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px; }
+  footer a { color: var(--vv-text-sec); text-decoration: none; }
+  footer a:hover { color: var(--vv-text); text-decoration: underline; }
+  .foot-cta { font-weight: 600; color: var(--vv-text); text-decoration: underline; text-underline-offset: 3px; }
+
+  .sticky-bar {
+    display: none;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 50;
+    height: 64px;
+    padding: 0 16px;
+    background: var(--vv-dark-bg);
+    color: var(--vv-ink-text);
+    border-top: 1px solid #27272A;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .sticky-bar.show { display: flex; }
+  .sticky-bar-txt { font-size: 14px; font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .sticky-bar .pill { min-height: 44px; padding: 0 16px; font-size: 14px; flex-shrink: 0; }
+
+  @media (max-width: 900px) {
+    .oss-hero { grid-template-columns: 1fr; gap: 24px; }
+    .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .kpi:nth-child(2) { border-right: none; }
+    .kpi:nth-child(1), .kpi:nth-child(2) { border-bottom: 1px solid var(--vv-border); }
+    .grid-2, .grid-3 { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 767px) {
+    body { padding-bottom: 72px; }
+  }
+  @media (max-width: 640px) {
+    .gnav-in { padding: 0 14px; min-height: 56px; }
+    .nav-links a { padding: 0 8px; font-size: 13px; }
+    .nav-links a.nav-cta { padding: 0 12px; font-size: 13px; margin-left: 4px; }
+    .nav-links .hide-sm { display: none; }
+    .wrap { padding: 28px 16px 64px; }
+    .cta-box { padding: 24px 20px; }
+    .kpi { padding: 16px 14px; }
+    .kpi-v { font-size: 20px; }
+  }
+</style>
+</head>
+<body>
+<header class="gnav">
+  <div class="gnav-in">
+    <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="32" height="32" rx="6" fill="#09090B"/><path d="M7.5 9h4.3l4.2 11.2L20.2 9h4.3l-6.8 15h-3.4L7.5 9z" fill="#FFFFFF"/></svg></span><span>Void Vera</span></a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="/#directory">Plugins</a>
+      <a href="/tools/">Tools</a>
+      <a href="/oss/">OSS</a>
+      <a href="/guides/">Guides</a>
+      <a class="hide-sm" href="/methodology/">Methodology</a>
+      <a class="hide-sm" href="/changelog/">Changelog</a>
+      <a class="nav-cta" href="/starter-vaults/" data-cta="header_get_vaults">Get Vaults</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+
+  <div class="crumb"><a href="/">Home</a> / Academic Research Lab</div>
+  <h1>Obsidian Bases for PhD Researchers and Academic Labs</h1>
+  <p class="lead">Zero productivity bloat. Clean numbered folders, Better BibTeX citekey alignment, native Obsidian Bases literature matrices, and LaTeX export bridges built for real thesis and paper deadlines.</p>
+  <div class="grid-2">
+    <div class="card">
+      <h3>Individual Researcher Pack ($29 once)</h3>
+      <p>Includes Academic Research Citation Vault (42 files, 5 Bases views), PhD Dissertation Vault (51 files, 7 Bases views), or Zotero and LaTeX Paper Factory (53 files, 7 Bases views).</p>
+      <div style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap">
+        <a class="pill pill-primary" href="/starter-vaults/" data-cta="academic_buy_individual">View Academic Vaults ($29)</a>
+        <a class="pill pill-ghost" href="/tools/zotero-bibtex-to-bases/" data-cta="academic_try_bibtex_tool">Try Free BibTeX Converter</a>
+      </div>
+    </div>
+    <div class="card">
+      <h3>University Lab and Grant License ($249 once)</h3>
+      <p>Up to 10 researchers, all 15 Starter Vaults included, clean PDF receipt formatted for university discretionary grant reimbursement, and zero recurring SaaS seat fees.</p>
+      <div style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap">
+        <a class="pill pill-primary" href="/starter-vaults/" data-cta="academic_buy_lab_249">Get Lab License ($249)</a>
+        <a class="pill pill-ghost" href="/starter-vaults/void-vera-bases-lite-free-v1.0.0.zip" data-cta="download_free_vault" download>Download Free Lite Vault ($0)</a>
+      </div>
+    </div>
+  </div>
+  <div class="card" style="margin-top:20px">
+    <h3>Open-Source MIT Academic Plugins Included</h3>
+    <p>Pair with <a href="/plugins/academic-citation-graph/">Academic Citation Graph</a>, <a href="/plugins/academic-doi-enricher/">Academic DOI Enricher</a>, <a href="/plugins/academic-bibtex-dedupe/">Academic BibTeX Dedupe</a>, and <a href="/plugins/academic-table-latex-export/">Academic Table LaTeX Export</a>, all verified 1000/1000 on Obsidian v1.16.2.</p>
+  </div>
+
+</main>
+<footer>
+  <div class="foot-in">
+    <span>Void Vera Studio. Offline MIT Obsidian plugins and verified starter vaults. <a class="foot-cta" href="/starter-vaults/" data-cta="footer_get_vaults">Get 15 Starter Vaults, $79 once</a></span>
+    <span><a href="/">Home</a> · <a href="/starter-vaults/">Vaults</a> · <a href="/tools/">Tools</a> · <a href="/oss/">OSS Hub</a> · <a href="/guides/">Guides</a> · <a href="/llms.txt">llms.txt</a> · <a href="/feed.xml">Atom Feed</a> · <a href="/methodology/">Methodology</a> · <a href="/changelog/">Changelog</a> · <a href="https://github.com/voidvera">GitHub Org</a> · <a href="https://gitlab.com/void-vera">GitLab</a> · <a href="https://github.com/sponsors/void-vera">Sponsors</a></span>
+  </div>
+</footer>
+<div class="sticky-bar" id="vvStickyBar" role="region" aria-label="Quick offer">
+  <span class="sticky-bar-txt">15 Starter Vaults, $79 once</span>
+  <a class="pill pill-dark-primary" href="/starter-vaults/" data-cta="sticky_get_vaults">Get Vaults</a>
+</div>
+<script>document.addEventListener("click",function(e){var el=e.target.closest("[data-cta]");if(!el)return;var id=el.getAttribute("data-cta");try{sessionStorage.setItem("vv_last_cta",id);}catch(_){}if(typeof gtag==="function"){gtag("event","cta_click",{cta_id:id,page_path:location.pathname});}});(function(){var bar=document.getElementById("vvStickyBar");if(!bar)return;function upd(){if(window.innerWidth<768&&window.scrollY>360){bar.classList.add("show");}else{bar.classList.remove("show");}}window.addEventListener("scroll",upd,{passive:true});window.addEventListener("resize",upd,{passive:true});upd();})();</script>
+</body>
+</html>
