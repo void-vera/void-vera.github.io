@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T14:25:20+08:00",
+  "updated_at": "2027-01-01T14:28:14+08:00",
   "total": 420,
   "live_count": 2,
   "avg_kb": 27.5,
@@ -7701,7 +7701,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": null
+      "onload_ms": 55.3
     },
     {
       "id": "canvas-diff-viewer",
@@ -7726,7 +7726,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 74.1
     },
     {
       "id": "canvas-disaster-failover-topology",
@@ -7752,7 +7752,7 @@
       ],
       "cmd_count": 4,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 57.7
     },
     {
       "id": "canvas-disaster-recovery-rto",
@@ -7777,7 +7777,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 19,
-      "onload_ms": null
+      "onload_ms": 167.3
     },
     {
       "id": "canvas-domain-bounded-ctx",
@@ -7802,7 +7802,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 72.2
     },
     {
       "id": "canvas-domain-model",
@@ -7827,7 +7827,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": null
+      "onload_ms": 58.2
     },
     {
       "id": "canvas-erd-designer",
@@ -7852,7 +7852,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": null
+      "onload_ms": 61.2
     },
     {
       "id": "canvas-edge-auditor",
@@ -7877,7 +7877,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": null
+      "onload_ms": 61.4
     },
     {
       "id": "canvas-event-driven-bus",
@@ -7902,7 +7902,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 54
     },
     {
       "id": "canvas-event-flow",
@@ -7927,7 +7927,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 16,
-      "onload_ms": null
+      "onload_ms": 254.6
     },
     {
       "id": "canvas-event-storming",
@@ -7952,7 +7952,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": null
+      "onload_ms": 67.1
     },
     {
       "id": "canvas-event-driven-cqrs",
@@ -7978,7 +7978,7 @@
       ],
       "cmd_count": 4,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 58.1
     },
     {
       "id": "canvas-experiment-tree",
@@ -8003,7 +8003,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 16,
-      "onload_ms": null
+      "onload_ms": 86.7
     },
     {
       "id": "canvas-fault-tree",
@@ -8028,7 +8028,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": null
+      "onload_ms": 62.7
     },
     {
       "id": "canvas-flow-metrics",
@@ -8053,7 +8053,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": null
+      "onload_ms": 48.3
     },
     {
       "id": "canvas-funnel-metrics",
@@ -8078,7 +8078,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": null
+      "onload_ms": 62.2
     },
     {
       "id": "canvas-impact-mapping",
@@ -8103,7 +8103,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": null
+      "onload_ms": 63.9
     },
     {
       "id": "canvas-incident-command-map",
@@ -8128,7 +8128,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 94.4
     },
     {
       "id": "canvas-incident-timeline",
