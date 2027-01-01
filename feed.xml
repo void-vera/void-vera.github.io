@@ -5,7 +5,7 @@
   <link href="https://voidvera.com/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://voidvera.com/" rel="alternate" type="text/html"/>
   <id>https://voidvera.com/feed.xml</id>
-  <updated>2027-01-01T02:59:02Z</updated>
+  <updated>2027-01-01T03:27:17Z</updated>
   <author>
     <name>Void Vera Studio</name>
     <uri>https://voidvera.com/</uri>
@@ -14,7 +14,7 @@
     <title>Interactive Tool: Dataview TABLE to Obsidian Bases Converter</title>
     <link href="https://voidvera.com/tools/dataview-to-bases/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/tools/dataview-to-bases/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="tools"/>
     <summary>Convert Dataview TABLE queries with FROM, WHERE, SORT, and LIMIT clauses into native Obsidian .base YAML files locally in your browser.</summary>
   </entry>
@@ -22,7 +22,7 @@
     <title>Interactive Tool: JSON Canvas 1.0 Schema and Cycle Validator</title>
     <link href="https://voidvera.com/tools/canvas-validator/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/tools/canvas-validator/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="tools"/>
     <summary>Validate Obsidian .canvas files against JSON Canvas 1.0 rules, catch dangling edge references, and detect directed cycles.</summary>
   </entry>
@@ -30,7 +30,7 @@
     <title>Interactive Tool: YAML Frontmatter Linter for Obsidian Bases</title>
     <link href="https://voidvera.com/tools/frontmatter-linter/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/tools/frontmatter-linter/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="tools"/>
     <summary>Lint YAML frontmatter properties, ISO-8601 dates, duplicate keys, and reserved Obsidian list fields locally in your browser.</summary>
   </entry>
@@ -38,7 +38,7 @@
     <title>Bases Dataview Migrator v1.0.1 (28.9 KB)</title>
     <link href="https://voidvera.com/plugins/bases-dataview-migrator/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/bases-dataview-migrator/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Converts Dataview TABLE and LIST DQL blocks and inline key:: value fields into native Bases YAML views and frontmatter safely.</summary>
   </entry>
@@ -46,7 +46,7 @@
     <title>Bases Milestone Roadmap v1.0.1 (18.2 KB)</title>
     <link href="https://voidvera.com/plugins/bases-milestone-roadmap/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/bases-milestone-roadmap/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Builds horizontal milestone roadmaps from Bases start and due date properties, computes schedule slack, flags overdue items, and exports Markdown summaries.</summary>
   </entry>
@@ -54,7 +54,7 @@
     <title>Academic Abbreviations Index v1.0.0 (19.2 KB)</title>
     <link href="https://voidvera.com/plugins/academic-abbreviations-index/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-abbreviations-index/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Extract, verify, and generate sorted acronym and abbreviation glossaries for academic manuscripts.</summary>
   </entry>
@@ -62,7 +62,7 @@
     <title>Academic Ablation Tracker v1.0.0 (29.5 KB)</title>
     <link href="https://voidvera.com/plugins/academic-ablation-tracker/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-ablation-tracker/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Tracks ML ablation studies, component deltas, seed variance, and paired t-test or bootstrap p-values from experiment notes, exporting LaTeX tabular and Markdown tables plus a Base view.</summary>
   </entry>
@@ -70,7 +70,7 @@
     <title>Academic Abstract Scorer v1.0.0 (29.5 KB)</title>
     <link href="https://voidvera.com/plugins/academic-abstract-scorer/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-abstract-scorer/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Scores scientific abstracts for IMRaD structure, venue word limits, jargon density, undefined acronyms, and readability offline.</summary>
   </entry>
@@ -78,7 +78,7 @@
     <title>Academic Benchmark SOTA v1.0.0 (29.9 KB)</title>
     <link href="https://voidvera.com/plugins/academic-benchmark-sota/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-benchmark-sota/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Tracks ML benchmark leaderboards, Pareto accuracy-vs-compute frontiers, and ablation deltas from experiment notes, flagging unreproduced SOTA claims with modal filters, brief upsert, Base views, and CSV export.</summary>
   </entry>
@@ -86,7 +86,7 @@
     <title>Academic BibTeX Dedupe v1.0.0 (29.9 KB)</title>
     <link href="https://voidvera.com/plugins/academic-bibtex-dedupe/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-bibtex-dedupe/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Parses vault BibTeX files and literature notes, normalizes DOIs, detects duplicate citations and metadata conflicts, and exports clean BibTeX, Bases, and CSV.</summary>
   </entry>
@@ -94,7 +94,7 @@
     <title>Academic Citation Audit v1.0.0 (29.9 KB)</title>
     <link href="https://voidvera.com/plugins/academic-citation-audit/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-citation-audit/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Cross-checks manuscript inline citations against BibTeX and literature notes to detect missing references, uncited bloat, self-citation ratio, outdated sources, and retracted keys.</summary>
   </entry>
@@ -102,7 +102,7 @@
     <title>Academic Citation Graph v1.0.0 (18.6 KB)</title>
     <link href="https://voidvera.com/plugins/academic-citation-graph/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-citation-graph/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Maps internal @citekey and wikilink citations across literature notes to surface foundational papers, citation hubs, and uncited drafts locally.</summary>
   </entry>
@@ -110,7 +110,7 @@
     <title>Academic Citation Network Gap v1.0.0 (29.8 KB)</title>
     <link href="https://voidvera.com/plugins/academic-citation-network-gap/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-citation-network-gap/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Analyzes academic literature citation networks across vault notes to detect under-connected topic clusters, isolated foundational papers, stale pre-2020 clusters, and unlinked co-citations, with Markdown memos, Base views, and CSV export.</summary>
   </entry>
@@ -118,7 +118,7 @@
     <title>Academic Citation Style Lint v1.0.0 (25.4 KB)</title>
     <link href="https://voidvera.com/plugins/academic-citation-style-lint/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-citation-style-lint/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Lints Pandoc, LaTeX, APA, and IEEE inline citations across Markdown chapters for mixed styles, punctuation errors, and typos.</summary>
   </entry>
@@ -126,7 +126,7 @@
     <title>Academic Claim Evidence Map v1.0.0 (22.5 KB)</title>
     <link href="https://voidvera.com/plugins/academic-claim-evidence-map/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-claim-evidence-map/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Maps research claims to supporting and contradicting evidence notes, flags unsupported assertions, and exports argument graphs.</summary>
   </entry>
@@ -134,7 +134,7 @@
     <title>Academic Clinical Trial CONSORT v1.0.0 (28.3 KB)</title>
     <link href="https://voidvera.com/plugins/academic-clinical-trial-consort/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-clinical-trial-consort/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Tracks CONSORT 2010 clinical trial participant flow and arm attrition, checks ITT vs per-protocol balance, flags &gt;20% differential attrition, and exports Mermaid flow diagrams, Base views, and CSV.</summary>
   </entry>
@@ -142,7 +142,7 @@
     <title>Academic Coauthor Tracker v1.0.0 (24.2 KB)</title>
     <link href="https://voidvera.com/plugins/academic-coauthor-tracker/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-coauthor-tracker/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Manages manuscript coauthor affiliations, ORCID validation, CRediT contributor roles, and LaTeX or JATS author blocks offline.</summary>
   </entry>
@@ -150,7 +150,7 @@
     <title>Academic Code Repro v1.0.0 (23.0 KB)</title>
     <link href="https://voidvera.com/plugins/academic-code-repro/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-code-repro/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Audits computational paper reproducibility checklists for pinned seeds, container digests, dataset DOIs, and hardware specs.</summary>
   </entry>
@@ -158,7 +158,7 @@
     <title>Academic Cohort Study v1.0.0 (29.9 KB)</title>
     <link href="https://voidvera.com/plugins/academic-cohort-study/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-cohort-study/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Computes 2x2 relative risk, odds ratios, Woolf 95% confidence intervals, attrition bias alerts, and STROBE compliance briefs for cohort study notes.</summary>
   </entry>
@@ -166,7 +166,7 @@
     <title>Academic Conference Tracker v1.0.0 (23.7 KB)</title>
     <link href="https://voidvera.com/plugins/academic-conference-tracker/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-conference-tracker/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Tracks academic conference CFP deadlines, abstract and camera-ready dates, AoE timezone countdowns, and travel grants in Bases.</summary>
   </entry>
@@ -174,7 +174,7 @@
     <title>Academic DOI Enricher v1.0.0 (14.5 KB)</title>
     <link href="https://voidvera.com/plugins/academic-doi-enricher/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-doi-enricher/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Parses DOIs, arXiv identifiers, and ISBNs in literature notes and normalizes structured CSL-YAML citation frontmatter locally.</summary>
   </entry>
@@ -182,7 +182,7 @@
     <title>Academic Dataset Card v1.0.0 (27.4 KB)</title>
     <link href="https://voidvera.com/plugins/academic-dataset-card/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-dataset-card/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Audits ML and research dataset cards for license compliance, split leakage, PII disclosures, and FAIR metadata completeness.</summary>
   </entry>
@@ -190,7 +190,7 @@
     <title>Academic Dataset Card Audit v1.0.0 (29.9 KB)</title>
     <link href="https://voidvera.com/plugins/academic-dataset-card-audit/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-dataset-card-audit/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Audit ML and empirical research dataset cards in Bases frontmatter, scoring Datasheets-for-Datasets and NeurIPS checklist completeness with PII/license blocker checks and Markdown, .base, and CSV exports.</summary>
   </entry>
@@ -198,7 +198,7 @@
     <title>Academic Dataset Datasheet v1.0.0 (29.7 KB)</title>
     <link href="https://voidvera.com/plugins/academic-dataset-datasheet/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-dataset-datasheet/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Audits ML dataset provenance against Gebru et al. Datasheets for Datasets across motivation, composition, consent, preprocessing, PII scrubbing, licensing, and maintenance, exporting NeurIPS datasheets, Base views, and RFC 4180 CSV.</summary>
   </entry>
@@ -206,7 +206,7 @@
     <title>Academic Equation Index v1.0.0 (24.1 KB)</title>
     <link href="https://voidvera.com/plugins/academic-equation-index/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-equation-index/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Indexes LaTeX display equations across Markdown notes, validates eqref cross-references, and detects duplicate equation labels.</summary>
   </entry>
@@ -214,7 +214,7 @@
     <title>Academic Ethics Checklist v1.0.0 (29.9 KB)</title>
     <link href="https://voidvera.com/plugins/academic-ethics-checklist/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-ethics-checklist/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Audits human-subjects IRB approvals, consent forms, anonymization, and data retention across academic study notes offline.</summary>
   </entry>
@@ -222,7 +222,7 @@
     <title>Academic Experiment Tracker v1.0.0 (29.1 KB)</title>
     <link href="https://voidvera.com/plugins/academic-experiment-tracker/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-experiment-tracker/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Compare lab and ML experiment runs, hyperparameters, metrics, and baseline deltas across research notes.</summary>
   </entry>
@@ -230,7 +230,7 @@
     <title>Academic Figure Index v1.0.0 (24.8 KB)</title>
     <link href="https://voidvera.com/plugins/academic-figure-index/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-figure-index/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Indexes manuscript figures and tables across Markdown chapters, audits sequential numbering, and flags missing captions or refs.</summary>
   </entry>
@@ -238,7 +238,7 @@
     <title>Academic Footnote Checker v1.0.0 (22.6 KB)</title>
     <link href="https://voidvera.com/plugins/academic-footnote-checker/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-footnote-checker/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Audits academic chapter footnotes for legal and humanities style consistency, supra/ibid ordering, length budgets, and orphans.</summary>
   </entry>
@@ -246,7 +246,7 @@
     <title>Academic Glossary Builder v1.0.0 (29.9 KB)</title>
     <link href="https://voidvera.com/plugins/academic-glossary-builder/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-glossary-builder/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Compile cross-linked domain glossaries, detect conflicting definitions, and flag undefined terms across research notes.</summary>
   </entry>
@@ -254,7 +254,7 @@
     <title>Academic Grant Budget v1.0.0 (29.6 KB)</title>
     <link href="https://voidvera.com/plugins/academic-grant-budget/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-grant-budget/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Model multi-year research grant budgets, fringe rates, indirect F&amp;A costs, and effort caps.</summary>
   </entry>
@@ -262,7 +262,7 @@
     <title>Academic Grant Budget Burn v1.0.0 (29.7 KB)</title>
     <link href="https://voidvera.com/plugins/academic-grant-budget-burn/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-grant-budget-burn/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Tracks NIH, NSF, and ERC grant direct and F&amp;A indirect budgets, FTE allocations, sub-budgets, and no-cost extension runway, exporting briefs, CSV, and Base views.</summary>
   </entry>
@@ -270,7 +270,7 @@
     <title>Academic Grant Budget Calc v1.0.0 (29.8 KB)</title>
     <link href="https://voidvera.com/plugins/academic-grant-budget-calc/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-grant-budget-calc/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Calculates multi-year NIH and NSF grant budgets, personnel effort, fringe benefits, MTDC indirect F&amp;A costs, and modular cap alerts from Bases notes with CSV exports.</summary>
   </entry>
@@ -278,7 +278,7 @@
     <title>Academic Grant Milestones v1.0.0 (29.8 KB)</title>
     <link href="https://voidvera.com/plugins/academic-grant-milestones/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-grant-milestones/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Tracks research grant deliverables, burn rate versus elapsed timeline variance, and NIH, NSF, and ERC report deadlines with Markdown, Bases, and CSV exports.</summary>
   </entry>
@@ -286,7 +286,7 @@
     <title>Academic IRB Consent Log v1.0.0 (29.9 KB)</title>
     <link href="https://voidvera.com/plugins/academic-irb-consent-log/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-irb-consent-log/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Tracks IRB human-subjects protocols, expiration and continuing-review deadlines, anonymized consent logs, de-identification checklists, amendments, and adverse-event windows, exporting Markdown briefs, CSV, and Base views.</summary>
   </entry>
@@ -294,7 +294,7 @@
     <title>Academic IRB Protocol Audit v1.0.0 (29.9 KB)</title>
     <link href="https://voidvera.com/plugins/academic-irb-protocol-audit/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-irb-protocol-audit/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Audit human-subjects IRB protocols in Bases frontmatter, flagging 30/60/90-day expirations, enrollment cap overruns, and consent amendments with Markdown and CSV exports.</summary>
   </entry>
@@ -302,7 +302,7 @@
     <title>Academic Journal Fit Matrix v1.0.0 (24.0 KB)</title>
     <link href="https://voidvera.com/plugins/academic-journal-fit-matrix/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-journal-fit-matrix/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Scores target academic journals by impact, turnaround speed, APC fees, word-limit fit, and open-access compliance in Bases.</summary>
   </entry>
@@ -310,7 +310,7 @@
     <title>Academic Lab Notebook v1.0.0 (27.1 KB)</title>
     <link href="https://voidvera.com/plugins/academic-lab-notebook/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-lab-notebook/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Audits reproducible lab experiment logs, protocol versions, reagent lots, sample lineage, and FNV-1a integrity stamps locally.</summary>
   </entry>
@@ -318,7 +318,7 @@
     <title>Academic Literature Gaps v1.0.0 (29.9 KB)</title>
     <link href="https://voidvera.com/plugins/academic-literature-gaps/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-literature-gaps/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Detects academic research gaps across vault paper notes using methodology-by-domain matrices, white-space discovery, limitation clustering, and novelty scoring.</summary>
   </entry>
@@ -326,7 +326,7 @@
     <title>Academic Literature Matrix v1.0.0 (29.6 KB)</title>
     <link href="https://voidvera.com/plugins/academic-literature-matrix/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-literature-matrix/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Compare methodology, datasets, findings, and gaps across literature notes in a synthesis matrix.</summary>
   </entry>
@@ -334,7 +334,7 @@
     <title>Academic Manuscript Linter v1.0.0 (29.8 KB)</title>
     <link href="https://voidvera.com/plugins/academic-manuscript-linter/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-manuscript-linter/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Audit figure and table numbering, uncited claims, passive voice, and section word budgets.</summary>
   </entry>
@@ -342,7 +342,7 @@
     <title>Academic Meta Analysis v1.0.0 (29.9 KB)</title>
     <link href="https://voidvera.com/plugins/academic-meta-analysis/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-meta-analysis/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Runs fixed-effects and DerSimonian-Laird random-effects meta-analyses on study notes with Cochran Q, I-squared, forest-plot tables, and Bases or CSV export.</summary>
   </entry>
@@ -350,7 +350,7 @@
     <title>Academic Meta Forest v1.0.0 (29.7 KB)</title>
     <link href="https://voidvera.com/plugins/academic-meta-forest/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-meta-forest/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Computes fixed-effects and DerSimonian-Laird random-effects pooled estimates, Cochran Q, I-squared, tau-squared, and ASCII forest plots from study frontmatter.</summary>
   </entry>
@@ -358,7 +358,7 @@
     <title>Academic Meta-Analysis Forest v1.0.0 (29.6 KB)</title>
     <link href="https://voidvera.com/plugins/academic-meta-analysis-forest/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-meta-analysis-forest/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Computes fixed- and random-effects (DerSimonian-Laird) meta-analyses across vault notes with Hedges&#x27; g, log-odds ratios, Cochran&#x27;s Q, I2 heterogeneity, Egger asymmetry checks, ASCII forest plots, Base views, and CSV exports.</summary>
   </entry>
@@ -366,7 +366,7 @@
     <title>Academic PDF Outline Sync v1.0.0 (24.7 KB)</title>
     <link href="https://voidvera.com/plugins/academic-pdf-outline-sync/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-pdf-outline-sync/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Organizes PDF page-anchor highlights, reading callouts, and structured section outlines into linked Markdown literature notes.</summary>
   </entry>
@@ -374,7 +374,7 @@
     <title>Academic PRISMA Screening v1.0.0 (25.1 KB)</title>
     <link href="https://voidvera.com/plugins/academic-prisma-screening/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-prisma-screening/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Tracks PRISMA 2020 systematic review screening stages, exclusion reasons, dual-reviewer Cohen kappa, and flow diagrams offline.</summary>
   </entry>
@@ -382,7 +382,7 @@
     <title>Academic Peer Review v1.0.0 (29.9 KB)</title>
     <link href="https://voidvera.com/plugins/academic-peer-review/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-peer-review/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Tracks double-blind peer-review rubrics, conflict-of-interest checks, turnaround deadlines, and venue acceptance distributions with Markdown, CSV, and base exports.</summary>
   </entry>
@@ -390,7 +390,7 @@
     <title>Academic Peer Review Kit v1.0.0 (26.6 KB)</title>
     <link href="https://voidvera.com/plugins/academic-peer-review-kit/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-peer-review-kit/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Structures academic manuscript peer reviews, major and minor comment matrices, rubric scores, and point-by-point response letters.</summary>
   </entry>
@@ -398,7 +398,7 @@
     <title>Academic Peer Review Log v1.0.0 (27.6 KB)</title>
     <link href="https://voidvera.com/plugins/academic-peer-review-log/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-peer-review-log/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Track reviewer comments, revision rounds, response status, and rebuttal letters for academic papers.</summary>
   </entry>
@@ -406,7 +406,7 @@
     <title>Academic Peer Review Rebuttal v1.0.0 (29.5 KB)</title>
     <link href="https://voidvera.com/plugins/academic-peer-review-rebuttal/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-peer-review-rebuttal/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Tracks peer-review comments from Reviewers 1 to 4, severity levels, manuscript line diffs, new experiment status, and rebuttal word budgets, exporting Markdown and LaTeX response letters plus a Base view.</summary>
   </entry>
@@ -414,7 +414,7 @@
     <title>Academic Peer Review Tracker v1.0.0 (29.7 KB)</title>
     <link href="https://voidvera.com/plugins/academic-peer-review-tracker/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-peer-review-tracker/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Tracks journal and conference peer-review revision cycles from Bases reviewer-comment notes, computing revision readiness, blocking major counts, rebuttal letters, base views, and CSV exports.</summary>
   </entry>
@@ -422,7 +422,7 @@
     <title>Academic Poster Planner v1.0.0 (23.3 KB)</title>
     <link href="https://voidvera.com/plugins/academic-poster-planner/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-poster-planner/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Plans A0 and 48x36 conference poster layouts, section word-density budgets, figure ratios, and QR link audits offline.</summary>
   </entry>
@@ -430,7 +430,7 @@
     <title>Academic Power Calc v1.0.0 (29.8 KB)</title>
     <link href="https://voidvera.com/plugins/academic-power-calc/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-power-calc/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Computes statistical power, minimum sample size per arm, and attrition-adjusted recruitment targets for experiment notes.</summary>
   </entry>
@@ -438,7 +438,7 @@
     <title>Academic Prereg Audit v1.0.0 (29.8 KB)</title>
     <link href="https://voidvera.com/plugins/academic-prereg-audit/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-prereg-audit/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Audits academic study preregistration frontmatter against OSF and AsPredicted checklists, flagging HARKing, outcome switching, sample-size shortfalls, and undocumented deviations with Markdown, Base YAML, and CSV exports.</summary>
   </entry>
@@ -446,7 +446,7 @@
     <title>Academic Protocol Diff v1.0.0 (29.7 KB)</title>
     <link href="https://voidvera.com/plugins/academic-protocol-diff/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-protocol-diff/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Audits scientific preregistration and clinical protocol versions across vault notes, flagging unapproved endpoint shifts, sample-size drops, and alpha relaxations.</summary>
   </entry>
@@ -454,7 +454,7 @@
     <title>Academic Reading Matrix v1.0.0 (29.9 KB)</title>
     <link href="https://voidvera.com/plugins/academic-reading-matrix/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-reading-matrix/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Track seminar and qualifying exam reading lists, comprehension ratings, and spaced review intervals.</summary>
   </entry>
@@ -462,7 +462,7 @@
     <title>Academic Rebuttal Tracker v1.0.0 (24.5 KB)</title>
     <link href="https://voidvera.com/plugins/academic-rebuttal-tracker/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-rebuttal-tracker/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Tracks conference and journal rebuttal points, reviewer score deltas, character limits, and action assignments offline.</summary>
   </entry>
@@ -470,7 +470,7 @@
     <title>Academic Repro Checklist v1.0.0 (28.9 KB)</title>
     <link href="https://voidvera.com/plugins/academic-repro-checklist/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-repro-checklist/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Audits NeurIPS, ICML, and ACL paper notes for seed pinning, dataset DOIs and licenses, compute budgets, hyperparameter grids, and ethics sign-off, exporting camera-ready checklists and Base views.</summary>
   </entry>
@@ -478,7 +478,7 @@
     <title>Academic Reproducibility v1.0.0 (29.7 KB)</title>
     <link href="https://voidvera.com/plugins/academic-reproducibility/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-reproducibility/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Audits academic paper notes for ACM, NeurIPS, and Nature reproducibility readiness, badge eligibility, checklist gaps, and artifact appendices.</summary>
   </entry>
@@ -486,7 +486,7 @@
     <title>Academic Reproducibility Check v1.0.0 (29.9 KB)</title>
     <link href="https://voidvera.com/plugins/academic-reproducibility-check/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-reproducibility-check/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Audits academic manuscripts and lab study notes in Bases frontmatter for FAIR data and ACM artifact readiness, flagging missing lockfiles, DOIs, or licenses with Markdown and CSV exports.</summary>
   </entry>
@@ -494,7 +494,7 @@
     <title>Academic Review Matrix v1.0.0 (24.6 KB)</title>
     <link href="https://voidvera.com/plugins/academic-review-matrix/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-review-matrix/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Synthesizes literature review concept matrices across papers, methods, datasets, and findings to expose research gaps offline.</summary>
   </entry>
@@ -502,7 +502,7 @@
     <title>Academic Syllabus Builder v1.0.0 (24.4 KB)</title>
     <link href="https://voidvera.com/plugins/academic-syllabus-builder/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-syllabus-builder/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Compiles weekly course syllabi, credit-hour reading workloads, grading weight audits, and calendar schedules from Markdown notes.</summary>
   </entry>
@@ -510,7 +510,7 @@
     <title>Academic Systematic Bias v1.0.0 (29.8 KB)</title>
     <link href="https://voidvera.com/plugins/academic-systematic-bias/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/plugins/academic-systematic-bias/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="plugin"/>
     <summary>Audits Cochrane RoB 2 and ROBINS-I systematic review risk-of-bias frontmatter, computing overall judgments, traffic-light domain summaries, sensitivity exclusions, Markdown reports, Base YAML, and CSV exports.</summary>
   </entry>
@@ -518,7 +518,7 @@
     <title>How to Build Roadmaps, Rollups, and Quick-Capture Forms with Obsidian Bases</title>
     <link href="https://voidvera.com/guides/obsidian-bases-workflows/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/guides/obsidian-bases-workflows/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="guide"/>
     <summary>Practical local-first patterns for turning YAML frontmatter and .base views into a fast project operating system.</summary>
   </entry>
@@ -526,7 +526,7 @@
     <title>How to Keep Large JSON Canvas Boards Aligned, Searchable, and Synced</title>
     <link href="https://voidvera.com/guides/json-canvas-systems/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/guides/json-canvas-systems/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="guide"/>
     <summary>Engineering workflows for visual thinkers running 50+ cards on Obsidian Canvas without losing keyboard speed.</summary>
   </entry>
@@ -534,7 +534,7 @@
     <title>How to Run a Local-First PhD Literature Review Inside Obsidian</title>
     <link href="https://voidvera.com/guides/academic-bibtex-obsidian/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/guides/academic-bibtex-obsidian/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="guide"/>
     <summary>Normalize DOIs, map internal citekey citation graphs, and schedule spaced reading queues with zero cloud lock-in.</summary>
   </entry>
@@ -542,7 +542,7 @@
     <title>Tracking Quarterly OKRs and Sprint Velocity in Obsidian Bases</title>
     <link href="https://voidvera.com/guides/bases-okr-sprint-tracking/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/guides/bases-okr-sprint-tracking/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="guide"/>
     <summary>Connect quarterly key results to two-week engineering sprints using flat YAML schemas, rollup formulas, and local velocity charts.</summary>
   </entry>
@@ -550,7 +550,7 @@
     <title>Running a Solo Agency CRM and Invoice Ledger in Obsidian Bases</title>
     <link href="https://voidvera.com/guides/bases-crm-invoice-system/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/guides/bases-crm-invoice-system/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="guide"/>
     <summary>Manage client pipelines, meeting action items, weighted revenue forecasts, and unpaid invoices in plain Markdown files.</summary>
   </entry>
@@ -558,7 +558,7 @@
     <title>Daily Habit Streaks and Annual Book Tracking with Obsidian Bases</title>
     <link href="https://voidvera.com/guides/obsidian-habit-reading-systems/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/guides/obsidian-habit-reading-systems/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="guide"/>
     <summary>Log daily booleans, visualize yearly heatmaps, and track reading velocity across books using lightweight YAML properties.</summary>
   </entry>
@@ -566,7 +566,7 @@
     <title>Pre-Submission Academic Manuscript QA Checklist in Obsidian</title>
     <link href="https://voidvera.com/guides/obsidian-manuscript-qa-checklist/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/guides/obsidian-manuscript-qa-checklist/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="guide"/>
     <summary>Catch broken citations, mismatched footnotes, undefined acronyms, and skipped heading levels before exporting to Pandoc or LaTeX.</summary>
   </entry>
@@ -574,7 +574,7 @@
     <title>Turning JSON Canvas Boards into Timed Keynote Rehearsal Scripts</title>
     <link href="https://voidvera.com/guides/json-canvas-keynote-decks/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/guides/json-canvas-keynote-decks/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="guide"/>
     <summary>Plan visual talks on an infinite canvas, order slide groups left to right, and export timed speaker scripts with exact pacing budgets.</summary>
   </entry>
@@ -582,7 +582,7 @@
     <title>Auditing 10,000-Note Obsidian Vaults for Link Rot, Orphan Media, and YAML Drift</title>
     <link href="https://voidvera.com/guides/large-vault-markdown-hygiene/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/guides/large-vault-markdown-hygiene/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="guide"/>
     <summary>A repeatable quarterly maintenance protocol for cleaning broken wikilinks, duplicate images, and inconsistent frontmatter safely.</summary>
   </entry>
@@ -590,7 +590,7 @@
     <title>How to Choose Fast, Mobile-Safe, Zero-Telemetry Obsidian Plugins</title>
     <link href="https://voidvera.com/guides/mobile-safe-obsidian-plugins/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/guides/mobile-safe-obsidian-plugins/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="guide"/>
     <summary>A practical engineering checklist for auditing manifest.json, main.js bundle size, Node built-ins, and network calls before installing.</summary>
   </entry>
@@ -598,7 +598,7 @@
     <title>OKR and Milestone Roadmaps in Obsidian Bases</title>
     <link href="https://voidvera.com/guides/obsidian-bases-okr-quarterly-planning/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/guides/obsidian-bases-okr-quarterly-planning/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="guide"/>
     <summary>Structure quarterly objectives, measurable key results, confidence scores, and delivery milestones as typed Markdown notes queried by native .base views.</summary>
   </entry>
@@ -606,7 +606,7 @@
     <title>Solo Agency CRM, Retainers, and Invoicing in Obsidian Bases</title>
     <link href="https://voidvera.com/guides/obsidian-bases-freelance-crm-invoicing/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/guides/obsidian-bases-freelance-crm-invoicing/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="guide"/>
     <summary>Run deal stages, monthly retainer hour caps, invoice ledgers, and 90-day cashflow forecasts locally inside Obsidian Bases with zero SaaS fees.</summary>
   </entry>
@@ -614,7 +614,7 @@
     <title>Engineering ADRs, Incidents, and SLA Tracking in Obsidian</title>
     <link href="https://voidvera.com/guides/obsidian-bases-engineering-incident-postmortems/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/guides/obsidian-bases-engineering-incident-postmortems/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="guide"/>
     <summary>Manage SEV1 to SEV4 incident postmortems, Architecture Decision Records, API deprecation schedules, and release changelogs in local Bases views.</summary>
   </entry>
@@ -622,7 +622,7 @@
     <title>Thesis Outlines, Reading Matrices, and Glossaries in Obsidian</title>
     <link href="https://voidvera.com/guides/obsidian-academic-thesis-literature-matrix/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/guides/obsidian-academic-thesis-literature-matrix/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="guide"/>
     <summary>Compare paper methodologies in structured literature matrices, map internal citation clusters, build verified acronym glossaries, and track peer review rounds.</summary>
   </entry>
@@ -630,7 +630,7 @@
     <title>System Architecture, Dependency Audits, and User Journeys in JSON Canvas</title>
     <link href="https://voidvera.com/guides/obsidian-canvas-system-architecture-diagrams/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/guides/obsidian-canvas-system-architecture-diagrams/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="guide"/>
     <summary>Model distributed services and user flows in open .canvas JSON files, lint cyclic dependencies, measure critical paths, and sync with Mermaid diagrams.</summary>
   </entry>
@@ -638,7 +638,7 @@
     <title>Safe Frontmatter Refactoring, Diffing, and Schema Validation at 10,000 Notes</title>
     <link href="https://voidvera.com/guides/obsidian-frontmatter-schema-migration-guide/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/guides/obsidian-frontmatter-schema-migration-guide/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="guide"/>
     <summary>Rename YAML keys, cast legacy string values to typed fields, normalize aliases, and verify snapshots across 10,000-note Obsidian vaults without corruption.</summary>
   </entry>
@@ -646,7 +646,7 @@
     <title>Subscription Audits, Contract Renewals, and Personal Budgets in Bases</title>
     <link href="https://voidvera.com/guides/obsidian-bases-personal-finance-subscriptions/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/guides/obsidian-bases-personal-finance-subscriptions/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="guide"/>
     <summary>Track recurring SaaS and household subscriptions, normalize annual billing into monthly spend, monitor category budgets, and forecast 90-day cashflow locally.</summary>
   </entry>
@@ -654,7 +654,7 @@
     <title>Weighted Vendor Scorecards, Feature Prioritization, and Hiring Pipelines in Bases</title>
     <link href="https://voidvera.com/guides/obsidian-bases-hiring-vendor-scorecards/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/guides/obsidian-bases-hiring-vendor-scorecards/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="guide"/>
     <summary>Build transparent multi-criteria scorecards, two-dimensional pivot tables, Kanban stage boards, and decision trees in Obsidian Bases.</summary>
   </entry>
@@ -662,7 +662,7 @@
     <title>Mobile-First Obsidian Performance and Offline Vault Hygiene on iOS and Android</title>
     <link href="https://voidvera.com/guides/obsidian-mobile-first-plugin-performance/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/guides/obsidian-mobile-first-plugin-performance/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="guide"/>
     <summary>Keep Obsidian fast on phones and tablets by profiling .base formulas, deduplicating heavy media, pruning orphan files, and choosing lightweight mobile-safe plugins.</summary>
   </entry>
@@ -670,7 +670,7 @@
     <title>Safe Local Plugin Auditing, Checksums, and BRAT Beta Testing in Obsidian</title>
     <link href="https://voidvera.com/guides/obsidian-brat-beta-testing-community-plugins/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/guides/obsidian-brat-beta-testing-community-plugins/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="guide"/>
     <summary>Test pre-release Obsidian community plugins safely using isolated staging vaults, SHA-256 checksums, static bundle checks, and before-and-after vault snapshots.</summary>
   </entry>
@@ -678,7 +678,7 @@
     <title>SaaS GRR, NRR, and Logo Churn Tracking in Obsidian Bases</title>
     <link href="https://voidvera.com/guides/obsidian-bases-saas-churn-retention-metrics/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/guides/obsidian-bases-saas-churn-retention-metrics/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="guide"/>
     <summary>Calculate Gross Revenue Retention, Net Revenue Retention, expansion MRR, and monthly logo churn directly inside Obsidian Bases using typed customer ledger notes.</summary>
   </entry>
@@ -686,7 +686,7 @@
     <title>Invoice Aging Buckets and Freelance DSO Tracking in Bases</title>
     <link href="https://voidvera.com/guides/obsidian-bases-accounts-receivable-invoice-aging/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/guides/obsidian-bases-accounts-receivable-invoice-aging/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="guide"/>
     <summary>Group unpaid client invoices into 0-30, 31-60, 61-90, and 90-plus day aging buckets and compute Days Sales Outstanding offline inside Obsidian Bases.</summary>
   </entry>
@@ -694,7 +694,7 @@
     <title>Designing PostgreSQL ERDs in JSON Canvas 1.0</title>
     <link href="https://voidvera.com/guides/obsidian-canvas-database-erd-postgresql-ddl/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/guides/obsidian-canvas-database-erd-postgresql-ddl/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="guide"/>
     <summary>Model tables, primary keys, foreign-key cardinality, and indexes as local .canvas files that diff cleanly in Git and translate directly into PostgreSQL DDL.</summary>
   </entry>
@@ -702,7 +702,7 @@
     <title>Validating Finite State Machines in JSON Canvas</title>
     <link href="https://voidvera.com/guides/obsidian-canvas-state-machines-mermaid-export/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/guides/obsidian-canvas-state-machines-mermaid-export/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="guide"/>
     <summary>Design deterministic state machines in Obsidian JSON Canvas, audit unreachable states and deadlock traps offline, and export clean Mermaid stateDiagram-v2 blocks.</summary>
   </entry>
@@ -710,7 +710,7 @@
     <title>Structuring Academic Peer Reviews and Response Letters in Obsidian</title>
     <link href="https://voidvera.com/guides/obsidian-academic-peer-review-response-letters/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/guides/obsidian-academic-peer-review-response-letters/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="guide"/>
     <summary>Break multi-reviewer journal critiques into atomic response items, link every revision to manuscript sections and BibTeX citekeys, and compile clean rebuttal letters offline.</summary>
   </entry>
@@ -718,7 +718,7 @@
     <title>Offline Reproducible Lab Notebooks with Deterministic Hashes</title>
     <link href="https://voidvera.com/guides/obsidian-reproducible-lab-notebook-integrity-hashes/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/guides/obsidian-reproducible-lab-notebook-integrity-hashes/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="guide"/>
     <summary>Record bench protocols, dataset checksums, parameter sweeps, and SHA-256 note snapshots in Obsidian so every experimental claim stays auditable offline.</summary>
   </entry>
@@ -726,7 +726,7 @@
     <title>Preventing Leaked API Keys and Secrets Before Obsidian Git Sync</title>
     <link href="https://voidvera.com/guides/obsidian-vault-secret-scanning-git-safety/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/guides/obsidian-vault-secret-scanning-git-safety/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="guide"/>
     <summary>Scan Markdown notes, YAML frontmatter, and code fences for API tokens, private keys, and high-entropy credentials before pushing an Obsidian vault to Git.</summary>
   </entry>
@@ -734,7 +734,7 @@
     <title>Finding Near-Duplicate Notes Across 10,000-Note Vaults Offline</title>
     <link href="https://voidvera.com/guides/obsidian-deduplicating-large-markdown-vaults/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/guides/obsidian-deduplicating-large-markdown-vaults/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="guide"/>
     <summary>Detect exact duplicates, near-identical clippings, and redundant attachments in 10,000-note Obsidian vaults using offline similarity scoring and alias merging.</summary>
   </entry>
@@ -742,7 +742,7 @@
     <title>Running Podcast and Newsletter Production Pipelines in Bases</title>
     <link href="https://voidvera.com/guides/obsidian-bases-podcast-newsletter-creator-ops/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/guides/obsidian-bases-podcast-newsletter-creator-ops/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="guide"/>
     <summary>Coordinate episode outlines, guest bookings, sponsor slots, and weekly newsletter issues inside Obsidian Bases using shared typed frontmatter and calendar views.</summary>
   </entry>
@@ -750,7 +750,7 @@
     <title>Tracking Patent Priority Windows and Research Grants in Bases</title>
     <link href="https://voidvera.com/guides/obsidian-bases-patent-docket-grant-deadlines/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/guides/obsidian-bases-patent-docket-grant-deadlines/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="guide"/>
     <summary>Manage provisional patent conversions, PCT 12-month and 30-month deadlines, office actions, and multi-year research grant milestones offline in Obsidian Bases.</summary>
   </entry>
@@ -758,7 +758,7 @@
     <title>Migrating Dataview TABLE, LIST, and Inline Fields to Obsidian Bases</title>
     <link href="https://voidvera.com/guides/migrate-obsidian-dataview-to-bases-complete-guide/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/guides/migrate-obsidian-dataview-to-bases-complete-guide/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="guide"/>
     <summary>Convert legacy Dataview DQL queries and inline key:: value fields into typed YAML frontmatter and native .base views without breaking existing links or losing data.</summary>
   </entry>
@@ -766,7 +766,7 @@
     <title>Building Notion-Style Parent-Child Rollups in Obsidian Bases</title>
     <link href="https://voidvera.com/guides/obsidian-bases-relational-rollups-notion-style/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/guides/obsidian-bases-relational-rollups-notion-style/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="guide"/>
     <summary>Compute SUM, AVG, COUNT, MIN, MAX, and completion percentages across linked child notes and write verified rollups into parent frontmatter for Obsidian Bases.</summary>
   </entry>
@@ -774,7 +774,7 @@
     <title>Bridging Markdown Tasks and Due Dates into Obsidian Bases Views</title>
     <link href="https://voidvera.com/guides/obsidian-bases-task-management-aggregation/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/guides/obsidian-bases-task-management-aggregation/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="guide"/>
     <summary>Aggregate Markdown checklist tasks, ISO due dates, overdue counts, and completion ratios into frontmatter so Obsidian Bases can triage every open action.</summary>
   </entry>
@@ -782,7 +782,7 @@
     <title>Managing Recurring Tasks and Streak Schedules in Obsidian Bases</title>
     <link href="https://voidvera.com/guides/obsidian-bases-recurring-tasks-schedules/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/guides/obsidian-bases-recurring-tasks-schedules/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="guide"/>
     <summary>Compute next recurrence dates, rolling schedules, streak lengths, and missed-cycle counts inside Obsidian Bases using local YAML frontmatter and date formulas.</summary>
   </entry>
@@ -790,7 +790,7 @@
     <title>Debugging and Linting .base YAML Formulas Without Silent Errors</title>
     <link href="https://voidvera.com/guides/obsidian-bases-formula-linting-debugging/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/guides/obsidian-bases-formula-linting-debugging/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="guide"/>
     <summary>Catch null coercion bugs, invalid date math, division by zero, and slow filter expressions in Obsidian .base files before broken formulas corrupt your views.</summary>
   </entry>
@@ -798,7 +798,7 @@
     <title>Exporting Static Markdown Snapshots of Bases Views for Git and PDFs</title>
     <link href="https://voidvera.com/guides/obsidian-bases-static-markdown-snapshots-git/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/guides/obsidian-bases-static-markdown-snapshots-git/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="guide"/>
     <summary>Materialize deterministic Markdown tables, JSON exports, and CSV snapshots from Obsidian .base views so Git diffs, PDF prints, and static sites stay portable.</summary>
   </entry>
@@ -806,7 +806,7 @@
     <title>Tracing ETL Data Lineage and PII Propagation in JSON Canvas</title>
     <link href="https://voidvera.com/guides/obsidian-canvas-data-lineage-pii-audits/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/guides/obsidian-canvas-data-lineage-pii-audits/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="guide"/>
     <summary>Map raw ingestion sources, dbt transforms, PII fields, and downstream BI marts in Obsidian JSON Canvas to audit blast radius and broken pipelines offline.</summary>
   </entry>
@@ -814,7 +814,7 @@
     <title>Auditing VPC Subnets, CIDR Overlaps, and Firewall Rules in JSON Canvas</title>
     <link href="https://voidvera.com/guides/obsidian-canvas-network-topology-cidr-audits/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/guides/obsidian-canvas-network-topology-cidr-audits/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="guide"/>
     <summary>Model VPC CIDR blocks, public and private subnets, ingress firewall rules, and failover paths in Obsidian JSON Canvas to catch overlaps and exposed ports offline.</summary>
   </entry>
@@ -822,7 +822,7 @@
     <title>Managing Academic CFP Deadlines, AoE Countdowns, and OpenReview Rebuttals</title>
     <link href="https://voidvera.com/guides/obsidian-academic-conference-cfp-rebuttal-workflow/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/guides/obsidian-academic-conference-cfp-rebuttal-workflow/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="guide"/>
     <summary>Track academic conference CFP deadlines in Anywhere on Earth time, manage OpenReview rebuttal character budgets, and map reviewer score deltas offline in Obsidian.</summary>
   </entry>
@@ -830,7 +830,7 @@
     <title>Auditing ML Dataset Cards for FAIR Completeness and Split Leakage in Obsidian</title>
     <link href="https://voidvera.com/guides/obsidian-ml-dataset-cards-fair-compliance/" rel="alternate" type="text/html"/>
     <id>https://voidvera.com/guides/obsidian-ml-dataset-cards-fair-compliance/</id>
-    <updated>2027-01-01T02:59:02Z</updated>
+    <updated>2027-01-01T03:27:17Z</updated>
     <category term="guide"/>
     <summary>Verify ML dataset cards for SPDX license compliance, train-test split leakage, PII disclosures, and FAIR metadata completeness locally inside Obsidian.</summary>
   </entry>
