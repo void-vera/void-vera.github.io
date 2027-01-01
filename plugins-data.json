@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T08:27:46+08:00",
+  "updated_at": "2027-01-01T08:59:52+08:00",
   "total": 420,
   "live_count": 2,
   "avg_kb": 27.5,
@@ -27,7 +27,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 263.9
+      "onload_ms": null
     },
     {
       "id": "bases-milestone-roadmap",
@@ -52,7 +52,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 150.9
+      "onload_ms": null
     },
     {
       "id": "academic-abbreviations-index",
@@ -77,7 +77,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 8.5
+      "onload_ms": 10
     },
     {
       "id": "academic-ablation-tracker",
@@ -103,7 +103,7 @@
       ],
       "cmd_count": 4,
       "settings_count": 12,
-      "onload_ms": 38
+      "onload_ms": 7.8
     },
     {
       "id": "academic-abstract-scorer",
@@ -128,7 +128,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 27
+      "onload_ms": 8.9
     },
     {
       "id": "academic-benchmark-sota",
@@ -153,7 +153,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 25.2
+      "onload_ms": 7.7
     },
     {
       "id": "academic-bibtex-dedupe",
@@ -178,7 +178,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 37.3
+      "onload_ms": 7.9
     },
     {
       "id": "academic-citation-audit",
@@ -203,7 +203,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": 27.7
+      "onload_ms": 8.8
     },
     {
       "id": "academic-citation-graph",
@@ -228,7 +228,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 8,
-      "onload_ms": 44.7
+      "onload_ms": 6.9
     },
     {
       "id": "academic-citation-network-gap",
@@ -253,7 +253,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": 46.3
+      "onload_ms": 35.9
     },
     {
       "id": "academic-citation-style-lint",
@@ -278,7 +278,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": 44.7
+      "onload_ms": 6.7
     },
     {
       "id": "academic-claim-evidence-map",
@@ -303,7 +303,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 43.6
+      "onload_ms": 7.5
     },
     {
       "id": "academic-clinical-trial-consort",
@@ -329,7 +329,7 @@
       ],
       "cmd_count": 4,
       "settings_count": 10,
-      "onload_ms": 47.3
+      "onload_ms": 8.8
     },
     {
       "id": "academic-coauthor-tracker",
@@ -354,7 +354,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 37.8
+      "onload_ms": 7.2
     },
     {
       "id": "academic-code-repro",
@@ -379,7 +379,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 44.2
+      "onload_ms": 8.6
     },
     {
       "id": "academic-cohort-study",
@@ -404,7 +404,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 17,
-      "onload_ms": 44.8
+      "onload_ms": 7.5
     },
     {
       "id": "academic-conference-tracker",
@@ -429,7 +429,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 44
+      "onload_ms": 8.8
     },
     {
       "id": "academic-doi-enricher",
@@ -454,7 +454,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": 41.5
+      "onload_ms": 8
     },
     {
       "id": "academic-dataset-card",
@@ -479,7 +479,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 43.1
+      "onload_ms": 7.9
     },
     {
       "id": "academic-dataset-card-audit",
@@ -504,7 +504,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 41.9
+      "onload_ms": 9.6
     },
     {
       "id": "academic-dataset-datasheet",
@@ -530,7 +530,7 @@
       ],
       "cmd_count": 4,
       "settings_count": 10,
-      "onload_ms": 43.8
+      "onload_ms": 7.7
     },
     {
       "id": "academic-equation-index",
@@ -555,7 +555,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 43.9
+      "onload_ms": 38.3
     },
     {
       "id": "academic-ethics-checklist",
@@ -580,7 +580,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": 53
+      "onload_ms": 8
     },
     {
       "id": "academic-experiment-tracker",
@@ -605,7 +605,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 17,
-      "onload_ms": 49.1
+      "onload_ms": 22.2
     },
     {
       "id": "academic-figure-index",
@@ -630,7 +630,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 49
+      "onload_ms": 9
     },
     {
       "id": "academic-footnote-checker",
@@ -655,7 +655,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 43
+      "onload_ms": 9.1
     },
     {
       "id": "academic-glossary-builder",
@@ -680,7 +680,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 16,
-      "onload_ms": 46.9
+      "onload_ms": 9.7
     },
     {
       "id": "academic-grant-budget",
@@ -705,7 +705,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 27.5
+      "onload_ms": 9.4
     },
     {
       "id": "academic-grant-budget-burn",
@@ -731,7 +731,7 @@
       ],
       "cmd_count": 4,
       "settings_count": 12,
-      "onload_ms": 29.8
+      "onload_ms": 17.5
     },
     {
       "id": "academic-grant-budget-calc",
@@ -756,7 +756,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 27.5
+      "onload_ms": 18
     },
     {
       "id": "academic-grant-milestones",
@@ -781,7 +781,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 30.7
+      "onload_ms": 51.3
     },
     {
       "id": "academic-irb-consent-log",
@@ -807,7 +807,7 @@
       ],
       "cmd_count": 4,
       "settings_count": 12,
-      "onload_ms": 25.4
+      "onload_ms": 9.3
     },
     {
       "id": "academic-irb-protocol-audit",
@@ -832,7 +832,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 26.2
+      "onload_ms": 20.1
     },
     {
       "id": "academic-journal-fit-matrix",
@@ -857,7 +857,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 19,
-      "onload_ms": 25.5
+      "onload_ms": 17.1
     },
     {
       "id": "academic-lab-notebook",
@@ -882,7 +882,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 46.1
+      "onload_ms": 20.1
     },
     {
       "id": "academic-literature-gaps",
@@ -907,7 +907,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 45.2
+      "onload_ms": 23
     },
     {
       "id": "academic-literature-matrix",
@@ -932,7 +932,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 23.3
+      "onload_ms": 8.8
     },
     {
       "id": "academic-manuscript-linter",
@@ -957,7 +957,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 17,
-      "onload_ms": 28.2
+      "onload_ms": 21.6
     },
     {
       "id": "academic-meta-analysis",
@@ -982,7 +982,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 41.9
+      "onload_ms": 33.1
     },
     {
       "id": "academic-meta-forest",
@@ -1007,7 +1007,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 33.6
+      "onload_ms": 24.4
     },
     {
       "id": "academic-meta-analysis-forest",
@@ -1033,7 +1033,7 @@
       ],
       "cmd_count": 4,
       "settings_count": 14,
-      "onload_ms": 33.5
+      "onload_ms": 24.6
     },
     {
       "id": "academic-pdf-outline-sync",
@@ -1058,7 +1058,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 32
+      "onload_ms": 32.1
     },
     {
       "id": "academic-prisma-screening",
@@ -1083,7 +1083,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 26.5
+      "onload_ms": null
     },
     {
       "id": "academic-peer-review",
@@ -1108,7 +1108,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 33
+      "onload_ms": 22.6
     },
     {
       "id": "academic-peer-review-kit",
@@ -1133,7 +1133,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 53.4
+      "onload_ms": 34.3
     },
     {
       "id": "academic-peer-review-log",
@@ -1158,7 +1158,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 40.2
+      "onload_ms": 34.3
     },
     {
       "id": "academic-peer-review-rebuttal",
@@ -1184,7 +1184,7 @@
       ],
       "cmd_count": 4,
       "settings_count": 12,
-      "onload_ms": 46.3
+      "onload_ms": null
     },
     {
       "id": "academic-peer-review-tracker",
@@ -1209,7 +1209,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 33.7
+      "onload_ms": null
     },
     {
       "id": "academic-poster-planner",
@@ -1234,7 +1234,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 31
+      "onload_ms": null
     },
     {
       "id": "academic-power-calc",
@@ -1259,7 +1259,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": 42.2
+      "onload_ms": null
     },
     {
       "id": "academic-prereg-audit",
@@ -1284,7 +1284,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": 33.6
+      "onload_ms": null
     },
     {
       "id": "academic-protocol-diff",
@@ -1309,7 +1309,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 28.9
+      "onload_ms": null
     },
     {
       "id": "academic-reading-matrix",
@@ -1334,7 +1334,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 30.8
+      "onload_ms": null
     },
     {
       "id": "academic-rebuttal-tracker",
@@ -1359,7 +1359,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 29.8
+      "onload_ms": null
     },
     {
       "id": "academic-repro-checklist",
@@ -1384,7 +1384,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 44.6
+      "onload_ms": null
     },
     {
       "id": "academic-reproducibility",
@@ -1409,7 +1409,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 32.5
+      "onload_ms": null
     },
     {
       "id": "academic-reproducibility-check",
@@ -1434,7 +1434,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 30.2
+      "onload_ms": null
     },
     {
       "id": "academic-review-matrix",
@@ -1459,7 +1459,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": 30.2
+      "onload_ms": null
     },
     {
       "id": "academic-syllabus-builder",
@@ -1484,7 +1484,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 80
+      "onload_ms": null
     },
     {
       "id": "academic-systematic-bias",
@@ -1509,7 +1509,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 28.5
+      "onload_ms": null
     },
     {
       "id": "academic-systematic-prisma",
@@ -1535,7 +1535,7 @@
       ],
       "cmd_count": 4,
       "settings_count": 10,
-      "onload_ms": 53.2
+      "onload_ms": null
     },
     {
       "id": "academic-table-latex-export",
@@ -1560,7 +1560,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 18,
-      "onload_ms": 40.8
+      "onload_ms": null
     },
     {
       "id": "academic-thesis-chapter-pace",
@@ -1585,7 +1585,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 39.7
+      "onload_ms": null
     },
     {
       "id": "academic-thesis-outline",
@@ -1610,7 +1610,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 61.3
+      "onload_ms": null
     },
     {
       "id": "academic-zotero-audit",
@@ -1635,7 +1635,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 71.9
+      "onload_ms": null
     },
     {
       "id": "academic-zotero-note-tidy",
@@ -1660,7 +1660,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 8,
-      "onload_ms": 35.8
+      "onload_ms": null
     },
     {
       "id": "attachment-dedup-cleaner",
@@ -1685,7 +1685,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 177.4
+      "onload_ms": null
     },
     {
       "id": "bases-ab-test-ledger",
@@ -1710,7 +1710,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": 410.8
+      "onload_ms": null
     },
     {
       "id": "bases-adr-ledger",
@@ -1735,7 +1735,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 311.9
+      "onload_ms": null
     },
     {
       "id": "bases-ai-safety-redteam",
@@ -1760,7 +1760,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 317
+      "onload_ms": null
     },
     {
       "id": "bases-api-changelog",
@@ -1785,7 +1785,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 584.4
+      "onload_ms": null
     },
     {
       "id": "bases-api-deprecation",
@@ -1810,7 +1810,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 1558.8
+      "onload_ms": null
     },
     {
       "id": "bases-api-deprecation-log",
@@ -1835,7 +1835,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 579.4
+      "onload_ms": null
     },
     {
       "id": "bases-arr-waterfall",
@@ -1860,7 +1860,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 1347.1
+      "onload_ms": null
     },
     {
       "id": "bases-account-expansion-map",
@@ -1885,7 +1885,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 524
+      "onload_ms": null
     },
     {
       "id": "bases-agency-capacity",
@@ -1910,7 +1910,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 459.3
+      "onload_ms": null
     },
     {
       "id": "bases-agent-tool-latency",
@@ -1935,7 +1935,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 580
+      "onload_ms": null
     },
     {
       "id": "bases-architecture-radar",
@@ -1960,7 +1960,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 472.4
+      "onload_ms": null
     },
     {
       "id": "bases-asset-inventory",
@@ -1985,7 +1985,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 431.6
+      "onload_ms": null
     },
     {
       "id": "bases-backlink-rollup",
@@ -2010,7 +2010,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 19,
-      "onload_ms": 1508.1
+      "onload_ms": null
     },
     {
       "id": "bases-board-deck-kpi",
@@ -2035,7 +2035,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 16,
-      "onload_ms": 1348.3
+      "onload_ms": null
     },
     {
       "id": "bases-board-deck-metrics",
@@ -2060,7 +2060,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 17,
-      "onload_ms": 447
+      "onload_ms": null
     },
     {
       "id": "bases-board-kpi-scorecard",
@@ -2085,7 +2085,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 17,
-      "onload_ms": 510.7
+      "onload_ms": null
     },
     {
       "id": "bases-board-pack",
@@ -2110,7 +2110,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 311.6
+      "onload_ms": null
     },
     {
       "id": "bases-book-pipeline",
@@ -2135,7 +2135,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 1644.2
+      "onload_ms": null
     },
     {
       "id": "bases-book-tracker",
@@ -2160,7 +2160,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 439.9
+      "onload_ms": null
     },
     {
       "id": "bases-budget-tracker",
@@ -2185,7 +2185,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 530.1
+      "onload_ms": null
     },
     {
       "id": "bases-budget-variance",
@@ -2210,7 +2210,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 1656.4
+      "onload_ms": null
     },
     {
       "id": "bases-bug-triage",
@@ -2235,7 +2235,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 434.7
+      "onload_ms": null
     },
     {
       "id": "bases-bug-triage-sla",
@@ -2260,7 +2260,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 1618.2
+      "onload_ms": null
     },
     {
       "id": "bases-burn-runway-model",
@@ -2285,7 +2285,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": 458.9
+      "onload_ms": null
     },
     {
       "id": "bases-crm-deal-room",
@@ -2310,7 +2310,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 234.3
+      "onload_ms": null
     },
     {
       "id": "bases-crm-pipeline",
@@ -2335,7 +2335,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 249.2
+      "onload_ms": null
     },
     {
       "id": "bases-csv-sync-bridge",
@@ -2360,7 +2360,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 252
+      "onload_ms": null
     },
     {
       "id": "bases-calendar-heatmap",
@@ -2386,7 +2386,7 @@
       ],
       "cmd_count": 4,
       "settings_count": 8,
-      "onload_ms": 445
+      "onload_ms": null
     },
     {
       "id": "bases-cap-table-dilution",
@@ -2411,7 +2411,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 608.1
+      "onload_ms": null
     },
     {
       "id": "bases-cap-table-sim",
@@ -2436,7 +2436,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 453.8
+      "onload_ms": null
     },
     {
       "id": "bases-capacity-planner",
@@ -2461,7 +2461,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 430.6
+      "onload_ms": null
     },
     {
       "id": "bases-cashflow-forecast",
@@ -2486,7 +2486,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 442.1
+      "onload_ms": null
     },
     {
       "id": "bases-change-advisory-log",
@@ -2511,7 +2511,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 436.6
+      "onload_ms": null
     },
     {
       "id": "bases-changelog-builder",
@@ -2536,7 +2536,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 1389.2
+      "onload_ms": null
     },
     {
       "id": "bases-changelog-diff",
@@ -2561,7 +2561,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 1553.9
+      "onload_ms": null
     },
     {
       "id": "bases-chemical-inventory",
@@ -2586,7 +2586,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 1488.4
+      "onload_ms": null
     },
     {
       "id": "bases-churn-reasons",
@@ -2611,7 +2611,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 436
+      "onload_ms": null
     },
     {
       "id": "bases-churn-tracker",
@@ -2636,7 +2636,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 1606.1
+      "onload_ms": null
     },
     {
       "id": "bases-client-onboarding",
@@ -2661,7 +2661,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 368.2
+      "onload_ms": null
     },
     {
       "id": "bases-client-retainers",
@@ -2686,7 +2686,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": 458.1
+      "onload_ms": null
     },
     {
       "id": "bases-clinical-trials",
@@ -2711,7 +2711,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 16,
-      "onload_ms": 326.4
+      "onload_ms": null
     },
     {
       "id": "bases-cloud-capacity-plan",
@@ -2736,7 +2736,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": 583.2
+      "onload_ms": null
     },
     {
       "id": "bases-cloud-egress-audit",
@@ -2762,7 +2762,7 @@
       ],
       "cmd_count": 4,
       "settings_count": 14,
-      "onload_ms": 440.8
+      "onload_ms": null
     },
     {
       "id": "bases-cloud-finops",
@@ -2787,7 +2787,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 432.2
+      "onload_ms": null
     },
     {
       "id": "bases-cloud-finops-unit",
@@ -2812,7 +2812,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": 559.5
+      "onload_ms": null
     },
     {
       "id": "bases-cohort-ltv",
@@ -2837,7 +2837,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": 433.3
+      "onload_ms": null
     },
     {
       "id": "bases-cohort-ltv-cac",
@@ -2862,7 +2862,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 455.6
+      "onload_ms": null
     },
     {
       "id": "bases-cohort-retention",
@@ -2887,7 +2887,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 341.4
+      "onload_ms": null
     },
     {
       "id": "bases-compliance-audit",
@@ -2912,7 +2912,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 476.7
+      "onload_ms": null
     },
     {
       "id": "bases-compliance-control-map",
@@ -2937,7 +2937,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 570.5
+      "onload_ms": null
     },
     {
       "id": "bases-conditional-rules",
@@ -2963,7 +2963,7 @@
       ],
       "cmd_count": 4,
       "settings_count": 15,
-      "onload_ms": 446.8
+      "onload_ms": null
     },
     {
       "id": "bases-content-calendar",
@@ -2988,7 +2988,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 1533.5
+      "onload_ms": null
     },
     {
       "id": "bases-content-roi",
@@ -3013,7 +3013,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 17,
-      "onload_ms": 1538.7
+      "onload_ms": null
     },
     {
       "id": "bases-content-seo-roi",
@@ -3038,7 +3038,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 447.4
+      "onload_ms": null
     },
     {
       "id": "bases-contract-renewal",
@@ -3063,7 +3063,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 16,
-      "onload_ms": 398.7
+      "onload_ms": null
     },
     {
       "id": "bases-contract-renewals",
@@ -3088,7 +3088,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 388.4
+      "onload_ms": null
     },
     {
       "id": "bases-contract-sla",
@@ -3113,7 +3113,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 16,
-      "onload_ms": 240.3
+      "onload_ms": null
     },
     {
       "id": "bases-customer-churn-postmortem",
@@ -3138,7 +3138,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": 268.8
+      "onload_ms": null
     },
     {
       "id": "bases-customer-health",
@@ -3163,7 +3163,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 18,
-      "onload_ms": 254
+      "onload_ms": null
     },
     {
       "id": "bases-customer-health-pulse",
@@ -3188,7 +3188,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 284.5
+      "onload_ms": null
     },
     {
       "id": "bases-customer-onboarding",
@@ -3213,7 +3213,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 376.8
+      "onload_ms": null
     },
     {
       "id": "bases-customer-qbr-ledger",
@@ -3238,7 +3238,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 261
+      "onload_ms": null
     },
     {
       "id": "bases-dora-metrics",
@@ -3263,7 +3263,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 272.9
+      "onload_ms": null
     },
     {
       "id": "bases-dpa-renewal-ledger",
@@ -3288,7 +3288,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": 249.1
+      "onload_ms": null
     },
     {
       "id": "bases-data-retention",
@@ -3313,7 +3313,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 285.2
+      "onload_ms": null
     },
     {
       "id": "bases-data-retention-purge",
@@ -3338,7 +3338,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 254.5
+      "onload_ms": null
     },
     {
       "id": "bases-date-math-helper",
@@ -3363,7 +3363,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 16,
-      "onload_ms": 255.3
+      "onload_ms": null
     },
     {
       "id": "bases-deal-velocity",
@@ -3388,7 +3388,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 261.9
+      "onload_ms": null
     },
     {
       "id": "bases-decision-log",
@@ -3413,7 +3413,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 269
+      "onload_ms": null
     },
     {
       "id": "bases-dependency-matrix",
@@ -3438,7 +3438,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 275.9
+      "onload_ms": null
     },
     {
       "id": "bases-deploy-frequency",
@@ -3463,7 +3463,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 305.2
+      "onload_ms": null
     },
     {
       "id": "bases-design-system-audit",
@@ -3488,7 +3488,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 16,
-      "onload_ms": 249.7
+      "onload_ms": null
     },
     {
       "id": "bases-disaster-recovery-rto",
@@ -3513,7 +3513,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 264.5
+      "onload_ms": null
     },
     {
       "id": "bases-duplicate-finder",
@@ -3538,7 +3538,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 247.4
+      "onload_ms": null
     },
     {
       "id": "bases-duplicate-guard",
@@ -3563,7 +3563,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 433
+      "onload_ms": null
     },
     {
       "id": "bases-enterprise-deal-desk",
@@ -3588,7 +3588,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": 259
+      "onload_ms": null
     },
     {
       "id": "bases-enterprise-poc-tracker",
@@ -3613,7 +3613,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 254.9
+      "onload_ms": null
     },
     {
       "id": "bases-equipment-calib",
@@ -3638,7 +3638,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 252
+      "onload_ms": null
     },
     {
       "id": "bases-equity-vesting",
@@ -3663,7 +3663,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 16,
-      "onload_ms": 268.2
+      "onload_ms": null
     },
     {
       "id": "bases-error-budget",
@@ -3688,7 +3688,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 259.1
+      "onload_ms": null
     },
     {
       "id": "bases-ethics-irb-tracker",
@@ -3713,7 +3713,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 263.1
+      "onload_ms": null
     },
     {
       "id": "bases-eval-regression-matrix",
@@ -3739,7 +3739,7 @@
       ],
       "cmd_count": 4,
       "settings_count": 19,
-      "onload_ms": 272.6
+      "onload_ms": null
     },
     {
       "id": "bases-event-planner",
@@ -3764,7 +3764,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 235.1
+      "onload_ms": null
     },
     {
       "id": "bases-expansion-nrr",
@@ -3789,7 +3789,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 252.7
+      "onload_ms": null
     },
     {
       "id": "bases-expense-splitter",
@@ -3814,7 +3814,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 281.4
+      "onload_ms": null
     },
     {
       "id": "bases-feature-adoption",
@@ -3839,7 +3839,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 252.3
+      "onload_ms": null
     },
     {
       "id": "bases-feature-flag-debt",
@@ -3864,7 +3864,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 221.9
+      "onload_ms": null
     },
     {
       "id": "bases-feature-flags",
@@ -3889,7 +3889,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 264.6
+      "onload_ms": null
     },
     {
       "id": "bases-feature-prioritizer",
@@ -3914,7 +3914,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 233.6
+      "onload_ms": null
     },
     {
       "id": "bases-filter-presets",
@@ -3939,7 +3939,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 265.1
+      "onload_ms": null
     },
     {
       "id": "bases-fine-tune-dataset",
@@ -3964,7 +3964,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": 261.1
+      "onload_ms": null
     },
     {
       "id": "bases-formula-benchmarker",
@@ -3989,7 +3989,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 235.5
+      "onload_ms": null
     },
     {
       "id": "bases-formula-inspector",
@@ -4014,7 +4014,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": 241.8
+      "onload_ms": null
     },
     {
       "id": "bases-formula-linter",
@@ -4039,7 +4039,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 203.9
+      "onload_ms": null
     },
     {
       "id": "bases-fundraising-crm",
@@ -4064,7 +4064,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 214.2
+      "onload_ms": null
     },
     {
       "id": "bases-gdpr-ropa",
@@ -4089,7 +4089,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": 211.5
+      "onload_ms": null
     },
     {
       "id": "bases-gpu-cluster-cost",
@@ -4114,7 +4114,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 17,
-      "onload_ms": 231.5
+      "onload_ms": null
     },
     {
       "id": "bases-gtm-cac-payback",
@@ -4139,7 +4139,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 16,
-      "onload_ms": 204.2
+      "onload_ms": null
     },
     {
       "id": "bases-gantt-timeline",
@@ -4164,7 +4164,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 212.9
+      "onload_ms": null
     },
     {
       "id": "bases-grant-tracker",
@@ -4189,7 +4189,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 193.7
+      "onload_ms": null
     },
     {
       "id": "bases-guardrail-policy-log",
@@ -4215,7 +4215,7 @@
       ],
       "cmd_count": 4,
       "settings_count": 14,
-      "onload_ms": 198.5
+      "onload_ms": null
     },
     {
       "id": "bases-hipaa-baa-registry",
@@ -4241,7 +4241,7 @@
       ],
       "cmd_count": 4,
       "settings_count": 12,
-      "onload_ms": 194.4
+      "onload_ms": null
     },
     {
       "id": "bases-habit-streaks",
@@ -4266,7 +4266,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 197.8
+      "onload_ms": null
     },
     {
       "id": "bases-hiring-funnel-sla",
@@ -4291,7 +4291,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 17,
-      "onload_ms": 174.5
+      "onload_ms": null
     },
     {
       "id": "bases-hiring-pipeline",
@@ -4316,7 +4316,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 191.8
+      "onload_ms": null
     },
     {
       "id": "bases-hiring-scorecard",
@@ -4341,7 +4341,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 16,
-      "onload_ms": 152.4
+      "onload_ms": null
     },
     {
       "id": "bases-ip-license-ledger",
@@ -4366,7 +4366,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 186.7
+      "onload_ms": null
     },
     {
       "id": "bases-iso27001-soa-matrix",
@@ -4392,7 +4392,7 @@
       ],
       "cmd_count": 4,
       "settings_count": 9,
-      "onload_ms": 151.2
+      "onload_ms": null
     },
     {
       "id": "bases-incident-mttr",
@@ -4417,7 +4417,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 162.1
+      "onload_ms": null
     },
     {
       "id": "bases-incident-postmortem",
@@ -4442,7 +4442,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 155
+      "onload_ms": null
     },
     {
       "id": "bases-incident-postmortem-sla",
@@ -4467,7 +4467,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 133.8
+      "onload_ms": null
     },
     {
       "id": "bases-inline-property-sync",
@@ -4492,7 +4492,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 142.9
+      "onload_ms": null
     },
     {
       "id": "bases-inventory-ledger",
@@ -4517,7 +4517,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 151.9
+      "onload_ms": null
     },
     {
       "id": "bases-investor-update-kpi",
@@ -4542,7 +4542,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 17,
-      "onload_ms": 151.9
+      "onload_ms": null
     },
     {
       "id": "bases-investor-updates",
@@ -4567,7 +4567,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": 144.9
+      "onload_ms": null
     },
     {
       "id": "bases-invoice-aging",
@@ -4592,7 +4592,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 183
+      "onload_ms": null
     },
     {
       "id": "bases-invoice-ledger",
@@ -4617,7 +4617,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 169.1
+      "onload_ms": null
     },
     {
       "id": "bases-json-exporter",
@@ -4645,7 +4645,7 @@
       ],
       "cmd_count": 6,
       "settings_count": 10,
-      "onload_ms": 145
+      "onload_ms": null
     },
     {
       "id": "bases-k8s-cost-allocation",
@@ -4670,7 +4670,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 173.5
+      "onload_ms": null
     },
     {
       "id": "bases-k8s-cost-allocator",
@@ -4695,7 +4695,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 25,
-      "onload_ms": 142.6
+      "onload_ms": null
     },
     {
       "id": "bases-kpi-scorecard",
@@ -4720,7 +4720,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 149.5
+      "onload_ms": null
     },
     {
       "id": "bases-kanban-sync",
@@ -4745,7 +4745,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 5,
-      "onload_ms": 150.4
+      "onload_ms": null
     },
     {
       "id": "bases-llm-token-budget",
@@ -4770,7 +4770,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 144
+      "onload_ms": null
     },
     {
       "id": "bases-learning-roadmap",
@@ -4795,7 +4795,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 136.1
+      "onload_ms": null
     },
     {
       "id": "bases-lease-tracker",
@@ -4820,7 +4820,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 147.3
+      "onload_ms": null
     },
     {
       "id": "bases-mrr-cohort-bridge",
@@ -4845,7 +4845,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 159.6
+      "onload_ms": null
     },
     {
       "id": "bases-markdown-sync",
@@ -4870,7 +4870,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 140.6
+      "onload_ms": null
     },
     {
       "id": "bases-meal-planner",
@@ -4895,7 +4895,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 142.9
+      "onload_ms": null
     },
     {
       "id": "bases-meeting-actions",
@@ -4920,7 +4920,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 165.3
+      "onload_ms": null
     },
     {
       "id": "bases-model-drift-monitor",
@@ -4945,7 +4945,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 160.4
+      "onload_ms": null
     },
     {
       "id": "bases-nda-register",
@@ -4970,7 +4970,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 156.4
+      "onload_ms": null
     },
     {
       "id": "bases-nps-tracker",
@@ -4995,7 +4995,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 151.5
+      "onload_ms": null
     },
     {
       "id": "bases-net-worth-ledger",
@@ -5020,7 +5020,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 171
+      "onload_ms": null
     },
     {
       "id": "bases-newsletter-planner",
@@ -5045,7 +5045,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 190.1
+      "onload_ms": null
     },
     {
       "id": "bases-okr-alignment",
@@ -5070,7 +5070,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 150.9
+      "onload_ms": null
     },
     {
       "id": "bases-okr-cascade",
@@ -5095,7 +5095,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 157.3
+      "onload_ms": null
     },
     {
       "id": "bases-okr-scorecard",
@@ -5120,7 +5120,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 178.7
+      "onload_ms": null
     },
     {
       "id": "bases-okr-tracker",
@@ -5145,7 +5145,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 146.5
+      "onload_ms": null
     },
     {
       "id": "bases-oncall-fatigue",
@@ -5170,7 +5170,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 16,
-      "onload_ms": 170.3
+      "onload_ms": null
     },
     {
       "id": "bases-partner-channel",
@@ -5195,7 +5195,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 191.5
+      "onload_ms": null
     },
     {
       "id": "bases-partner-channel-ops",
@@ -5220,7 +5220,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 149.5
+      "onload_ms": null
     },
     {
       "id": "bases-partner-commissions",
@@ -5245,7 +5245,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 181.9
+      "onload_ms": null
     },
     {
       "id": "bases-patent-docket",
@@ -5270,7 +5270,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 148.1
+      "onload_ms": null
     },
     {
       "id": "bases-patent-filing-docket",
@@ -5295,7 +5295,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 16,
-      "onload_ms": 142
+      "onload_ms": null
     },
     {
       "id": "bases-penetration-test-remediation",
@@ -5320,7 +5320,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": 142.6
+      "onload_ms": null
     },
     {
       "id": "bases-pipeline-coverage",
@@ -5345,7 +5345,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": 199.1
+      "onload_ms": null
     },
     {
       "id": "bases-podcast-planner",
@@ -5370,7 +5370,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 194.1
+      "onload_ms": null
     },
     {
       "id": "bases-portfolio-rebalance",
@@ -5395,7 +5395,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 152.8
+      "onload_ms": null
     },
     {
       "id": "bases-postmortem-action-sla",
@@ -5420,7 +5420,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 145.8
+      "onload_ms": null
     },
     {
       "id": "bases-pricing-experiment",
@@ -5445,7 +5445,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 166.1
+      "onload_ms": null
     },
     {
       "id": "bases-pricing-tiers",
@@ -5470,7 +5470,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 173.4
+      "onload_ms": null
     },
     {
       "id": "bases-procurement-rfp",
@@ -5495,7 +5495,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 16,
-      "onload_ms": 160.6
+      "onload_ms": null
     },
     {
       "id": "bases-product-launch",
@@ -5520,7 +5520,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 152.5
+      "onload_ms": null
     },
     {
       "id": "bases-product-launch-readiness",
@@ -5545,7 +5545,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 167
+      "onload_ms": null
     },
     {
       "id": "bases-progress-bars",
@@ -5571,7 +5571,7 @@
       ],
       "cmd_count": 4,
       "settings_count": 10,
-      "onload_ms": 155.6
+      "onload_ms": null
     },
     {
       "id": "bases-prompt-eval-ledger",
@@ -5596,7 +5596,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 16,
-      "onload_ms": 594.8
+      "onload_ms": null
     },
     {
       "id": "bases-property-autofill",
@@ -5621,7 +5621,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 18,
-      "onload_ms": 179
+      "onload_ms": null
     },
     {
       "id": "bases-qa-test-matrix",
@@ -5646,7 +5646,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 159.1
+      "onload_ms": null
     },
     {
       "id": "bases-qbr-deck-builder",
@@ -5671,7 +5671,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 114.8
+      "onload_ms": null
     },
     {
       "id": "bases-qbr-scorecard",
@@ -5696,7 +5696,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 119.7
+      "onload_ms": null
     },
     {
       "id": "bases-quick-capture-form",
@@ -5721,7 +5721,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 116.8
+      "onload_ms": null
     },
     {
       "id": "bases-rag-chunk-benchmark",
@@ -5746,7 +5746,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 17,
-      "onload_ms": 677.1
+      "onload_ms": null
     },
     {
       "id": "bases-recurring-tasks",
@@ -5771,7 +5771,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 109
+      "onload_ms": null
     },
     {
       "id": "bases-relation-graph",
@@ -5796,7 +5796,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 6,
-      "onload_ms": 127.7
+      "onload_ms": null
     },
     {
       "id": "bases-relational-rollups",
@@ -5821,7 +5821,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 864.3
+      "onload_ms": null
     },
     {
       "id": "bases-release-notes",
@@ -5846,7 +5846,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 110.4
+      "onload_ms": null
     },
     {
       "id": "bases-release-train",
@@ -5871,7 +5871,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 18,
-      "onload_ms": 110.3
+      "onload_ms": null
     },
     {
       "id": "bases-retainer-tracker",
@@ -5896,7 +5896,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 122.6
+      "onload_ms": null
     },
     {
       "id": "bases-revops-forecast-bias",
@@ -5921,7 +5921,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 16,
-      "onload_ms": 118.8
+      "onload_ms": null
     },
     {
       "id": "bases-revenue-cohort",
@@ -5946,7 +5946,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 112
+      "onload_ms": null
     },
     {
       "id": "bases-risk-register",
@@ -5971,7 +5971,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 145.1
+      "onload_ms": null
     },
     {
       "id": "bases-roadmap-quarter",
@@ -5996,7 +5996,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 119
+      "onload_ms": null
     },
     {
       "id": "bases-roadmap-rice",
@@ -6021,7 +6021,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 112.9
+      "onload_ms": null
     },
     {
       "id": "bases-rollup-aggregator",
@@ -6046,7 +6046,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 106.8
+      "onload_ms": null
     },
     {
       "id": "bases-runbook-auditor",
@@ -6071,7 +6071,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 111.9
+      "onload_ms": null
     },
     {
       "id": "bases-safe-note-conversion",
@@ -6096,7 +6096,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 106.1
+      "onload_ms": null
     },
     {
       "id": "bases-sla-breach-watch",
@@ -6121,7 +6121,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": 138.7
+      "onload_ms": null
     },
     {
       "id": "bases-sla-monitor",
@@ -6146,7 +6146,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 126.8
+      "onload_ms": null
     },
     {
       "id": "bases-soc2-evidence",
@@ -6171,7 +6171,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": 117.5
+      "onload_ms": null
     },
     {
       "id": "bases-soc2-evidence-vault",
@@ -6196,7 +6196,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 115.5
+      "onload_ms": null
     },
     {
       "id": "bases-sow-tracker",
@@ -6221,7 +6221,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 157.8
+      "onload_ms": null
     },
     {
       "id": "bases-sre-slo-burn-tracker",
@@ -6246,7 +6246,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 124.7
+      "onload_ms": null
     },
     {
       "id": "bases-saas-churn-cohort",
@@ -6272,7 +6272,7 @@
       ],
       "cmd_count": 4,
       "settings_count": 11,
-      "onload_ms": 104.6
+      "onload_ms": null
     },
     {
       "id": "bases-saas-magic-number",
@@ -6297,7 +6297,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 211.5
+      "onload_ms": null
     },
     {
       "id": "bases-saas-unit-econ",
@@ -6322,7 +6322,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 109.2
+      "onload_ms": null
     },
     {
       "id": "bases-sales-comp",
@@ -6347,7 +6347,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 16,
-      "onload_ms": 115.5
+      "onload_ms": null
     },
     {
       "id": "bases-sales-cycle-velocity",
@@ -6372,7 +6372,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 17,
-      "onload_ms": 115.2
+      "onload_ms": null
     },
     {
       "id": "bases-sales-quota-attainment",
@@ -6397,7 +6397,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 115.9
+      "onload_ms": null
     },
     {
       "id": "bases-schema-migrator",
@@ -6422,7 +6422,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 111.9
+      "onload_ms": null
     },
     {
       "id": "bases-security-vuln-sla",
@@ -6447,7 +6447,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 358.8
+      "onload_ms": null
     },
     {
       "id": "bases-security-vulns",
@@ -6472,7 +6472,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 127.8
+      "onload_ms": null
     },
     {
       "id": "bases-series-a-diligence-room",
@@ -6497,7 +6497,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 121
+      "onload_ms": null
     },
     {
       "id": "bases-split-pivot",
@@ -6522,7 +6522,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 119.5
+      "onload_ms": null
     },
     {
       "id": "bases-sprint-capacity",
@@ -6547,7 +6547,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 16,
-      "onload_ms": 319.5
+      "onload_ms": null
     },
     {
       "id": "bases-sprint-retro",
@@ -6572,7 +6572,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 118.9
+      "onload_ms": null
     },
     {
       "id": "bases-sprint-velocity",
@@ -6597,7 +6597,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 123.8
+      "onload_ms": null
     },
     {
       "id": "bases-subprocessor-audit",
@@ -6622,7 +6622,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 95.7
+      "onload_ms": null
     },
     {
       "id": "bases-subscription-audit",
@@ -6647,7 +6647,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 123.9
+      "onload_ms": null
     },
     {
       "id": "bases-subscription-radar",
@@ -6672,7 +6672,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 88.5
+      "onload_ms": null
     },
     {
       "id": "bases-supply-chain-sbom-audit",
@@ -6697,7 +6697,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 87.4
+      "onload_ms": null
     },
     {
       "id": "bases-support-csat",
@@ -6722,7 +6722,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 82.8
+      "onload_ms": null
     },
     {
       "id": "bases-support-escalation-sla",
@@ -6747,7 +6747,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 99.5
+      "onload_ms": null
     },
     {
       "id": "bases-support-tickets",
@@ -6772,7 +6772,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 16,
-      "onload_ms": 100.2
+      "onload_ms": null
     },
     {
       "id": "bases-support-triage",
@@ -6797,7 +6797,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 104.1
+      "onload_ms": null
     },
     {
       "id": "bases-tag-matrix",
@@ -6822,7 +6822,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 93.5
+      "onload_ms": null
     },
     {
       "id": "bases-task-bridge",
@@ -6847,7 +6847,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 88.3
+      "onload_ms": null
     },
     {
       "id": "bases-tax-deductions",
@@ -6872,7 +6872,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 93.4
+      "onload_ms": null
     },
     {
       "id": "bases-tech-debt-ledger",
@@ -6897,7 +6897,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 303.9
+      "onload_ms": null
     },
     {
       "id": "bases-template-seeder",
@@ -6922,7 +6922,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 118.1
+      "onload_ms": null
     },
     {
       "id": "bases-time-blocker",
@@ -6947,7 +6947,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 103.9
+      "onload_ms": null
     },
     {
       "id": "bases-trademark-watch-log",
@@ -6973,7 +6973,7 @@
       ],
       "cmd_count": 4,
       "settings_count": 16,
-      "onload_ms": 78.4
+      "onload_ms": null
     },
     {
       "id": "bases-travel-itinerary",
@@ -6998,7 +6998,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 7,
-      "onload_ms": 228.1
+      "onload_ms": null
     },
     {
       "id": "bases-user-research-log",
@@ -7023,7 +7023,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 74.3
+      "onload_ms": null
     },
     {
       "id": "bases-vector-index-audit",
@@ -7048,7 +7048,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 19,
-      "onload_ms": 89.8
+      "onload_ms": null
     },
     {
       "id": "bases-vendor-onboarding",
@@ -7073,7 +7073,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 100.2
+      "onload_ms": null
     },
     {
       "id": "bases-vendor-risk-matrix",
@@ -7098,7 +7098,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 132.3
+      "onload_ms": null
     },
     {
       "id": "bases-vendor-scorecard",
@@ -7123,7 +7123,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 17,
-      "onload_ms": 123.5
+      "onload_ms": null
     },
     {
       "id": "bases-view-templater",
@@ -7148,7 +7148,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 82.5
+      "onload_ms": null
     },
     {
       "id": "bases-win-loss-audit",
@@ -7173,7 +7173,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 85.3
+      "onload_ms": null
     },
     {
       "id": "bases-workout-logger",
@@ -7198,7 +7198,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 114.4
+      "onload_ms": null
     },
     {
       "id": "bibtex-citekey-resolver",
@@ -7225,7 +7225,7 @@
       ],
       "cmd_count": 5,
       "settings_count": 8,
-      "onload_ms": 110
+      "onload_ms": null
     },
     {
       "id": "callout-style-gallery",
@@ -7250,7 +7250,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 8,
-      "onload_ms": 269.6
+      "onload_ms": null
     },
     {
       "id": "canvas-api-contract-map",
@@ -7275,7 +7275,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 42.1
+      "onload_ms": null
     },
     {
       "id": "canvas-api-gateway-map",
@@ -7300,7 +7300,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 45
+      "onload_ms": null
     },
     {
       "id": "canvas-agent-workflow-dag",
@@ -7325,7 +7325,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 70.8
+      "onload_ms": null
     },
     {
       "id": "canvas-architecture-adr",
@@ -7350,7 +7350,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 41
+      "onload_ms": null
     },
     {
       "id": "canvas-architecture-linter",
@@ -7375,7 +7375,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 40.3
+      "onload_ms": null
     },
     {
       "id": "canvas-attack-surface-map",
@@ -7400,7 +7400,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 52.9
+      "onload_ms": null
     },
     {
       "id": "canvas-c4-architecture",
@@ -7425,7 +7425,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 75.3
+      "onload_ms": null
     },
     {
       "id": "canvas-c4-container",
@@ -7450,7 +7450,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 44.9
+      "onload_ms": null
     },
     {
       "id": "canvas-capability-map",
@@ -7475,7 +7475,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 47.7
+      "onload_ms": null
     },
     {
       "id": "canvas-concept-map-scorer",
@@ -7500,7 +7500,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 41.7
+      "onload_ms": null
     },
     {
       "id": "canvas-customer-lifecycle",
@@ -7525,7 +7525,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 17,
-      "onload_ms": 77.2
+      "onload_ms": null
     },
     {
       "id": "canvas-data-lineage",
@@ -7550,7 +7550,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 63.7
+      "onload_ms": null
     },
     {
       "id": "canvas-data-lineage-pii",
@@ -7576,7 +7576,7 @@
       ],
       "cmd_count": 4,
       "settings_count": 9,
-      "onload_ms": 42
+      "onload_ms": null
     },
     {
       "id": "canvas-data-mesh-domains",
@@ -7601,7 +7601,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 41.5
+      "onload_ms": null
     },
     {
       "id": "canvas-data-pipeline-lineage",
@@ -7626,7 +7626,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": 61.7
+      "onload_ms": null
     },
     {
       "id": "canvas-decision-tree",
@@ -7651,7 +7651,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 88.8
+      "onload_ms": null
     },
     {
       "id": "canvas-dependency-audit",
@@ -7676,7 +7676,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 47.2
+      "onload_ms": null
     },
     {
       "id": "canvas-deployment-map",
@@ -7701,7 +7701,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 37.8
+      "onload_ms": null
     },
     {
       "id": "canvas-diff-viewer",
@@ -7726,7 +7726,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": 42.7
+      "onload_ms": null
     },
     {
       "id": "canvas-disaster-failover-topology",
@@ -7752,7 +7752,7 @@
       ],
       "cmd_count": 4,
       "settings_count": 10,
-      "onload_ms": 44.8
+      "onload_ms": null
     },
     {
       "id": "canvas-disaster-recovery-rto",
@@ -7777,7 +7777,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 19,
-      "onload_ms": 188.8
+      "onload_ms": null
     },
     {
       "id": "canvas-domain-bounded-ctx",
@@ -7802,7 +7802,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 44.5
+      "onload_ms": null
     },
     {
       "id": "canvas-domain-model",
@@ -7827,7 +7827,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 55.9
+      "onload_ms": null
     },
     {
       "id": "canvas-erd-designer",
@@ -7852,7 +7852,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 38.4
+      "onload_ms": null
     },
     {
       "id": "canvas-edge-auditor",
@@ -7877,7 +7877,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 9,
-      "onload_ms": 46
+      "onload_ms": null
     },
     {
       "id": "canvas-event-driven-bus",
@@ -7902,7 +7902,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": 45
+      "onload_ms": null
     },
     {
       "id": "canvas-event-flow",
@@ -7927,7 +7927,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 16,
-      "onload_ms": 67.1
+      "onload_ms": null
     },
     {
       "id": "canvas-event-storming",
@@ -7952,7 +7952,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 75.9
+      "onload_ms": null
     },
     {
       "id": "canvas-event-driven-cqrs",
@@ -7978,7 +7978,7 @@
       ],
       "cmd_count": 4,
       "settings_count": 10,
-      "onload_ms": 42
+      "onload_ms": null
     },
     {
       "id": "canvas-experiment-tree",
@@ -8003,7 +8003,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 16,
-      "onload_ms": 59.2
+      "onload_ms": null
     },
     {
       "id": "canvas-fault-tree",
@@ -8028,7 +8028,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 42.3
+      "onload_ms": null
     },
     {
       "id": "canvas-flow-metrics",
@@ -8053,7 +8053,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 47.1
+      "onload_ms": null
     },
     {
       "id": "canvas-funnel-metrics",
@@ -8078,7 +8078,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": 37.8
+      "onload_ms": null
     },
     {
       "id": "canvas-impact-mapping",
@@ -8103,7 +8103,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": 105.6
+      "onload_ms": null
     },
     {
       "id": "canvas-incident-command-map",
