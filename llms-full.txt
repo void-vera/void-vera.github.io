@@ -262,6 +262,7 @@
 
 ## Open-Source Obsidian Plugins (420)
 
+- [Bases Dataview Migrator](https://voidvera.com/plugins/bases-dataview-migrator/) (bases, 28.9 KB): Converts Dataview TABLE and LIST DQL blocks and inline key:: value fields into native Bases YAML views and frontmatter safely.
 - [Bases Milestone Roadmap](https://voidvera.com/plugins/bases-milestone-roadmap/) (bases, 18.2 KB): Builds horizontal milestone roadmaps from Bases start and due date properties, computes schedule slack, flags overdue items, and exports Markdown summaries.
 - [Academic Abbreviations Index](https://voidvera.com/plugins/academic-abbreviations-index/) (academic, 19.2 KB): Extract, verify, and generate sorted acronym and abbreviation glossaries for academic manuscripts.
 - [Academic Ablation Tracker](https://voidvera.com/plugins/academic-ablation-tracker/) (academic, 29.5 KB): Tracks ML ablation studies, component deltas, seed variance, and paired t-test or bootstrap p-values from experiment notes, exporting LaTeX tabular and Markdown tables plus a Base view.
@@ -394,7 +395,6 @@
 - [Bases DPA Renewal Ledger](https://voidvera.com/plugins/bases-dpa-renewal-ledger/) (bases, 29.8 KB): Track enterprise DPA and MSA contract dates, auto-renewal opt-out notice windows, annual ACV uplift caps, and redline owners from Bases notes.
 - [Bases Data Retention](https://voidvera.com/plugins/bases-data-retention/) (bases, 29.5 KB): Tracks data retention schedules, legal holds, auto-purge gaps, and storage risk scores across Bases dataset notes.
 - [Bases Data Retention Purge](https://voidvera.com/plugins/bases-data-retention-purge/) (bases, 28.2 KB): Audit GDPR and CCPA dataset retention windows, legal-hold overrides, overdue deletion backlogs, and backup purge receipts from Bases notes.
-- [Bases Dataview Migrator](https://voidvera.com/plugins/bases-dataview-migrator/) (bases, 28.9 KB): Converts Dataview TABLE and LIST DQL blocks and inline key:: value fields into native Bases YAML views and frontmatter safely.
 - [Bases Date Math Helper](https://voidvera.com/plugins/bases-date-math-helper/) (bases, 23.9 KB): Computes business-day durations, ISO week numbers, quarter tags, and deadline countdowns into frontmatter properties for Bases.
 - [Bases Deal Velocity](https://voidvera.com/plugins/bases-deal-velocity/) (bases, 21.7 KB): Calculates B2B sales velocity, win rate, average contract value, sales cycle length, and rep quota attainment from Bases.
 - [Bases Decision Log](https://voidvera.com/plugins/bases-decision-log/) (bases, 29.7 KB): Track Architecture Decision Records, superseding chains, and review dates across Bases notes.
