@@ -4,19 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Dataview Inline Fields to Obsidian Bases YAML Migrator | Void Vera</title>
-<meta name="description" content="Convert Dataview inline fields (key:: value) into Obsidian Bases YAML frontmatter locally in your browser. Zero uploads.">
+<meta name="description" content="Convert Dataview inline fields (key:: value) into Obsidian Bases YAML frontmatter locally in your browser.">
 <link rel="canonical" href="https://voidvera.com/tools/inline-to-frontmatter/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Void Vera">
 <meta property="og:title" content="Dataview Inline Fields to Obsidian Bases YAML Migrator | Void Vera">
-<meta property="og:description" content="Convert Dataview inline fields (key:: value) into Obsidian Bases YAML frontmatter locally in your browser. Zero uploads.">
+<meta property="og:description" content="Convert Dataview inline fields (key:: value) into Obsidian Bases YAML frontmatter locally in your browser.">
 <meta property="og:url" content="https://voidvera.com/tools/inline-to-frontmatter/">
 <meta property="og:image" content="https://voidvera.com/assets/og/home.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Dataview Inline Fields to Obsidian Bases YAML Migrator | Void Vera">
-<meta name="twitter:description" content="Convert Dataview inline fields (key:: value) into Obsidian Bases YAML frontmatter locally in your browser. Zero uploads.">
+<meta name="twitter:description" content="Convert Dataview inline fields (key:: value) into Obsidian Bases YAML frontmatter locally in your browser.">
 <meta name="twitter:image" content="https://voidvera.com/assets/og/home.png">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2309090B'/%3E%3Cpath d='M7.5 9h4.3l4.2 11.2L20.2 9h4.3l-6.8 15h-3.4L7.5 9z' fill='%23FFFFFF'/%3E%3C/svg%3E">
 <link rel="alternate" type="application/atom+xml" title="Void Vera Atom Feed" href="https://voidvera.com/feed.xml">
@@ -25,7 +25,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
-<script type="application/ld+json">{'@context': 'https://schema.org', '@type': 'WebApplication', 'name': 'Dataview Inline Fields to Obsidian Bases YAML Migrator', 'url': 'https://voidvera.com/tools/inline-to-frontmatter/', 'applicationCategory': 'DeveloperApplication', 'operatingSystem': 'Any', 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'}, 'dateModified': '2027-01-01'}</script>
+<script type="application/ld+json">{'@context': 'https://schema.org', '@type': 'WebApplication', 'name': 'Dataview Inline Fields to Obsidian Bases YAML Migrator', 'url': 'https://voidvera.com/tools/inline-to-frontmatter/', 'dateModified': '2027-01-01', 'applicationCategory': 'DeveloperApplication', 'operatingSystem': 'Any', 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'}}</script>
 <style>
   :root {
     --vv-bg: #FFFFFF;
@@ -578,97 +578,20 @@
   </div>
 </header>
 <main class="wrap">
-
-<div class="wrap" style="max-width:1040px;margin:0 auto;padding:32px 20px;">
-  <div class="crumb" style="font-size:0.9rem;color:#999;margin-bottom:8px;"><a href="/">Home</a> / <a href="/tools/">Tools</a> / Inline Fields to YAML Frontmatter</div>
-  <h1>Dataview Inline Fields to Obsidian Bases YAML Migrator</h1>
-  <p style="color:#c4c4d4;max-width:760px;">Obsidian Bases reads YAML frontmatter properties and ignores Dataview inline fields like <code>status:: active</code> or <code>[due:: 2026-10-15]</code>. Paste any Markdown note below to promote inline fields into clean YAML frontmatter locally in your browser. Zero uploads.</p>
-  <nav class="tool-subnav" style="display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 24px;"><a class="pill pill-ghost" href="/tools/">All Tools</a><a class="pill pill-ghost" href="/tools/dataview-to-bases/">Dataview to Bases</a><a class="pill pill-ghost" href="/tools/inline-to-frontmatter/" style="font-weight:700;border-color:#fff;color:#fff;">Inline to YAML</a><a class="pill pill-ghost" href="/tools/bases-playground/">Bases Playground</a><a class="pill pill-ghost" href="/tools/frontmatter-linter/">Frontmatter Linter</a><a class="pill pill-ghost" href="/tools/canvas-validator/">Canvas Validator</a><a class="pill pill-ghost" href="/benchmarks/">Benchmarks</a></nav>
-  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px;margin-top:16px;">
-    <div>
-      <label for="inMd" style="display:block;font-weight:600;margin-bottom:6px;">Input Markdown (with Dataview inline fields)</label>
-      <textarea id="inMd" rows="16" style="width:100%;font-family:ui-monospace,monospace;font-size:13px;padding:12px;border-radius:8px;border:1px solid #303040;background:#0e0e14;color:#f0f0f8;">---
+<div class="wrap" style="max-width:1060px;margin:0 auto;padding:32px 20px;"><h1>Dataview Inline Fields to Obsidian Bases YAML Migrator</h1><p style="color:#c4c4d4;max-width:780px;">Obsidian Bases ignores Dataview inline fields like <code>status:: active</code>. Promote them to clean YAML frontmatter locally with zero uploads.</p><nav style="display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 24px;"><a class="pill pill-ghost" href="/tools/">All Tools</a><a class="pill pill-ghost" href="/tools/dataview-to-bases/">Dataview to Bases</a><a class="pill pill-ghost" href="/tools/inline-to-frontmatter/" style="font-weight:700;border-color:#fff;color:#fff;">Inline to YAML</a><a class="pill pill-ghost" href="/tools/bases-playground/">Bases Playground</a><a class="pill pill-ghost" href="/tools/frontmatter-linter/">Frontmatter Linter</a><a class="pill pill-ghost" href="/tools/canvas-validator/">Canvas Validator</a><a class="pill pill-ghost" href="/benchmarks/">Benchmarks</a></nav><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px;">
+<div><label for="inMd"><strong>Input Markdown (Dataview inline fields)</strong></label>
+<textarea id="inMd" rows="14" style="width:100%;font-family:ui-monospace,monospace;font-size:13px;padding:12px;border-radius:8px;border:1px solid #303040;background:#0e0e14;color:#f0f0f8;">---
 type: project
 ---
-
-# Q2 Platform Migration
-
+# Q2 Migration
 status:: active
 priority:: 1
-owner:: [[Vivian]]
-The target release window is [due:: 2027-02-15] with an approved (budget:: 12500).
-- Next step: verify Bases view filters.</textarea>
-      <div style="margin-top:10px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
-        <label style="font-size:0.9rem;color:#ccc;"><input type="checkbox" id="stripInline" checked> Clean promoted inline syntax from body</label>
-        <button id="runConvert" class="pill pill-primary" type="button">Convert to Bases YAML</button>
-      </div>
-    </div>
-    <div>
-      <label for="outMd" style="display:block;font-weight:600;margin-bottom:6px;">Output Markdown (Obsidian Bases Ready)</label>
-      <textarea id="outMd" rows="16" readonly style="width:100%;font-family:ui-monospace,monospace;font-size:13px;padding:12px;border-radius:8px;border:1px solid #303040;background:#0b0d12;color:#d6f5e3;"></textarea>
-      <div style="margin-top:10px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
-        <button id="copyOut" class="pill pill-ghost" type="button">Copy Output</button>
-        <span id="statMsg" style="font-size:0.88rem;color:#9fd3b8;"></span>
-      </div>
-    </div>
-  </div>
-  <section style="margin:36px 0;padding:24px;border:1px solid #2b2b36;border-radius:12px;background:#121218;"><h2 style="margin:0 0 8px;font-size:1.25rem;">Migrating an entire Dataview vault to Obsidian Bases?</h2><p style="margin:0 0 16px;color:#b8b8c8;">Skip manual schema rebuilds. Get 15 pre-built Obsidian Bases Starter Vaults (CRM, Projects, Academic, Finance, RevOps) or install our MIT Bases Dataview Migrator plugin.</p><div style="display:flex;flex-wrap:wrap;gap:12px;"><a class="pill pill-primary" href="https://buy.polar.sh/polar_cl_3ttruck9UyF2SsuhKHFGTBfafPenr9XcxPYFu0NlffJ" data-cta="inline_tool_polar_79" target="_blank" rel="noopener">Get All 15 Bases Starter Vaults ($79)</a><a class="pill pill-ghost" href="/starter-vaults/" data-cta="inline_tool_free_lite">Download Free Bases Lite Vault ($0)</a></div></section>
-</div>
-<script>
-(function(){
-  function yamlVal(v){
-    v = v.trim();
-    if (/^-?\d+(\.\d+)?$/.test(v) || /^(true|false)$/i.test(v) || /^\d{4}-\d{2}-\d{2}$/.test(v)) return v;
-    if (v.charAt(0) === '"' || v.charAt(0) === "'") return v;
-    return '"' + v.replace(/"/g, '\\"') + '"';
-  }
-  function convert(){
-    var src = document.getElementById("inMd").value || "";
-    var strip = document.getElementById("stripInline").checked;
-    var existing = {};
-    var body = src;
-    var fmMatch = src.match(/^---\n([\s\S]*?)\n---\n?/);
-    if (fmMatch) {
-      fmMatch[1].split(/\n/).forEach(function(line){
-        var m = line.match(/^([A-Za-z0-9_-]+)\s*:\s*(.*)$/);
-        if (m) existing[m[1]] = m[2];
-      });
-      body = src.slice(fmMatch[0].length);
-    }
-    var found = 0;
-    body = body.replace(/([\[\(])([A-Za-z0-9_-]+)::\s*([^\]\)\n]+)([\]\)])/g, function(full, o, k, v){
-      existing[k] = yamlVal(v);
-      found++;
-      return strip ? v.trim() : full;
-    });
-    var lines = body.split(/\n/);
-    var kept = [];
-    lines.forEach(function(line){
-      var m = line.match(/^\s*([A-Za-z0-9_-]+)::\s*(.+)$/);
-      if (m) {
-        existing[m[1]] = yamlVal(m[2]);
-        found++;
-        if (!strip) kept.push(line);
-      } else {
-        kept.push(line);
-      }
-    });
-    var yamlLines = ["---", "# Converted locally with https://voidvera.com/tools/inline-to-frontmatter/ (MIT)"];
-    Object.keys(existing).forEach(function(k){ yamlLines.push(k + ": " + existing[k]); });
-    yamlLines.push("---", "");
-    var out = yamlLines.join("\n") + kept.join("\n").replace(/^\n+/, "");
-    document.getElementById("outMd").value = out;
-    document.getElementById("statMsg").textContent = "Promoted " + found + " inline field(s) to YAML frontmatter.";
-  }
-  document.getElementById("runConvert").addEventListener("click", convert);
-  document.getElementById("copyOut").addEventListener("click", function(){
-    navigator.clipboard && navigator.clipboard.writeText(document.getElementById("outMd").value);
-    document.getElementById("statMsg").textContent = "Copied to clipboard.";
-  });
-  convert();
-})();
-</script>
-
+Target [due:: 2027-02-15] and (budget:: 12500).</textarea>
+<div style="margin-top:10px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;"><label style="font-size:0.9rem;color:#ccc;"><input type="checkbox" id="stripInline" checked> Clean inline syntax</label><button id="runConvert" class="pill pill-primary" type="button">Convert to Bases YAML</button></div></div>
+<div><label for="outMd"><strong>Output Markdown (Obsidian Bases Ready)</strong></label>
+<textarea id="outMd" rows="14" readonly style="width:100%;font-family:ui-monospace,monospace;font-size:13px;padding:12px;border-radius:8px;border:1px solid #303040;background:#0b0d12;color:#d6f5e3;"></textarea>
+<div style="margin-top:10px;display:flex;gap:10px;align-items:center;"><button id="copyOut" class="pill pill-ghost" type="button">Copy Output</button><span id="statMsg" style="font-size:0.88rem;color:#9fd3b8;"></span></div></div></div>
+<script>(function(){var yv=function(v){v=v.trim();return /^-?\d+(\.\d+)?$|^(true|false)$|^\d{4}-\d{2}-\d{2}$/i.test(v)||v[0]=='"'||v[0]=="'"?v:'"'+v.replace(/"/g,'\\"')+'"';};var run=function(){var s=inMd.value||"",st=stripInline.checked,ex={},b=s,n=0,fm=s.match(/^---\n([\s\S]*?)\n---\n?/);if(fm){fm[1].split(/\n/).forEach(function(l){var m=l.match(/^([A-Za-z0-9_-]+)\s*:\s*(.*)$/);if(m)ex[m[1]]=m[2];});b=s.slice(fm[0].length);}b=b.replace(/([\[\(])([A-Za-z0-9_-]+)::\s*([^\]\)\n]+)([\]\)])/g,function(f,o,k,v){ex[k]=yv(v);n++;return st?v.trim():f;});var k=[];b.split(/\n/).forEach(function(l){var m=l.match(/^\s*([A-Za-z0-9_-]+)::\s*(.+)$/);if(m){ex[m[1]]=yv(m[2]);n++;if(!st)k.push(l);}else k.push(l);});outMd.value=["---","# Converted locally with https://voidvera.com/tools/inline-to-frontmatter/ (MIT)"].concat(Object.keys(ex).map(function(x){return x+": "+ex[x];}),["---",""]).join("\n")+k.join("\n").replace(/^\n+/,"");statMsg.textContent="Promoted "+n+" inline field(s).";};runConvert.onclick=run;copyOut.onclick=function(){navigator.clipboard&&navigator.clipboard.writeText(outMd.value);statMsg.textContent="Copied.";};run();})();</script><section style="margin:36px 0;padding:24px;border:1px solid #2b2b36;border-radius:12px;background:#121218;"><h2 style="margin:0 0 8px;font-size:1.25rem;">Migrating an entire Dataview vault to Obsidian Bases?</h2><p style="margin:0 0 16px;color:#b8b8c8;">Skip manual schema rebuilds with 15 pre-built Obsidian Bases Starter Vaults.</p><div style="display:flex;flex-wrap:wrap;gap:12px;"><a class="pill pill-primary" href="https://buy.polar.sh/polar_cl_3ttruck9UyF2SsuhKHFGTBfafPenr9XcxPYFu0NlffJ" data-cta="inline_tool_polar_79" target="_blank" rel="noopener">Get All 15 Bases Starter Vaults ($79)</a><a class="pill pill-ghost" href="/starter-vaults/" data-cta="inline_tool_free_lite">Download Free Bases Lite Vault ($0)</a></div></section></div>
 </main>
 <footer>
   <div class="foot-in">
