@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T08:23:48+08:00",
+  "updated_at": "2027-01-02T08:25:27+08:00",
   "total": 420,
   "live_count": 2,
   "avg_kb": 27.5,
@@ -655,7 +655,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": null
+      "onload_ms": 34
     },
     {
       "id": "academic-glossary-builder",
@@ -680,7 +680,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 16,
-      "onload_ms": null
+      "onload_ms": 31
     },
     {
       "id": "academic-grant-budget",
@@ -705,7 +705,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": null
+      "onload_ms": 29.8
     },
     {
       "id": "academic-grant-budget-burn",
@@ -731,7 +731,7 @@
       ],
       "cmd_count": 4,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 39.7
     },
     {
       "id": "academic-grant-budget-calc",
@@ -756,7 +756,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": null
+      "onload_ms": 29.6
     },
     {
       "id": "academic-grant-milestones",
@@ -781,7 +781,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 27.4
     },
     {
       "id": "academic-irb-consent-log",
@@ -807,7 +807,7 @@
       ],
       "cmd_count": 4,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 42
     },
     {
       "id": "academic-irb-protocol-audit",
@@ -832,7 +832,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": null
+      "onload_ms": 28.4
     },
     {
       "id": "academic-journal-fit-matrix",
@@ -857,7 +857,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 19,
-      "onload_ms": null
+      "onload_ms": 27.6
     },
     {
       "id": "academic-lab-notebook",
@@ -882,7 +882,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": null
+      "onload_ms": 35.4
     },
     {
       "id": "academic-literature-gaps",
@@ -907,7 +907,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 28.1
     },
     {
       "id": "academic-literature-matrix",
@@ -932,7 +932,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 34.9
     },
     {
       "id": "academic-manuscript-linter",
@@ -957,7 +957,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 17,
-      "onload_ms": null
+      "onload_ms": 30.5
     },
     {
       "id": "academic-meta-analysis",
@@ -982,7 +982,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
-      "onload_ms": null
+      "onload_ms": 78.8
     },
     {
       "id": "academic-meta-forest",
@@ -1007,7 +1007,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": null
+      "onload_ms": 68.7
     },
     {
       "id": "academic-meta-analysis-forest",
@@ -1033,7 +1033,7 @@
       ],
       "cmd_count": 4,
       "settings_count": 14,
-      "onload_ms": null
+      "onload_ms": 34.7
     },
     {
       "id": "academic-pdf-outline-sync",
@@ -1058,7 +1058,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 38.7
     },
     {
       "id": "academic-prisma-screening",
@@ -1083,7 +1083,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 62.9
     },
     {
       "id": "academic-peer-review",
@@ -1108,7 +1108,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": null
+      "onload_ms": 52.8
     },
     {
       "id": "academic-peer-review-kit",
@@ -1133,7 +1133,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 13,
-      "onload_ms": null
+      "onload_ms": 42.5
     },
     {
       "id": "academic-peer-review-log",
@@ -1158,7 +1158,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 87.4
     },
     {
       "id": "academic-peer-review-rebuttal",
@@ -1184,7 +1184,7 @@
       ],
       "cmd_count": 4,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 87
     },
     {
       "id": "academic-peer-review-tracker",
@@ -1209,7 +1209,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 82.6
     },
     {
       "id": "academic-poster-planner",
@@ -1234,7 +1234,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 65.5
     },
     {
       "id": "academic-power-calc",
@@ -1259,7 +1259,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": null
+      "onload_ms": 56.9
     },
     {
       "id": "academic-prereg-audit",
@@ -1284,7 +1284,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 15,
-      "onload_ms": null
+      "onload_ms": 98.4
     },
     {
       "id": "academic-protocol-diff",
@@ -1309,7 +1309,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 12,
-      "onload_ms": null
+      "onload_ms": 55.8
     },
     {
       "id": "academic-reading-matrix",
@@ -1334,7 +1334,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 14,
-      "onload_ms": null
+      "onload_ms": 72.5
     },
     {
       "id": "academic-rebuttal-tracker",
@@ -1359,7 +1359,7 @@
       ],
       "cmd_count": 3,
       "settings_count": 10,
-      "onload_ms": null
+      "onload_ms": 113.9
     },
     {
       "id": "academic-repro-checklist",
