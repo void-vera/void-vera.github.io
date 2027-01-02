@@ -623,9 +623,7 @@ London Archive, 51.5072, -0.1276, Library</textarea></label>
     const folder=(mpFolder.value||"Places").trim().replace(/["\n\r]/g,"");
     const lat=(mpLat.value||"lat").trim().replace(/[^a-zA-Z0-9_-]/g,"");
     const lng=(mpLng.value||"lng").trim().replace(/[^a-zA-Z0-9_-]/g,"");
-    const pts=(mpSample.value||"").split(/
-?
-/).map(l=>l.split(",").map(x=>x.trim())).filter(a=>a.length>=3&&!isNaN(Number(a[1]))&&!isNaN(Number(a[2])));
+    const pts=(mpSample.value||"").split(/\r?\n/).map(l=>l.split(",").map(x=>x.trim())).filter(a=>a.length>=3&&!isNaN(Number(a[1]))&&!isNaN(Number(a[2])));
     const yml=[
       "filters:",
       "  and:",
