@@ -23,18 +23,18 @@
     --vv-bg: #FFFFFF;
     --vv-surface: #FAFAFA;
     --vv-dark-bg: #000000;
-    --vv-dark-surface: #09090B;
-    --vv-text: #09090B;
-    --vv-text-sec: #6E6E73;
+    --vv-dark-surface: #111827;
+    --vv-text: #111827;
+    --vv-text-sec: #4B5563;
     --vv-dark-text: #FAFAFA;
     --vv-dark-text-sec: #A1A1A6;
-    --vv-border: #E4E4E7;
+    --vv-border: #E5E7EB;
     --vv-border-subtle: #E5E5EA;
     --vv-dark-border: #333336;
-    --vv-accent: #09090B;
-    --vv-accent-hover: #27272A;
-    --vv-accent-dark: #52525B;
-    --vv-success: #1D8A4E;
+    --vv-accent: #111827;
+    --vv-accent-hover: #1F2937;
+    --vv-accent-dark: #4B5563;
+    --vv-success: #15803D;
     --vv-success-bg: rgba(29, 138, 78, 0.12);
     --space-1: 8px;
     --space-2: 16px;
@@ -78,10 +78,10 @@
   /* Apple Frosted-Glass Global Nav */
   .gnav {
     position: sticky; top: 0; z-index: 40;
-    background: rgba(255, 255, 255, 0.82);
-    backdrop-filter: saturate(180%) blur(20px);
-    -webkit-backdrop-filter: saturate(180%) blur(20px);
-    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+    background: #FFFFFF;
+    
+    
+    border-bottom: 1px solid #E5E7EB;
   }
   .gnav-in {
     max-width: 1120px; margin: 0 auto; padding: 0 24px;
@@ -156,7 +156,7 @@
     border-color: var(--vv-accent);
   }
   .pill:active, .pill-dark:active, .stack-btn:active { transform: scale(0.98); }
-  .pill-secondary:hover { background: rgba(0, 113, 227, 0.06); }
+  .pill-secondary:hover { background: rgba(37, 99, 235, 0.06); }
 
   /* Floating macOS-Style Obsidian Window Preview */
   .window-frame {
@@ -189,11 +189,11 @@
     display: flex; flex-direction: column; gap: 8px;
   }
   .win-file { padding: 6px 10px; border-radius: 6px; }
-  .win-file.on { background: rgba(41, 151, 255, 0.16); color: #FFFFFF; font-weight: 500; }
+  .win-file.on { background: rgba(37, 99, 235, 0.18); color: #FFFFFF; font-weight: 500; }
   .win-main { padding: 20px 24px; display: flex; flex-direction: column; gap: 14px; }
   .gantt-row { display: grid; grid-template-columns: 160px 1fr 64px; align-items: center; gap: 12px; font-size: 13px; }
   .gantt-track { height: 10px; background: rgba(255, 255, 255, 0.08); border-radius: 999px; overflow: hidden; }
-  .gantt-bar { height: 100%; border-radius: 999px; background: #09090B; }
+  .gantt-bar { height: 100%; border-radius: 999px; background: #111827; }
   .gantt-bar.ok { background: #15803D; }
 
   /* Band 2: Pure Black Apple Pro Workbench */
@@ -238,7 +238,7 @@
   }
   .stack-btn:hover { border-color: #55555A; }
   .stack-btn.active {
-    background: rgba(0, 113, 227, 0.16);
+    background: #111827;
     border-color: var(--vv-accent-dark);
     color: #FFFFFF;
   }
@@ -432,6 +432,56 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://voidvera.com/assets/og/home.png">
+<style id="vv-taste-v3">
+  :root {
+    --vv-bg: #FAFAFA;
+    --vv-surface: #FFFFFF;
+    --vv-surface-alt: #F4F4F5;
+    --vv-text: #111827;
+    --vv-text-sec: #4B5563;
+    --vv-text-muted: #6B7280;
+    --vv-border: #E5E7EB;
+    --vv-border-strong: #D1D5DB;
+    --vv-accent: #111827;
+    --vv-accent-hover: #1F2937;
+    --vv-action: #2563EB;
+    --vv-action-hover: #1D4ED8;
+    --vv-success: #15803D;
+    --vv-warn: #B45309;
+    --vv-error: #B91C1C;
+    --font-display: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --font-sans: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    --r-card: 12px;
+    --r-pill: 8px;
+    --r-input: 8px;
+  }
+  body { background: #FAFAFA !important; color: #111827 !important; font-family: var(--font-sans); }
+  .gnav { background: #FFFFFF !important; backdrop-filter: none !important; -webkit-backdrop-filter: none !important; border-bottom: 1px solid #E5E7EB !important; }
+  .hero-band, .dir-band { background: #FAFAFA !important; }
+  .pro-band { background: #FFFFFF !important; color: #111827 !important; border-top: 1px solid #E5E7EB; border-bottom: 1px solid #E5E7EB; }
+  .pro-head h2, .res-big { color: #111827 !important; }
+  .pro-head p, .pro-label, .res-sub, .stack-cnt, .res-table th, .res-table td.r { color: #4B5563 !important; }
+  .pro-panel { background: #FAFAFA !important; border: 1px solid #E5E7EB !important; }
+  .stack-btn { background: #FFFFFF !important; color: #111827 !important; border: 1px solid #E5E7EB !important; }
+  .stack-btn:hover { border-color: #D1D5DB !important; background: #F4F4F5 !important; }
+  .stack-btn.active { background: #111827 !important; color: #FFFFFF !important; border-color: #111827 !important; }
+  .stack-btn.active .stack-cnt { color: #E5E7EB !important; }
+  .res-table th { border-bottom: 1px solid #E5E7EB !important; }
+  .res-table td { color: #111827 !important; border-bottom: 1px solid #E5E7EB !important; }
+  .st-ok { background: #DCFCE7 !important; color: #15803D !important; }
+  .st-q { background: #F4F4F5 !important; color: #4B5563 !important; border: 1px solid #E5E7EB; }
+  .pill-primary { background: #111827 !important; color: #FFFFFF !important; border-color: #111827 !important; }
+  .pill-primary:hover { background: #1F2937 !important; border-color: #1F2937 !important; }
+  .pill-dark { background: #2563EB !important; color: #FFFFFF !important; border: 1px solid #2563EB !important; }
+  .pill-dark:hover { background: #1D4ED8 !important; border-color: #1D4ED8 !important; }
+  .pill-secondary { background: #FFFFFF !important; color: #111827 !important; border-color: #D1D5DB !important; }
+  .pill-secondary:hover { background: #F4F4F5 !important; border-color: #111827 !important; }
+  .copy-msg { color: #15803D !important; }
+  .card, .v-card, .p-card { background: #FFFFFF !important; border: 1px solid #E5E7EB !important; box-shadow: none !important; }
+  td, th, .num, .mono, .res-big, .v-price, .stack-cnt, .kpi-v { font-variant-numeric: tabular-nums; }
+  .pill, button, input, select, .nav-links a, .stack-btn, .f-chip { min-height: 48px; }
+</style>
 </head>
 <body>
 <header class="gnav">
