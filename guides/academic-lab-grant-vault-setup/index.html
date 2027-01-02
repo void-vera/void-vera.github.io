@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Academic Lab Grant &amp; Zotero Vault Setup Guide | Obsidian Bases | Void Vera</title>
+<meta name="description" content="Step-by-step setup guide for PhD researchers and university labs running Zotero Better BibTeX literature reviews and grant milestone tracking inside local Obsidian Bases vaults.">
+<link rel="canonical" href="https://voidvera.com/guides/academic-lab-grant-vault-setup/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Void Vera">
+<meta property="og:title" content="Academic Lab Grant &amp; Zotero Vault Setup Guide | Obsidian Bases | Void Vera">
+<meta property="og:description" content="Step-by-step setup guide for PhD researchers and university labs running Zotero Better BibTeX literature reviews and grant milestone tracking inside local Obsidian Bases vaults.">
+<meta property="og:url" content="https://voidvera.com/guides/academic-lab-grant-vault-setup/">
+<meta property="og:image" content="https://voidvera.com/assets/og/academic-doi-enricher.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Academic Lab Grant &amp; Zotero Vault Setup Guide | Obsidian Bases | Void Vera">
+<meta name="twitter:description" content="Step-by-step setup guide for PhD researchers and university labs running Zotero Better BibTeX literature reviews and grant milestone tracking inside local Obsidian Bases vaults.">
+<meta name="twitter:image" content="https://voidvera.com/assets/og/academic-doi-enricher.png">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23111827'/%3E%3Cpath d='M7.5 9h4.3l4.2 11.2L20.2 9h4.3l-6.8 15h-3.4L7.5 9z' fill='%23FFFFFF'/%3E%3C/svg%3E">
+<link rel="alternate" type="application/atom+xml" title="Void Vera Atom Feed" href="https://voidvera.com/feed.xml">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PN06YXVC2F"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-PN06YXVC2F");</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "HowTo", "name": "How to Set Up an Academic Lab Zotero and Grant Milestone Vault in Obsidian Bases", "description": "Configure Better BibTeX exports, CSL-YAML literature notes, grant deliverable frontmatter, and native .base views for university research labs.", "totalTime": "PT20M", "step": [{"@type": "HowToStep", "position": 1, "name": "Configure Zotero Better BibTeX auto-export", "text": "Pin deterministic citekeys in Zotero Better BibTeX and export references.bib into your local vault 00-BibTeX folder."}, {"@type": "HowToStep", "position": 2, "name": "Convert BibTeX entries into typed CSL-YAML notes", "text": "Run the offline Zotero BibTeX to Bases converter at https://voidvera.com/tools/zotero-bibtex-to-bases/ to create one Markdown note per citekey with DOI, venue, year, and status properties."}, {"@type": "HowToStep", "position": 3, "name": "Add grant milestone and deliverable frontmatter", "text": "Create typed milestone notes with grant_id, pi_owner, due_date, budget_usd, and deliverable_status YAML fields so native .base views track deadlines without Dataview scripts."}, {"@type": "HowToStep", "position": 4, "name": "Distribute SHA-256 verified vaults across the lab", "text": "Verify archive checksums and deploy offline vaults to up to 15 researchers ($249) or 50 department seats ($490) using a Net-30 PO invoice."}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does an Obsidian Bases academic lab vault upload IRB or unpublished grant data to the cloud?", "acceptedAnswer": {"@type": "Answer", "text": "No. Obsidian Bases and Void Vera Starter Vaults run 100% locally on disk using plain Markdown, YAML, and .bib files with zero cloud telemetry or external API calls."}}, {"@type": "Question", "name": "How do university procurement offices pay for Void Vera lab licenses?", "acceptedAnswer": {"@type": "Answer", "text": "Generate a self-serve Net-30 PDF invoice at https://voidvera.com/academic-lab/invoice/ ($249 for 15 seats or $490 for 50 department seats, one-time) and attach the print-ready vendor onboarding packet from https://voidvera.com/academic-lab/po-packet/."}}, {"@type": "Question", "name": "Can researchers still compile manuscripts with LaTeX and Pandoc?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Because literature notes share exact Better BibTeX citekeys with references.bib, Pandoc, Quarto, and LaTeX builds compile citations directly without manual conversion."}}]}]}</script>
+<style>
+  :root {
+    --vv-bg: #FAFAFA;
+    --vv-surface: #FFFFFF;
+    --vv-text: #111827;
+    --vv-text-sec: #4B5563;
+    --vv-text-muted: #6B7280;
+    --vv-border: #E5E7EB;
+    --vv-fill-dark: #111827;
+    --vv-fill-blue: #2563EB;
+    --font-sans: "Geist", Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    --r-card: 12px;
+    --r-btn: 8px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; overflow-x: hidden; }
+  body {
+    margin: 0;
+    background: var(--vv-bg);
+    color: var(--vv-text);
+    font-family: var(--font-sans);
+    font-size: 15px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  h1, h2, h3, .brand { font-family: var(--font-sans); color: var(--vv-text); }
+  .mono, .num, .kpi-v, td, th, pre, code { font-variant-numeric: tabular-nums; }
+  .mono, pre, code { font-family: var(--font-mono); }
+  a { color: inherit; }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--vv-fill-blue); outline-offset: 2px; }
+
+  .gnav {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: var(--vv-surface);
+    border-bottom: 1px solid var(--vv-border);
+  }
+  .gnav-in {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 24px;
+    min-height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    letter-spacing: -0.02em;
+    min-height: 48px;
+    color: var(--vv-text);
+    flex-shrink: 0;
+  }
+  .brand-mark { width: 24px; height: 24px; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .nav-links { display: flex; align-items: center; gap: 4px; }
+  .nav-links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 48px;
+    padding: 0 12px;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--vv-text-sec);
+    text-decoration: none;
+    border-radius: var(--r-btn);
+  }
+  .nav-links a:hover { color: var(--vv-text); }
+  .nav-links a.cur { color: var(--vv-text); font-weight: 600; border: 1px solid var(--vv-border); }
+  .nav-links a.nav-cta {
+    margin-left: 8px;
+    min-height: 48px;
+    padding: 0 16px;
+    background: var(--vv-fill-dark);
+    color: #FFFFFF;
+    font-weight: 600;
+    border-radius: var(--r-btn);
+  }
+
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 48px 24px 96px; }
+  .crumb {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    color: var(--vv-text-muted);
+    margin-bottom: 20px;
+  }
+  .crumb a { text-decoration: none; color: var(--vv-text-sec); border-bottom: 1px solid var(--vv-border); }
+  .crumb a:hover { color: var(--vv-text); border-color: var(--vv-text); }
+
+  h1 {
+    margin: 0 0 14px;
+    font-size: clamp(30px, 4.2vw, 44px);
+    font-weight: 700;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+  }
+  h2 {
+    margin: 48px 0 14px;
+    font-size: clamp(22px, 2.6vw, 28px);
+    font-weight: 600;
+    line-height: 1.18;
+    letter-spacing: -0.025em;
+  }
+  h3 {
+    margin: 0 0 8px;
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+  }
+  .lead {
+    margin: 0 0 28px;
+    max-width: 68ch;
+    font-size: 16px;
+    color: var(--vv-text-sec);
+  }
+
+  .kpis {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    background: var(--vv-surface);
+    border: 1px solid var(--vv-border);
+    border-radius: var(--r-card);
+    margin-bottom: 28px;
+  }
+  .kpi {
+    padding: 18px 20px;
+    border-right: 1px solid var(--vv-border);
+  }
+  .kpi:last-child { border-right: none; }
+  .kpi-k {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--vv-text-muted);
+    margin-bottom: 6px;
+  }
+  .kpi-v {
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: var(--vv-text);
+  }
+
+  .cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 20px 0 36px;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 0 18px;
+    font-family: var(--font-sans);
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: var(--r-btn);
+    text-decoration: none;
+    cursor: pointer;
+    border: 1px solid transparent;
+    white-space: nowrap;
+  }
+  .btn-dark {
+    background: var(--vv-fill-dark);
+    color: #FFFFFF;
+    border-color: var(--vv-fill-dark);
+  }
+  .btn-blue {
+    background: var(--vv-fill-blue);
+    color: #FFFFFF;
+    border-color: var(--vv-fill-blue);
+  }
+  .btn-outline {
+    background: var(--vv-surface);
+    color: var(--vv-text);
+    border-color: var(--vv-border);
+  }
+  .btn-outline:hover { border-color: var(--vv-fill-dark); }
+
+  .table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid var(--vv-border);
+    border-radius: var(--r-card);
+    background: var(--vv-surface);
+  }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; background: var(--vv-surface); }
+  th {
+    text-align: left;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--vv-text-muted);
+    background: var(--vv-bg);
+    padding: 12px 14px;
+    border-bottom: 1px solid var(--vv-border);
+    white-space: nowrap;
+  }
+  td {
+    padding: 14px;
+    border-bottom: 1px solid var(--vv-border);
+    vertical-align: top;
+  }
+  tr:last-child td { border-bottom: none; }
+
+  .grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 12px;
+  }
+  .card {
+    background: var(--vv-surface);
+    border: 1px solid var(--vv-border);
+    border-radius: var(--r-card);
+    padding: 24px;
+    min-width: 0;
+  }
+  .card p {
+    margin: 0 0 12px;
+    font-size: 14px;
+    color: var(--vv-text-sec);
+  }
+  .card p:last-child { margin-bottom: 0; }
+  .step-num {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--vv-fill-blue);
+    margin-bottom: 6px;
+  }
+  pre {
+    margin: 12px 0 0;
+    padding: 14px;
+    background: var(--vv-bg);
+    border: 1px solid var(--vv-border);
+    border-radius: var(--r-btn);
+    font-size: 12.5px;
+    line-height: 1.55;
+    overflow-x: auto;
+    color: var(--vv-text);
+  }
+
+  .cta-box {
+    margin-top: 48px;
+    background: var(--vv-surface);
+    border: 1px solid var(--vv-border);
+    border-radius: var(--r-card);
+    padding: 28px;
+  }
+  .cta-box p {
+    margin: 0 0 18px;
+    max-width: 66ch;
+    color: var(--vv-text-sec);
+  }
+
+  footer {
+    background: var(--vv-surface);
+    border-top: 1px solid var(--vv-border);
+    padding: 36px 24px;
+    font-size: 13px;
+    color: var(--vv-text-muted);
+  }
+  .foot-in {
+    max-width: 1120px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 14px;
+  }
+  footer a { color: var(--vv-text-sec); text-decoration: none; }
+  footer a:hover { color: var(--vv-text); text-decoration: underline; }
+  .foot-cta { font-weight: 600; color: var(--vv-text); text-decoration: underline; text-underline-offset: 3px; }
+
+  .sticky-bar {
+    display: none;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 50;
+    min-height: 64px;
+    padding: 8px 16px;
+    background: var(--vv-surface);
+    color: var(--vv-text);
+    border-top: 1px solid var(--vv-border);
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .sticky-bar.show { display: flex; }
+  .sticky-bar-txt { font-size: 14px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+  @media (max-width: 900px) {
+    .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .kpi:nth-child(2) { border-right: none; }
+    .kpi:nth-child(1), .kpi:nth-child(2) { border-bottom: 1px solid var(--vv-border); }
+    .grid-2 { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 767px) {
+    body { padding-bottom: 72px; }
+    .btn { width: 100%; }
+  }
+  @media (max-width: 640px) {
+    .gnav-in { padding: 0 14px; min-height: 56px; }
+    .nav-links a { padding: 0 8px; font-size: 13px; }
+    .nav-links a.nav-cta { padding: 0 12px; font-size: 13px; margin-left: 4px; }
+    .nav-links .hide-sm { display: none; }
+    .wrap { padding: 28px 16px 64px; }
+    .card, .cta-box { padding: 20px; }
+    .kpi { padding: 14px; }
+    .kpi-v { font-size: 19px; }
+  }
+</style>
+</head>
+<body>
+<header class="gnav">
+  <div class="gnav-in">
+    <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="32" height="32" rx="6" fill="#111827"/><path d="M7.5 9h4.3l4.2 11.2L20.2 9h4.3l-6.8 15h-3.4L7.5 9z" fill="#FFFFFF"/></svg></span><span>Void Vera</span></a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="/#directory">Plugins</a>
+      <a href="/tools/">Tools</a>
+      <a href="/academic-lab/">Academic Lab</a>
+      <a href="/guides/" class="cur">Guides</a>
+      <a class="hide-sm" href="/compare/">Compare</a>
+      <a class="nav-cta" href="/starter-vaults/" data-cta="header_get_vaults">Get Vaults</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="crumb"><a href="/">Home</a> / <a href="/guides/">Guides</a> / Academic Lab Grant &amp; Zotero Vault Setup</div>
+  <h1>Academic Lab Grant &amp; Zotero Vault Setup Guide</h1>
+  <p class="lead">Configure an offline Obsidian Bases research vault that pairs Zotero Better BibTeX literature notes with NIH, NSF, and ERC grant milestone tracking, zero cloud telemetry, and deterministic Git history.</p>
+
+  <div class="kpis" role="region" aria-label="Academic lab deployment figures">
+    <div class="kpi">
+      <div class="kpi-k">Setup Time</div>
+      <div class="kpi-v">20 Minutes</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-k">BibTeX Converter</div>
+      <div class="kpi-v">$0 Offline</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-k">University Lab</div>
+      <div class="kpi-v">$249 / 15 Seats</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-k">Department PO</div>
+      <div class="kpi-v">$490 / 50 Seats</div>
+    </div>
+  </div>
+
+  <div class="cta-row">
+    <a class="btn btn-blue" href="/tools/zotero-bibtex-to-bases/" data-cta="guide_grant_hero_bibtex_tool">Convert Zotero BibTeX ($0)</a>
+    <a class="btn btn-dark" href="/academic-lab/invoice/" data-cta="guide_grant_hero_invoice">Generate $249 / $490 Net-30 Invoice</a>
+    <a class="btn btn-outline" href="/academic-lab/workflows/" data-cta="guide_grant_hero_workflows">Inspect Lab Workflows &amp; 3-Year ROI</a>
+    <a class="btn btn-outline" href="/academic-lab/po-packet/" data-cta="guide_grant_hero_po_packet">Print Net-30 PO &amp; Vendor Packet</a>
+  </div>
+
+  <h2>Canonical Lab Vault Directory and Schema Matrix</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Vault Folder</th>
+          <th>Note Type</th>
+          <th>Required YAML Properties</th>
+          <th>Paired Native .base View</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="mono">00-BibTeX/</td>
+          <td>Synced Zotero Export</td>
+          <td class="mono">references.bib (auto-updated by Better BibTeX)</td>
+          <td>Source of truth for Pandoc, Quarto, and LaTeX builds</td>
+        </tr>
+        <tr>
+          <td class="mono">01-Literature/</td>
+          <td>Paper Note (1 per citekey)</td>
+          <td class="mono">type, citekey, doi, authors, venue, year, status</td>
+          <td class="mono">Literature-Matrix.base</td>
+        </tr>
+        <tr>
+          <td class="mono">02-Grants/</td>
+          <td>Grant Milestone &amp; Deliverable</td>
+          <td class="mono">type, grant_id, pi_owner, aim, due_date, budget_usd, status</td>
+          <td class="mono">Grant-Milestones.base</td>
+        </tr>
+        <tr>
+          <td class="mono">03-Experiments/</td>
+          <td>Lab Protocol &amp; Run Log</td>
+          <td class="mono">type, grant_id, protocol_v, researcher, run_date, verified</td>
+          <td class="mono">Experiment-Ledger.base</td>
+        </tr>
+        <tr>
+          <td class="mono">04-Manuscripts/</td>
+          <td>Draft &amp; Submission Tracker</td>
+          <td class="mono">type, target_journal, lead_author, deadline, word_count</td>
+          <td class="mono">Submission-Pipeline.base</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>4-Step Zotero BibTeX and Grant Milestone Setup</h2>
+  <div class="grid-2">
+    <div class="card">
+      <div class="step-num">STEP 01</div>
+      <h3>Pin Better BibTeX Citekeys</h3>
+      <p>Install Better BibTeX in Zotero, lock citekey format to auth.lower + year + shorttitle(1,1), and enable automatic Keep Updated export to 00-BibTeX/references.bib inside your vault.</p>
+      <pre><code>citekey_format: auth.lower + year + shorttitle(1,1)
+export_path: 00-BibTeX/references.bib
+keep_updated: true</code></pre>
+    </div>
+    <div class="card">
+      <div class="step-num">STEP 02</div>
+      <h3>Generate Typed CSL-YAML Literature Notes</h3>
+      <p>Paste single entries into the offline Zotero BibTeX to Bases converter or batch-import full .bib libraries to create clean literature notes with zero cloud uploads.</p>
+      <pre><code>---
+type: paper
+citekey: vaswani2017attention
+doi: 10.48550/arXiv.1706.03762
+venue: NeurIPS
+year: 2017
+status: synthesized
+---</code></pre>
+    </div>
+    <div class="card">
+      <div class="step-num">STEP 03</div>
+      <h3>Wire Grant Milestone .base Views</h3>
+      <p>Store each NSF, NIH, or ERC deliverable as a plain Markdown note under 02-Grants/ and filter upcoming deadlines natively inside Grant-Milestones.base without Dataview scripts.</p>
+      <pre><code>filters:
+  and:
+    - file.inFolder("02-Grants")
+    - status != "submitted"
+views:
+  - type: table
+    name: Active Grant Milestones
+    order: [file.name, grant_id, pi_owner, due_date, budget_usd, status]</code></pre>
+    </div>
+    <div class="card">
+      <div class="step-num">STEP 04</div>
+      <h3>Roll Out Offline Across the Lab</h3>
+      <p>Verify archive SHA-256 digests locally, commit starter templates to your institutional Git server, and onboard new graduate students in under 5 minutes with zero per-seat SaaS renewals.</p>
+      <pre><code>shasum -a 256 void-vera-academic-research-vault-v1.0.0.zip
+git init &amp;&amp; git add 01-Literature 02-Grants *.base</code></pre>
+    </div>
+  </div>
+
+  <section class="cta-box" aria-label="Academic tools and procurement actions">
+    <h2>Launch Your Lab Vault Without Recurring SaaS Fees</h2>
+    <p>Test your own Zotero BibTeX entries in the zero-upload browser converter, review 3-year lab ROI math, print the institutional PO and IT security packet, or generate a self-serve Net-30 PDF invoice for $249 (15 seats) or $490 (50 seats).</p>
+    <div class="cta-row" style="margin:0">
+      <a class="btn btn-blue" href="/tools/zotero-bibtex-to-bases/" data-cta="guide_grant_footer_bibtex_tool">Open Zotero BibTeX Converter ($0)</a>
+      <a class="btn btn-dark" href="/academic-lab/invoice/" data-cta="guide_grant_footer_invoice">Generate $249 / $490 Net-30 Invoice</a>
+      <a class="btn btn-outline" href="/academic-lab/workflows/" data-cta="guide_grant_footer_workflows">Read Lab Workflows &amp; 3-Year ROI</a>
+      <a class="btn btn-outline" href="/academic-lab/po-packet/" data-cta="guide_grant_footer_po_packet">Print Net-30 PO &amp; Vendor Packet</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="foot-in">
+    <span>Void Vera Studio. Offline MIT Obsidian plugins and verified starter vaults. <a class="foot-cta" href="/starter-vaults/" data-cta="footer_get_vaults">Get 15 Starter Vaults, $79 once</a></span>
+    <span><a href="/">Home</a> · <a href="/academic-lab/workflows/">Lab Workflows</a> · <a href="/academic-lab/invoice/">Lab PO Invoice</a> · <a href="/academic-lab/po-packet/">PO Packet</a> · <a href="/tools/zotero-bibtex-to-bases/">BibTeX Converter</a> · <a href="/guides/">Guides</a> · <a href="/llms.txt">llms.txt</a></span>
+  </div>
+</footer>
+
+<div class="sticky-bar" id="vvStickyBar" role="region" aria-label="Quick offer">
+  <span class="sticky-bar-txt">Lab PO $249 / $490 Net-30</span>
+  <a class="btn btn-dark" href="/academic-lab/invoice/" data-cta="sticky_lab_invoice">Lab Invoice</a>
+</div>
+
+<script>
+document.addEventListener("click", function (e) {
+  var el = e.target.closest("[data-cta]");
+  if (!el) return;
+  var id = el.getAttribute("data-cta");
+  try { sessionStorage.setItem("vv_last_cta", id); } catch (_) {}
+  if (typeof gtag === "function") {
+    gtag("event", "cta_click", { cta_id: id, page_path: location.pathname });
+  }
+});
+(function () {
+  var bar = document.getElementById("vvStickyBar");
+  if (!bar) return;
+  function upd() {
+    if (window.innerWidth < 768 && window.scrollY > 360) bar.classList.add("show");
+    else bar.classList.remove("show");
+  }
+  window.addEventListener("scroll", upd, { passive: true });
+  window.addEventListener("resize", upd, { passive: true });
+  upd();
+})();
+</script>
+<script defer src="/assets/js/vv-utm-telemetry-module.js"></script>
+<script defer src="/assets/js/vv-email-capture-module.js"></script>
+</body>
+</html>
