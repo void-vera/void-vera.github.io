@@ -30,6 +30,8 @@
 
 - [Obsidian Bases vs Dataview vs Notion Comparison](https://voidvera.com/compare/): Technical comparison across Bases, Dataview, Notion, Zotero, Readwise, and Academic Lab PO procurement.
 - [Obsidian Bases vs Notion Databases Comparison](https://voidvera.com/compare/obsidian-bases-vs-notion/): Side-by-side local-first comparison of Obsidian Bases and Notion Databases with offline CSV migration and lab PO pricing.
+- [Obsidian Bases vs Dataview Comparison](https://voidvera.com/compare/obsidian-bases-vs-dataview/): Query-speed, syntax, and mobile cold-start comparison of native Obsidian Bases and Dataview DQL with offline converter and BRAT migrator plugin.
+- [Zotero to Obsidian Bases Academic Research Workflow](https://voidvera.com/compare/zotero-to-obsidian-bases/): BibTeX-to-Bases research workflow comparing Zotero, Better BibTeX, CSL-YAML notes, and Net-30 university lab PO licensing.
 
 ## Open-Source Distribution & Direct Package Mirrors
 

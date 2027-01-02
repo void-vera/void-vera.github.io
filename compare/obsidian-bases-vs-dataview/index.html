@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Obsidian Bases vs Dataview | Query Speed and Syntax Comparison | Void Vera</title>
+<meta name="description" content="Factual query-speed, syntax, and mobile cold-start comparison of native Obsidian Bases vs Dataview DQL, with a free offline converter, BRAT migrator plugin, and Starter Vaults.">
+<link rel="canonical" href="https://voidvera.com/compare/obsidian-bases-vs-dataview/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Void Vera">
+<meta property="og:title" content="Obsidian Bases vs Dataview | Query Speed and Syntax Comparison | Void Vera">
+<meta property="og:description" content="Factual query-speed, syntax, and mobile cold-start comparison of native Obsidian Bases vs Dataview DQL, with a free offline converter, BRAT migrator plugin, and Starter Vaults.">
+<meta property="og:url" content="https://voidvera.com/compare/obsidian-bases-vs-dataview/">
+<meta property="og:image" content="https://voidvera.com/assets/og/compare.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Obsidian Bases vs Dataview | Query Speed and Syntax Comparison | Void Vera">
+<meta name="twitter:description" content="Factual query-speed, syntax, and mobile cold-start comparison of native Obsidian Bases vs Dataview DQL, with a free offline converter, BRAT migrator plugin, and Starter Vaults.">
+<meta name="twitter:image" content="https://voidvera.com/assets/og/compare.png">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23111827'/%3E%3Cpath d='M7.5 9h4.3l4.2 11.2L20.2 9h4.3l-6.8 15h-3.4L7.5 9z' fill='%23FFFFFF'/%3E%3C/svg%3E">
+<link rel="alternate" type="application/atom+xml" title="Void Vera Atom Feed" href="https://voidvera.com/feed.xml">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PN06YXVC2F"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-PN06YXVC2F");</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I convert Obsidian Dataview TABLE and LIST queries to Obsidian Bases?", "acceptedAnswer": {"@type": "Answer", "text": "Paste your Dataview DQL block into the free offline converter at https://voidvera.com/tools/dataview-to-bases/ to generate a native .base YAML file locally, or install the MIT Bases Dataview Migrator plugin via BRAT at https://voidvera.com/brat/."}}, {"@type": "Question", "name": "Why is native Obsidian Bases faster on mobile than Dataview?", "acceptedAnswer": {"@type": "Answer", "text": "Obsidian Bases runs inside Obsidian core over the native metadata cache without loading a third-party JavaScript parser or scanning note bodies for inline fields on startup."}}, {"@type": "Question", "name": "Can I convert inline Dataview key:: value fields into YAML frontmatter?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Both the Bases Dataview Migrator BRAT plugin and Void Vera offline browser tools rewrite inline key:: value fields into typed YAML frontmatter properties compatible with Obsidian Bases."}}]}</script>
+<style>
+  :root {
+    --vv-bg: #FAFAFA;
+    --vv-surface: #FFFFFF;
+    --vv-text: #111827;
+    --vv-text-sec: #4B5563;
+    --vv-text-muted: #6B7280;
+    --vv-border: #E5E7EB;
+    --vv-fill-dark: #111827;
+    --vv-fill-blue: #2563EB;
+    --font-sans: "Geist", Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    --r-card: 12px;
+    --r-btn: 8px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; overflow-x: hidden; }
+  body {
+    margin: 0;
+    background: var(--vv-bg);
+    color: var(--vv-text);
+    font-family: var(--font-sans);
+    font-size: 15px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  h1, h2, h3, .brand { font-family: var(--font-sans); color: var(--vv-text); }
+  .mono, .num, .kpi-v, td, th { font-variant-numeric: tabular-nums; }
+  .mono { font-family: var(--font-mono); }
+  a { color: inherit; }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--vv-fill-blue); outline-offset: 2px; }
+
+  .gnav {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: var(--vv-surface);
+    border-bottom: 1px solid var(--vv-border);
+  }
+  .gnav-in {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 24px;
+    min-height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    letter-spacing: -0.02em;
+    min-height: 48px;
+    color: var(--vv-text);
+    flex-shrink: 0;
+  }
+  .brand-mark { width: 24px; height: 24px; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .nav-links { display: flex; align-items: center; gap: 4px; }
+  .nav-links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 48px;
+    padding: 0 12px;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--vv-text-sec);
+    text-decoration: none;
+    border-radius: var(--r-btn);
+  }
+  .nav-links a:hover { color: var(--vv-text); }
+  .nav-links a.cur { color: var(--vv-text); font-weight: 600; border: 1px solid var(--vv-border); }
+  .nav-links a.nav-cta {
+    margin-left: 8px;
+    min-height: 48px;
+    padding: 0 16px;
+    background: var(--vv-fill-dark);
+    color: #FFFFFF;
+    font-weight: 600;
+    border-radius: var(--r-btn);
+  }
+
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 48px 24px 96px; }
+  .crumb {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    color: var(--vv-text-muted);
+    margin-bottom: 20px;
+  }
+  .crumb a { text-decoration: none; color: var(--vv-text-sec); border-bottom: 1px solid var(--vv-border); }
+  .crumb a:hover { color: var(--vv-text); border-color: var(--vv-text); }
+
+  h1 {
+    margin: 0 0 14px;
+    font-size: clamp(30px, 4.2vw, 44px);
+    font-weight: 700;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+  }
+  h2 {
+    margin: 48px 0 14px;
+    font-size: clamp(22px, 2.6vw, 28px);
+    font-weight: 600;
+    line-height: 1.18;
+    letter-spacing: -0.025em;
+  }
+  h3 {
+    margin: 0 0 8px;
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+  }
+  .lead {
+    margin: 0 0 28px;
+    max-width: 68ch;
+    font-size: 16px;
+    color: var(--vv-text-sec);
+  }
+
+  .kpis {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    background: var(--vv-surface);
+    border: 1px solid var(--vv-border);
+    border-radius: var(--r-card);
+    margin-bottom: 28px;
+  }
+  .kpi {
+    padding: 18px 20px;
+    border-right: 1px solid var(--vv-border);
+  }
+  .kpi:last-child { border-right: none; }
+  .kpi-k {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--vv-text-muted);
+    margin-bottom: 6px;
+  }
+  .kpi-v {
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: var(--vv-text);
+  }
+
+  .cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 20px 0 36px;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 0 18px;
+    font-family: var(--font-sans);
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: var(--r-btn);
+    text-decoration: none;
+    cursor: pointer;
+    border: 1px solid transparent;
+    white-space: nowrap;
+  }
+  .btn-dark {
+    background: var(--vv-fill-dark);
+    color: #FFFFFF;
+    border-color: var(--vv-fill-dark);
+  }
+  .btn-blue {
+    background: var(--vv-fill-blue);
+    color: #FFFFFF;
+    border-color: var(--vv-fill-blue);
+  }
+  .btn-outline {
+    background: var(--vv-surface);
+    color: var(--vv-text);
+    border-color: var(--vv-border);
+  }
+  .btn-outline:hover { border-color: var(--vv-fill-dark); }
+
+  .table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid var(--vv-border);
+    border-radius: var(--r-card);
+    background: var(--vv-surface);
+  }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; background: var(--vv-surface); }
+  th {
+    text-align: left;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--vv-text-muted);
+    background: var(--vv-bg);
+    padding: 12px 14px;
+    border-bottom: 1px solid var(--vv-border);
+    white-space: nowrap;
+  }
+  td {
+    padding: 14px;
+    border-bottom: 1px solid var(--vv-border);
+    vertical-align: top;
+  }
+  tr:last-child td { border-bottom: none; }
+
+  .grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 12px;
+  }
+  .card {
+    background: var(--vv-surface);
+    border: 1px solid var(--vv-border);
+    border-radius: var(--r-card);
+    padding: 24px;
+    min-width: 0;
+  }
+  .card p {
+    margin: 0 0 12px;
+    font-size: 14px;
+    color: var(--vv-text-sec);
+  }
+  .card p:last-child { margin-bottom: 0; }
+  pre {
+    margin: 0;
+    padding: 14px;
+    background: var(--vv-bg);
+    border: 1px solid var(--vv-border);
+    border-radius: var(--r-btn);
+    font-family: var(--font-mono);
+    font-size: 13px;
+    line-height: 1.5;
+    overflow-x: auto;
+    color: var(--vv-text);
+  }
+
+  .cta-box {
+    margin-top: 48px;
+    background: var(--vv-surface);
+    border: 1px solid var(--vv-border);
+    border-radius: var(--r-card);
+    padding: 28px;
+  }
+  .cta-box p {
+    margin: 0 0 18px;
+    max-width: 66ch;
+    color: var(--vv-text-sec);
+  }
+
+  footer {
+    background: var(--vv-surface);
+    border-top: 1px solid var(--vv-border);
+    padding: 36px 24px;
+    font-size: 13px;
+    color: var(--vv-text-muted);
+  }
+  .foot-in {
+    max-width: 1120px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 14px;
+  }
+  footer a { color: var(--vv-text-sec); text-decoration: none; }
+  footer a:hover { color: var(--vv-text); text-decoration: underline; }
+  .foot-cta { font-weight: 600; color: var(--vv-text); text-decoration: underline; text-underline-offset: 3px; }
+
+  .sticky-bar {
+    display: none;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 50;
+    min-height: 64px;
+    padding: 8px 16px;
+    background: var(--vv-surface);
+    color: var(--vv-text);
+    border-top: 1px solid var(--vv-border);
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .sticky-bar.show { display: flex; }
+  .sticky-bar-txt { font-size: 14px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+  @media (max-width: 900px) {
+    .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .kpi:nth-child(2) { border-right: none; }
+    .kpi:nth-child(1), .kpi:nth-child(2) { border-bottom: 1px solid var(--vv-border); }
+    .grid-2 { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 767px) {
+    body { padding-bottom: 72px; }
+    .btn { width: 100%; }
+  }
+  @media (max-width: 640px) {
+    .gnav-in { padding: 0 14px; min-height: 56px; }
+    .nav-links a { padding: 0 8px; font-size: 13px; }
+    .nav-links a.nav-cta { padding: 0 12px; font-size: 13px; margin-left: 4px; }
+    .nav-links .hide-sm { display: none; }
+    .wrap { padding: 28px 16px 64px; }
+    .card, .cta-box { padding: 20px; }
+    .kpi { padding: 14px; }
+    .kpi-v { font-size: 19px; }
+  }
+</style>
+</head>
+<body>
+<header class="gnav">
+  <div class="gnav-in">
+    <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="32" height="32" rx="6" fill="#111827"/><path d="M7.5 9h4.3l4.2 11.2L20.2 9h4.3l-6.8 15h-3.4L7.5 9z" fill="#FFFFFF"/></svg></span><span>Void Vera</span></a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="/#directory">Plugins</a>
+      <a href="/tools/">Tools</a>
+      <a href="/brat/">BRAT</a>
+      <a href="/compare/" class="cur">Compare</a>
+      <a class="hide-sm" href="/methodology/">Methodology</a>
+      <a class="nav-cta" href="/starter-vaults/" data-cta="header_get_vaults">Get Vaults</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="crumb"><a href="/">Home</a> / <a href="/compare/">Compare</a> / Obsidian Bases vs Dataview</div>
+  <h1>Obsidian Bases vs Dataview</h1>
+  <p class="lead">A factual comparison of query speed, syntax, inline editing, and mobile startup overhead between native Obsidian Bases and the community Dataview plugin.</p>
+
+  <div class="kpis" role="region" aria-label="Migration metrics">
+    <div class="kpi">
+      <div class="kpi-k">DQL Converter</div>
+      <div class="kpi-v">$0 Offline</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-k">BRAT Migrator</div>
+      <div class="kpi-v">MIT v1.0.1</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-k">All 15 Vaults</div>
+      <div class="kpi-v">$79 Once</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-k">Lab PO License</div>
+      <div class="kpi-v">$249 / $490</div>
+    </div>
+  </div>
+
+  <div class="cta-row">
+    <a class="btn btn-blue" href="/tools/dataview-to-bases/" data-cta="cmp_dv_hero_converter">Convert Dataview to Bases ($0)</a>
+    <a class="btn btn-outline" href="/brat/" data-cta="cmp_dv_hero_brat">Install BRAT Migrator Plugin</a>
+    <a class="btn btn-dark" href="/starter-vaults/" data-cta="cmp_dv_hero_starter_vaults_79">Get All 15 Starter Vaults ($79 once)</a>
+    <a class="btn btn-outline" href="/academic-lab/invoice/" data-cta="cmp_dv_hero_academic_invoice">Request $249 / $490 Lab PO Invoice</a>
+  </div>
+
+  <h2>Query Speed and Syntax Comparison</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Dimension</th>
+          <th>Obsidian Bases (Native Core)</th>
+          <th>Dataview Plugin (DQL / JS)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Execution Engine</td>
+          <td>Runs inside Obsidian core over the built-in metadata cache with zero community plugin boot cost.</td>
+          <td>Third-party JavaScript plugin that builds and maintains its own secondary index on startup.</td>
+        </tr>
+        <tr>
+          <td>Mobile Cold-Start Overhead</td>
+          <td>Minimal startup impact on iOS and Android because views read core YAML property indexes directly.</td>
+          <td>Adds plugin parse and full-vault body scan overhead on large mobile vaults.</td>
+        </tr>
+        <tr>
+          <td>Query and View Syntax</td>
+          <td>Declarative .base YAML definitions plus visual filter, sort, and column controls.</td>
+          <td>SQL-like DQL code blocks (TABLE, LIST, TASK) or custom DataviewJS scripts.</td>
+        </tr>
+        <tr>
+          <td>Inline Cell Editing</td>
+          <td>Edit YAML properties directly inside table cells without opening each source note.</td>
+          <td>Read-only rendered query output; editing requires opening the target note or adding extra plugins.</td>
+        </tr>
+        <tr>
+          <td>Property Storage Format</td>
+          <td>Standard typed YAML frontmatter properties compatible with core Properties UI and external parsers.</td>
+          <td>Supports YAML frontmatter plus non-standard inline key:: value fields inside Markdown body text.</td>
+        </tr>
+        <tr>
+          <td>Scripting Flexibility</td>
+          <td>Structured formulas and filters designed for deterministic table and card views.</td>
+          <td>Arbitrary JavaScript DOM rendering via DataviewJS for custom aggregations and imperative logic.</td>
+        </tr>
+        <tr>
+          <td>Long-Term Stability</td>
+          <td>Maintained directly by Obsidian core; zero risk of community plugin API breakage.</td>
+          <td>Depends on community plugin maintenance across Obsidian core updates.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Side-by-Side Syntax Example</h2>
+  <div class="grid-2">
+    <div class="card">
+      <h3>Dataview DQL Block</h3>
+      <p>Requires parsing a fenced code block inside a Markdown note and renders read-only rows.</p>
+      <pre><code>```dataview
+TABLE status, due, owner
+FROM "Projects"
+WHERE status != "done"
+SORT due ASC
+```</code></pre>
+    </div>
+    <div class="card">
+      <h3>Native Obsidian .base YAML</h3>
+      <p>Stored as a standalone .base file with live editable cells and visual filter toggles.</p>
+      <pre><code>filters:
+  and:
+    - file.inFolder("Projects")
+    - status != "done"
+views:
+  - type: table
+    name: Active Projects
+    order:
+      - file.name
+      - status
+      - due
+      - owner</code></pre>
+    </div>
+  </div>
+
+  <section class="cta-box" aria-label="Dataview migration tools and Starter Vaults">
+    <h2>Migrate Your Vault Without Rewriting Queries by Hand</h2>
+    <p>Translate existing DQL queries in your browser with zero uploads, install the MIT Bases Dataview Migrator plugin through BRAT, download all 15 pre-wired Starter Vaults ($79 once), or generate a university Net-30 PO invoice ($249 for 15 seats or $490 for 50 seats).</p>
+    <div class="cta-row" style="margin:0">
+      <a class="btn btn-blue" href="/tools/dataview-to-bases/" data-cta="cmp_dv_footer_converter">Open Dataview to Bases Converter ($0)</a>
+      <a class="btn btn-outline" href="/brat/" data-cta="cmp_dv_footer_brat">Install via BRAT (1-Click Copy)</a>
+      <a class="btn btn-dark" href="/starter-vaults/" data-cta="cmp_dv_footer_starter_vaults_79">Browse All 15 Starter Vaults ($79 once)</a>
+      <a class="btn btn-outline" href="/academic-lab/invoice/" data-cta="cmp_dv_footer_academic_invoice">Generate $249 / $490 Lab PO Invoice</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="foot-in">
+    <span>Void Vera Studio. Offline MIT Obsidian plugins and verified starter vaults. <a class="foot-cta" href="/starter-vaults/" data-cta="footer_get_vaults">Get 15 Starter Vaults, $79 once</a></span>
+    <span><a href="/">Home</a> · <a href="/starter-vaults/">Vaults</a> · <a href="/academic-lab/invoice/">Lab PO Invoice</a> · <a href="/tools/dataview-to-bases/">Dataview Converter</a> · <a href="/brat/">BRAT</a> · <a href="/compare/">Compare</a> · <a href="/llms.txt">llms.txt</a></span>
+  </div>
+</footer>
+
+<div class="sticky-bar" id="vvStickyBar" role="region" aria-label="Quick offer">
+  <span class="sticky-bar-txt">15 Starter Vaults, $79 once</span>
+  <a class="btn btn-dark" href="/starter-vaults/" data-cta="sticky_get_vaults">Get Vaults</a>
+</div>
+
+<script>
+document.addEventListener("click", function (e) {
+  var el = e.target.closest("[data-cta]");
+  if (!el) return;
+  var id = el.getAttribute("data-cta");
+  try { sessionStorage.setItem("vv_last_cta", id); } catch (_) {}
+  if (typeof gtag === "function") {
+    gtag("event", "cta_click", { cta_id: id, page_path: location.pathname });
+  }
+});
+(function () {
+  var bar = document.getElementById("vvStickyBar");
+  if (!bar) return;
+  function upd() {
+    if (window.innerWidth < 768 && window.scrollY > 360) bar.classList.add("show");
+    else bar.classList.remove("show");
+  }
+  window.addEventListener("scroll", upd, { passive: true });
+  window.addEventListener("resize", upd, { passive: true });
+  upd();
+})();
+</script>
+<script defer src="/assets/js/vv-utm-telemetry-module.js"></script>
+<script defer src="/assets/js/vv-email-capture-module.js"></script>
+</body>
+</html>
