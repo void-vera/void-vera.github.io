@@ -52,6 +52,7 @@
 
 - [Void Vera Obsidian Bases Guides Hub](https://voidvera.com/guides/): Curated hub indexing migration checklists, Dataview formula cookbooks, academic lab grant setup guides, comparisons, offline tools, and BRAT plugins.
 - [Obsidian Bases Migration Checklist](https://voidvera.com/guides/obsidian-bases-migration-checklist/): 7-step local-first migration runbook covering Git snapshots, Dataview and Notion conversion, YAML linting, BRAT plugins, and Starter Vault rollout.
+- [YAML Frontmatter Schema Guide for Obsidian Bases](https://voidvera.com/guides/yaml-frontmatter-schema-for-bases/): Property-type and validation reference covering ISO-8601 dates, numbers, booleans, lists, quoted wikilinks, and offline CSV conversion.
 
 ## Open-Source Distribution & Direct Package Mirrors
 
