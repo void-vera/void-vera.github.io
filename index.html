@@ -438,6 +438,7 @@
 
 
 
+
 <style id="vv-taste-v3">
   :root {
     --vv-bg: #FAFAFA;
@@ -487,6 +488,12 @@
   .card, .v-card, .p-card { background: #FFFFFF !important; border: 1px solid #E5E7EB !important; box-shadow: none !important; }
   td, th, .num, .mono, .res-big, .v-price, .stack-cnt, .kpi-v { font-variant-numeric: tabular-nums; }
   .pill, button, input, select, .nav-links a, .stack-btn, .f-chip { min-height: 48px; }
+  .vv-proof-grid { max-width: 920px; margin: 20px auto 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; text-align: left; }
+  .vv-proof-card { margin: 0; background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 12px; padding: 12px; }
+  .vv-proof-img { display: block; width: 100%; max-width: 100%; height: auto; border: 1px solid #E5E7EB; border-radius: 12px; background: #F4F4F5; }
+  .vv-proof-cap { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-top: 8px; font-size: 13px; color: #4B5563; }
+  .vv-proof-cap a { color: #2563EB; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; min-height: 48px; display: inline-flex; align-items: center; }
+  @media (max-width: 720px) { .vv-proof-grid { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -542,6 +549,18 @@
           </div>
         </div>
       </div>
+      <!-- VV_HERO_PROOF_START -->
+      <div class="vv-proof-grid" aria-label="Live Obsidian v1.16.2 Visual Demos">
+        <figure class="vv-proof-card">
+          <img class="vv-proof-img" src="/assets/demos/bases-milestone-roadmap.webp" alt="Bases Milestone Roadmap live Obsidian v1.16.2 workflow demo" width="800" height="500" loading="eager">
+          <figcaption class="vv-proof-cap"><span>Bases Milestone Roadmap (18.0 KB)</span><a href="/starter-vaults/" data-cta="home_demo_vaults">Get All 15 Starter Vaults ($79)</a></figcaption>
+        </figure>
+        <figure class="vv-proof-card">
+          <img class="vv-proof-img" src="/assets/demos/bases-dataview-migrator.webp" alt="Bases Dataview Migrator live Obsidian v1.16.2 workflow demo" width="800" height="500" loading="eager">
+          <figcaption class="vv-proof-cap"><span>Bases Dataview Migrator (1000/1000 E2E)</span><a href="/tools/dataview-to-bases/" data-cta="home_demo_converter">Try Offline Converter</a></figcaption>
+        </figure>
+      </div>
+      <!-- VV_HERO_PROOF_END -->
     </div>
   </section>
 
@@ -610,9 +629,9 @@
       <div class="band-head">
         <div>
           <h2>Companion Starter Vaults</h2>
-          <p>15 pre-wired Obsidian Bases, Canvas, and research vaults ($425 individual value, or $79 All-Access Studio Bundle).</p>
+          <p>15 pre-wired Obsidian Bases, Canvas, and research vaults ($425 individual value, or $79 All-Access Studio Bundle). 30-day refund guarantee. <a href="/academic-lab/invoice/" style="color:#2563EB;text-decoration:underline;text-underline-offset:3px" data-cta="home_vaults_invoice">Request $249 / $490 Net-30 Lab Invoice</a>.</p>
         </div>
-        <a class="pill pill-secondary" href="/starter-vaults/">View All 15 Vaults ($79 Bundle)</a>
+        <a class="pill pill-secondary" href="/starter-vaults/" data-cta="home_view_all_vaults">Get All 15 Vaults ($79 once)</a>
       </div>
 
       <div class="bento-3">
