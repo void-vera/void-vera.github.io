@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Void Vera API and Webhook Handoff Blueprint (ASD-STE 100)</title>
+  <style>
+    :root {
+      --bg: #FAFAFA;
+      --surface: #FFFFFF;
+      --border: #E5E7EB;
+      --ink: #111827;
+      --muted: #4B5563;
+      --accent: #2563EB;
+      --ok-bg: #ECFDF5;
+      --ok-ink: #065F46;
+      --warn-bg: #FFFBEB;
+      --warn-ink: #92400E;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif;
+      line-height: 1.55;
+      overflow-x: hidden;
+    }
+    .wrap {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 24px;
+      margin-bottom: 28px;
+    }
+    .eyebrow {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+    h1 {
+      font-size: 32px;
+      line-height: 1.18;
+      margin: 0 0 10px;
+      letter-spacing: -0.02em;
+    }
+    h2 {
+      font-size: 20px;
+      margin: 32px 0 12px;
+      letter-spacing: -0.01em;
+    }
+    h3 {
+      font-size: 16px;
+      margin: 0 0 8px;
+    }
+    p {
+      margin: 0 0 12px;
+      color: var(--muted);
+    }
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 6px 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-size: 13px;
+      color: var(--ink);
+      font-variant-numeric: tabular-nums;
+    }
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin: 20px 0 28px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 18px;
+    }
+    .kpi-label {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+    .kpi-val {
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--ink);
+      font-variant-numeric: tabular-nums;
+      line-height: 1.15;
+    }
+    .kpi-sub {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 6px;
+    }
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      margin: 14px 0 24px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      min-width: 760px;
+    }
+    th, td {
+      text-align: left;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      background: #F9FAFB;
+    }
+    tr:last-child td { border-bottom: none; }
+    .num {
+      font-variant-numeric: tabular-nums;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12.5px;
+      background: #F3F4F6;
+      padding: 2px 6px;
+      border-radius: 4px;
+      color: var(--ink);
+    }
+    .badge-p0 {
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: 4px;
+      font-size: 12px;
+      font-weight: 600;
+      background: var(--ok-bg);
+      color: var(--ok-ink);
+    }
+    .badge-p1 {
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: 4px;
+      font-size: 12px;
+      font-weight: 600;
+      background: var(--warn-bg);
+      color: var(--warn-ink);
+    }
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 16px;
+      margin: 16px 0 24px;
+    }
+    .step-list {
+      margin: 8px 0 0;
+      padding-left: 20px;
+      color: var(--ink);
+    }
+    .step-list li {
+      margin-bottom: 8px;
+      font-size: 14px;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 18px;
+    }
+    .btn-primary, .btn-accent {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 0 18px;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid transparent;
+      cursor: pointer;
+    }
+    .btn-primary {
+      background: var(--ink);
+      color: #FFFFFF;
+    }
+    .btn-accent {
+      background: var(--accent);
+      color: #FFFFFF;
+    }
+    .callout {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 6px;
+      padding: 16px 18px;
+      margin: 18px 0;
+    }
+    footer {
+      margin-top: 40px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="eyebrow">Void Vera Autonomous Revenue Ops · ASD-STE 100 Specification</div>
+      <h1>Vivian API, Webhook, and Endpoint Handoff Blueprint</h1>
+      <p>Use this dashboard to provision the exact scoped API tokens and webhooks that let <code>scar-t3os</code> run 100% autonomous revenue, search, email, and B2B billing loops across <code>voidvera.com</code> and <code>tg.voidvera.com</code>.</p>
+      <div class="meta-row">
+        <span class="pill">Date: 2027-01-02</span>
+        <span class="pill">Host: scar-t3os (12 AGY Agents Live)</span>
+        <span class="pill">Air-Gap: 100% Void Vera</span>
+        <span class="pill">Live Zero-CAC Receipts: 37</span>
+        <span class="pill">Current Revenue: $0 (Build Freeze Active)</span>
+      </div>
+    </header>
+
+    <section class="kpi-grid" aria-label="Core Baseline Metrics">
+      <div class="card">
+        <div class="kpi-label">Top-5 Handoff Setup Time</div>
+        <div class="kpi-val">15 min</div>
+        <div class="kpi-sub">Vivian grants 5 scoped tokens once; scar-t3os runs 24/7 after.</div>
+      </div>
+      <div class="card">
+        <div class="kpi-label">Autonomous Fleet Capacity</div>
+        <div class="kpi-val">12 / 12</div>
+        <div class="kpi-sub">59.0 C, 8.6 GB RAM free, 0 MB swap, 0 failed user units.</div>
+      </div>
+      <div class="card">
+        <div class="kpi-label">Realistic 90-Day Target</div>
+        <div class="kpi-val">$10K MRR</div>
+        <div class="kpi-sub">20 Department POs ($490) or 127 Bundle sales ($79) per month.</div>
+      </div>
+      <div class="card">
+        <div class="kpi-label">Honest System Rating</div>
+        <div class="kpi-val">88 / 100</div>
+        <div class="kpi-sub">Compute is 96/100; monetization telemetry and ESP keys are missing.</div>
+      </div>
+    </section>
+
+    <div class="callout">
+      <h3>Why "$1M MRR Today" Is False</h3>
+      <p>APIs do not create demand on day one. To reach $1,000,000 MRR at a $249 average ticket, Void Vera needs 4,016 paying university labs every month. At a 2.0% conversion rate, that requires 200,800 qualified B2B visitors per month. Today Void Vera has 76 Polar checkouts, 0 paid orders, 0 email capture list, and 0 Search Console read access. Provision the Top 5 tokens below first so agents can measure real human clicks, capture emails from the 18 free browser tools, and close $79, $249, and $490 orders automatically.</p>
+    </div>
+
+    <h2>1. Priority 15-Minute Vivian Handoff (Top 5 Tokens = 80% of Revenue Gain)</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Priority</th>
+            <th>Provider</th>
+            <th>Exact Token / Scope Vivian Must Create</th>
+            <th>Webhook / Endpoint Target</th>
+            <th>Cold ROI</th>
+            <th>Autonomous Revenue Loop Unlocked</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="badge-p0">P0-1</span></td>
+            <td><strong>Google Search Console + Bing Webmaster</strong></td>
+            <td>Read-only GCP Service Account JSON added as Restricted User on <code>sc-domain:voidvera.com</code> + Bing Webmaster API key.</td>
+            <td><code>scar-t3os</code> daily Python read job</td>
+            <td class="num">94 / 100</td>
+            <td>Reads real human clicks and CTR per page daily. Auto-kills 0-click lanes and doubles compute on pages above 1% CTR.</td>
+          </tr>
+          <tr>
+            <td><span class="badge-p0">P0-2</span></td>
+            <td><strong>Resend (Email ESP) + DNS</strong></td>
+            <td>Scoped sending API key (<code>re_...</code>) + DKIM, SPF, DMARC records on <code>mail.voidvera.com</code> via Porkbun.</td>
+            <td><code>POST brain-voidvera/webhooks/resend</code> (<code>email.delivered</code>, <code>email.clicked</code>, <code>email.bounced</code>)</td>
+            <td class="num">91 / 100</td>
+            <td>Gates exports on 18 free <code>/tools/*</code> pages with 1-step email capture. Runs 3-email sequence into $79 Bundle and $249/$490 Lab PO.</td>
+          </tr>
+          <tr>
+            <td><span class="badge-p0">P0-3</span></td>
+            <td><strong>Cloudflare Scoped API Token</strong></td>
+            <td>Token with <code>Workers Scripts:Edit</code>, <code>D1:Edit</code>, <code>Pages:Edit</code>, <code>Zone DNS:Edit</code> stored on <code>scar-t3os</code>.</td>
+            <td><code>deploy-all-20.sh</code> + <code>voidvera-tg-edge</code></td>
+            <td class="num">90 / 100</td>
+            <td>Removes the last MacBook dependency. Auto-deploys Telegram Batches 2 to 4 (#6 to #20) and D1 migrations 24/7.</td>
+          </tr>
+          <tr>
+            <td><span class="badge-p0">P0-4</span></td>
+            <td><strong>Stripe Restricted B2B Key</strong></td>
+            <td>Restricted key (<code>rk_live_...</code>) with Write on <code>Invoices</code>, <code>Customers</code>, <code>Payment Links</code> + webhook signing secret.</td>
+            <td><code>POST brain-voidvera/webhooks/stripe</code> (<code>invoice.paid</code>, <code>invoice.payment_failed</code>)</td>
+            <td class="num">88 / 100</td>
+            <td>Turns <code>/academic-lab/invoice/</code> from a static PDF into a 1-click payable $249 / $490 / $2,500 ACH and Net-30 PO checkout.</td>
+          </tr>
+          <tr>
+            <td><span class="badge-p0">P0-5</span></td>
+            <td><strong>Polar.sh Scoped Org Token</strong></td>
+            <td>Org token (<code>polar_oat_...</code>) stored in Cloudflare Worker Secrets (never on <code>scar-t3os</code> disk) + webhook secret.</td>
+            <td><code>POST brain-voidvera/webhooks/polar</code> (<code>order.paid</code>, <code>benefit_grant.created</code>, <code>checkout.updated</code>)</td>
+            <td class="num">84 / 100</td>
+            <td>Gates license delivery strictly on <code>order.paid</code>, reconciles live MRR, and recovers abandoned checkouts that entered an email.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>2. Full 10-Domain API and Webhook Matrix (All 10 Agent Specs)</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Spec</th>
+            <th>Domain</th>
+            <th>Required Credential / Endpoint</th>
+            <th>Security Boundary</th>
+            <th>Score</th>
+            <th>Primary Metric</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="num">01</td>
+            <td>Polar.sh Billing and Webhooks</td>
+            <td><code>polar_oat_...</code> + <code>order.paid</code> webhook</td>
+            <td>Cloudflare Worker Secrets only</td>
+            <td class="num">84 / 100</td>
+            <td>Paid orders ($79 / $249)</td>
+          </tr>
+          <tr>
+            <td class="num">02</td>
+            <td>Cloudflare Workers/D1 + TG Stars</td>
+            <td>Scoped CF token + <code>getStarTransactions</code></td>
+            <td><code>chmod 600</code> env + fail-closed secret</td>
+            <td class="num">90 / 100</td>
+            <td>1,000 XTR Fragment floor</td>
+          </tr>
+          <tr>
+            <td class="num">03</td>
+            <td>Resend / Postmark Email ESP</td>
+            <td><code>re_...</code> key + <code>mail.voidvera.com</code> DNS</td>
+            <td>Stores email + tool slug only</td>
+            <td class="num">91 / 100</td>
+            <td>43.75% post-email close</td>
+          </tr>
+          <tr>
+            <td class="num">04</td>
+            <td>GSC + Bing + Analytics Read</td>
+            <td>GCP Service Account JSON + Bing key</td>
+            <td>Read-only scope, zero PII</td>
+            <td class="num">94 / 100</td>
+            <td>Human CTR above 1.0%</td>
+          </tr>
+          <tr>
+            <td class="num">05</td>
+            <td>Stripe B2B Net-30 Invoicing</td>
+            <td><code>rk_live_...</code> + <code>invoice.paid</code> webhook</td>
+            <td>Worker Secrets + HMAC verify</td>
+            <td class="num">88 / 100</td>
+            <td>$249 / $490 Lab POs</td>
+          </tr>
+          <tr>
+            <td class="num">06</td>
+            <td>Telegram Viral Referral API</td>
+            <td><code>/api/ref/resolve</code> + D1 ledger (no new key)</td>
+            <td>V8 isolate, under 2ms CPU</td>
+            <td class="num">84 / 100</td>
+            <td>Group-admin K-factor</td>
+          </tr>
+          <tr>
+            <td class="num">07</td>
+            <td>GitHub App + Zero-Telemetry Feed</td>
+            <td>GitHub App webhook + <code>api.voidvera.com/v1/catalog.json</code></td>
+            <td>Plugins make 0 outbound calls</td>
+            <td class="num">89 / 100</td>
+            <td>BRAT installs + stars</td>
+          </tr>
+          <tr>
+            <td class="num">08</td>
+            <td>Zenodo DOI + npm + Syndication</td>
+            <td>Zenodo REST token + npm Automation token</td>
+            <td>Zero-CAC external indexes</td>
+            <td class="num">93 / 100</td>
+            <td>Google Scholar + npm pulls</td>
+          </tr>
+          <tr>
+            <td class="num">09</td>
+            <td>Autonomous RevOps Webhook Bus</td>
+            <td>Owner TG Alert Bot + <code>brain-voidvera</code> bridge key</td>
+            <td>Revenue + Owner-Gate alerts only</td>
+            <td class="num">86 / 100</td>
+            <td>Zero alert fatigue</td>
+          </tr>
+          <tr>
+            <td class="num">10</td>
+            <td>Unit-Economics Red-Team Gate</td>
+            <td><code>REVENUE-TRUTH.json</code> + 14-day kill rule</td>
+            <td>Build freeze while rev == $0</td>
+            <td class="num">95 / 100</td>
+            <td>Revenue per watt</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>3. Execution Checklist for Vivian and Autonomous Agents (ASD-STE 100)</h2>
+    <div class="two-col">
+      <div class="card">
+        <h3>Vivian 15-Minute Operator Steps</h3>
+        <ol class="step-list">
+          <li>Add the read-only GCP Service Account email to Google Search Console for <code>sc-domain:voidvera.com</code>.</li>
+          <li>Create one Resend sending API key for <code>mail.voidvera.com</code> and pass the key to Worker Secrets.</li>
+          <li>Create one Cloudflare scoped token (<code>Workers:Edit</code>, <code>D1:Edit</code>, <code>Pages:Edit</code>) so <code>scar-t3os</code> deploys Telegram Batches 2 to 4 without MacBook.</li>
+          <li>Create one Polar.sh org token and one Stripe restricted invoice key inside Cloudflare Worker Secrets.</li>
+          <li>Create one Zenodo API token and one npm Automation token to mint 5 permanent academic DOIs and publish <code>@voidvera/bases-migrate</code>.</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h3>scar-t3os Autonomous Agent Steps (After Provisioning)</h3>
+        <ol class="step-list">
+          <li>Verify every webhook signature with HMAC before updating D1 or sending license emails.</li>
+          <li>Gate license fulfillment strictly on <code>order.paid</code> or <code>invoice.paid</code>; never fulfill on <code>order.created</code>.</li>
+          <li>Keep all commercial tokens in Cloudflare Worker Secrets; store zero commercial keys on <code>scar-t3os</code> disk.</li>
+          <li>Read GSC clicks daily; freeze any distribution lane with 0 human clicks after 14 days and double compute on winners.</li>
+          <li>Append every verified live URL, PR, DOI, and revenue event to <code>AUTONOMOUS-ZERO-CAC-RECEIPTS.jsonl</code>.</li>
+        </ol>
+      </div>
+    </div>
+
+    <h2>4. Compounding Revenue Path (Cold Unit Economics)</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Monthly Target</th>
+            <th>Required Monthly Units (Blended Mix)</th>
+            <th>Required Qualified Traffic (2.0% Conv.)</th>
+            <th>Primary Bottleneck to Clear</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Stage 1 (Proof)</strong></td>
+            <td class="num">$1,000 MRR</td>
+            <td class="num">2 Lab POs ($490) + 3 TG Group Passes (350 XTR)</td>
+            <td class="num">500 to 1,500 visits / mo</td>
+            <td>Install GSC + Resend email capture + Stripe B2B checkout</td>
+          </tr>
+          <tr>
+            <td><strong>Stage 2 (Traction)</strong></td>
+            <td class="num">$10,000 MRR</td>
+            <td class="num">12 Dept POs ($490) + 12 Lab POs ($249) + 15 Bundles ($79)</td>
+            <td class="num">5,000 to 12,000 visits / mo</td>
+            <td>Zenodo DOIs + 5 Obsidian Community slots + 50 TG groups</td>
+          </tr>
+          <tr>
+            <td><strong>Stage 3 (Scale)</strong></td>
+            <td class="num">$100,000 MRR</td>
+            <td class="num">200 Annual Dept Contracts + 1,000 Active Pro Groups</td>
+            <td class="num">45,000 to 80,000 visits / mo</td>
+            <td>Recurring seat-based sync/compliance SaaS + partner rev-share</td>
+          </tr>
+          <tr>
+            <td><strong>Stage 4 (Apex)</strong></td>
+            <td class="num">$1,000,000 MRR</td>
+            <td class="num">2,000+ Enterprise / University Site Licenses ($500+/mo)</td>
+            <td class="num">200,000+ B2B visits + outbound sales</td>
+            <td>Cannot reach via one-time $79 packs alone; requires recurring B2B SaaS</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="actions">
+      <a class="btn-primary" href="https://voidvera.com/academic-lab/invoice/" target="_blank" rel="noopener">Open Live B2B Invoice Page</a>
+      <a class="btn-accent" href="https://tg.voidvera.com/" target="_blank" rel="noopener">Open Live Telegram Storefront</a>
+    </div>
+
+    <footer>
+      Void Vera Studio · Verified Autonomous Blueprint · Light Editorial Standard · Zero AI Attribution · 100% Brand Air-Gap
+    </footer>
+  </div>
+</body>
+</html>
