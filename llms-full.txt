@@ -1,6 +1,6 @@
 # Void Vera
 
-> Independent studio publishing 420 offline MIT Obsidian plugins, 220 technical guides, 15 verified Starter Vaults, and zero-backend browser tools for Obsidian Bases, JSON Canvas, and Academic workflows. Updated 2027-01-02.
+> Independent studio publishing 421 offline MIT Obsidian plugins, 220 technical guides, 15 verified Starter Vaults, and zero-backend browser tools for Obsidian Bases, JSON Canvas, and Academic workflows. Updated 2027-01-02.
 
 ## Interactive Browser Tools
 
@@ -17,7 +17,7 @@
 - [Methodology](https://voidvera.com/methodology/): 10-gate Ubuntu Linux Obsidian v1.16.2 QA pipeline.
 - [Changelog](https://voidvera.com/changelog/): Live 72-hour plugin release ledger.
 - [Atom Feed](https://voidvera.com/feed.xml): Valid Atom 1.0 syndication feed of latest plugins, guides, and tools.
-- [Plugin Catalog JSON](https://voidvera.com/plugins-data.json): Machine-readable metadata for all 420 plugins.
+- [Plugin Catalog JSON](https://voidvera.com/plugins-data.json): Machine-readable metadata for all 421 plugins.
 
 ## Companion Starter Vaults (15)
 
@@ -260,7 +260,7 @@
 - [Log PRISMA 2020 Abstract Screening and Exclusion Reasons in Obsidian](https://voidvera.com/guides/obsidian-academic-prisma-screening-exclusion-log/): Track dual-reviewer title screening, Cohen kappa agreement, full-text exclusion codes, and PRISMA 2020 flow counts in Obsidian Bases.
 - [Score Systematic Review Risk of Bias and Meta-Analysis Data in Obsidian](https://voidvera.com/guides/obsidian-academic-systematic-review-risk-of-bias/): Track RoB 2 and ROBINS-I domain judgments, effect sizes, confidence intervals, and heterogeneity flags for meta-analyses in Obsidian Bases.
 
-## Open-Source Obsidian Plugins (420)
+## Open-Source Obsidian Plugins (421)
 
 - [Bases Dataview Migrator](https://voidvera.com/plugins/bases-dataview-migrator/) (bases, 28.9 KB): Converts Dataview TABLE and LIST DQL blocks and inline key:: value fields into native Bases YAML views and frontmatter safely.
 - [Bases Milestone Roadmap](https://voidvera.com/plugins/bases-milestone-roadmap/) (bases, 18.2 KB): Builds horizontal milestone roadmaps from Bases start and due date properties, computes schedule slack, flags overdue items, and exports Markdown summaries.
@@ -535,6 +535,7 @@
 - [Bases Support Triage](https://voidvera.com/plugins/bases-support-triage/) (bases, 29.2 KB): Tracks support ticket queues, first-response and resolution times, SLA breaches, CSAT scores, and assignee load across Bases notes.
 - [Bases Tag Matrix](https://voidvera.com/plugins/bases-tag-matrix/) (bases, 26.1 KB): Builds tag co-occurrence matrices, nested tag hierarchies, orphan tag audits, and frontmatter tag coverage tables for Bases.
 - [Bases Task Bridge](https://voidvera.com/plugins/bases-task-bridge/) (bases, 22.5 KB): Aggregates Markdown checklist tasks, due dates, overdue counts, and completion ratios into frontmatter properties for Bases.
+- [Bases Task Bridge](https://voidvera.com/plugins/bases-task-bridge.bak-20270102100107/) (bases, 22.8 KB): Aggregates Markdown checklist tasks, due dates, overdue counts, and completion ratios into frontmatter properties for Bases.
 - [Bases Tax Deductions](https://voidvera.com/plugins/bases-tax-deductions/) (bases, 23.9 KB): Categorizes deductible business expenses, receipt attachments, Schedule C buckets, and quarterly tax estimates from Bases.
 - [Bases Tech Debt Ledger](https://voidvera.com/plugins/bases-tech-debt-ledger/) (bases, 29.8 KB): Tracks technical debt principal, monthly interest drag, payback months, compound risk, and paydown ROI across Bases notes.
 - [Bases Template Seeder](https://voidvera.com/plugins/bases-template-seeder/) (bases, 18.8 KB): Generates starter .base view definitions and matching frontmatter note templates for CRM, reading lists, and project trackers.

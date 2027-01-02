@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02T17:59:22+08:00",
-  "total": 420,
+  "updated_at": "2027-01-02T18:01:35+08:00",
+  "total": 421,
   "live_count": 2,
   "avg_kb": 27.5,
   "plugins": [
@@ -6847,6 +6847,27 @@
       ],
       "cmd_count": 3,
       "settings_count": 11,
+      "onload_ms": null
+    },
+    {
+      "id": "bases-task-bridge.bak-20270102100107",
+      "name": "Bases Task Bridge",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "cat": "bases",
+      "kb": 22.8,
+      "live": false,
+      "status": "72h Queue",
+      "url": "/plugins/bases-task-bridge.bak-20270102100107/",
+      "repo_url": "https://github.com/void-vera",
+      "release_url": "https://github.com/void-vera",
+      "img": "assets/previews/bases-task-bridge.bak-20270102100107.png",
+      "desc": "Aggregates Markdown checklist tasks, due dates, overdue counts, and completion ratios into frontmatter properties for Bases.",
+      "score": 95,
+      "expects": 30,
+      "commands": [],
+      "cmd_count": 2,
+      "settings_count": 3,
       "onload_ms": null
     },
     {
