@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Obsidian Bases Migration Checklist | Step-by-Step Guide | Void Vera</title>
+<meta name="description" content="Factual 7-step Obsidian Bases migration checklist covering Git snapshots, Dataview DQL and Notion ZIP conversion, YAML frontmatter linting, BRAT plugins, and Starter Vault setup.">
+<link rel="canonical" href="https://voidvera.com/guides/obsidian-bases-migration-checklist/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Void Vera">
+<meta property="og:title" content="Obsidian Bases Migration Checklist | Step-by-Step Guide | Void Vera">
+<meta property="og:description" content="Factual 7-step Obsidian Bases migration checklist covering Git snapshots, Dataview DQL and Notion ZIP conversion, YAML frontmatter linting, BRAT plugins, and Starter Vault setup.">
+<meta property="og:url" content="https://voidvera.com/guides/obsidian-bases-migration-checklist/">
+<meta property="og:image" content="https://voidvera.com/assets/og/guides.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Obsidian Bases Migration Checklist | Step-by-Step Guide | Void Vera">
+<meta name="twitter:description" content="Factual 7-step Obsidian Bases migration checklist covering Git snapshots, Dataview DQL and Notion ZIP conversion, YAML frontmatter linting, BRAT plugins, and Starter Vault setup.">
+<meta name="twitter:image" content="https://voidvera.com/assets/og/guides.png">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23111827'/%3E%3Cpath d='M7.5 9h4.3l4.2 11.2L20.2 9h4.3l-6.8 15h-3.4L7.5 9z' fill='%23FFFFFF'/%3E%3C/svg%3E">
+<link rel="alternate" type="application/atom+xml" title="Void Vera Atom Feed" href="https://voidvera.com/feed.xml">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PN06YXVC2F"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-PN06YXVC2F");</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "HowTo", "name": "Obsidian Bases Migration Checklist", "description": "A 7-step local-first checklist for migrating Notion, Dataview, Airtable, or Zotero archives into native Obsidian Bases.", "totalTime": "PT25M", "step": [{"@type": "HowToStep", "position": 1, "name": "Snapshot existing vault or export archive", "text": "Create a local Git commit or dated ZIP backup before modifying any notes or properties."}, {"@type": "HowToStep", "position": 2, "name": "Export source databases locally", "text": "Export Notion as Markdown and CSV, Airtable views as CSV, Zotero libraries as BibTeX, or zip your Dataview vault."}, {"@type": "HowToStep", "position": 3, "name": "Normalize YAML frontmatter properties", "text": "Convert inline key:: value fields and CSV columns into typed ISO-8601 dates, numbers, and text YAML keys."}, {"@type": "HowToStep", "position": 4, "name": "Generate native .base YAML views", "text": "Run the offline Vault ZIP Migrator or Dataview to Bases converter to emit deterministic .base view files."}, {"@type": "HowToStep", "position": 5, "name": "Install optional BRAT companion plugins", "text": "Add verified MIT plugins such as Bases Dataview Migrator or Bases Milestone Roadmap via Obsidian BRAT."}, {"@type": "HowToStep", "position": 6, "name": "Verify desktop and mobile cold start", "text": "Open your migrated vault on desktop and mobile to confirm zero broken links, fast table renders, and editable cells."}, {"@type": "HowToStep", "position": 7, "name": "Deploy pre-wired templates or lab seats", "text": "Adopt the 15 Starter Vaults ($79 once) or generate a $249 / $490 university lab Net-30 PO invoice for team rollout."}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do Void Vera migration tools upload my vault or Notion export to a server?", "acceptedAnswer": {"@type": "Answer", "text": "No. Both /tools/vault-migrator/ and /tools/dataview-to-bases/ run 100% locally inside your browser with zero file uploads and zero telemetry."}}, {"@type": "Question", "name": "Can I keep Dataview active while migrating to Obsidian Bases?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can convert one folder or query at a time into .base files and typed YAML frontmatter while keeping existing Dataview notes untouched until verified."}}, {"@type": "Question", "name": "What licensing is available for university research labs?", "acceptedAnswer": {"@type": "Answer", "text": "Labs can generate a self-serve Net-30 PO procurement invoice at https://voidvera.com/academic-lab/invoice/ for $249 (15 seats) or $490 (50 seats) one-time."}}]}]}</script>
+<style>
+  :root {
+    --vv-bg: #FAFAFA;
+    --vv-surface: #FFFFFF;
+    --vv-text: #111827;
+    --vv-text-sec: #4B5563;
+    --vv-text-muted: #6B7280;
+    --vv-border: #E5E7EB;
+    --vv-fill-dark: #111827;
+    --vv-fill-blue: #2563EB;
+    --font-sans: "Geist", Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    --r-card: 12px;
+    --r-btn: 8px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; overflow-x: hidden; }
+  body {
+    margin: 0;
+    background: var(--vv-bg);
+    color: var(--vv-text);
+    font-family: var(--font-sans);
+    font-size: 15px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  h1, h2, h3, .brand { font-family: var(--font-sans); color: var(--vv-text); }
+  .mono, .num, .kpi-v, td, th { font-variant-numeric: tabular-nums; }
+  .mono { font-family: var(--font-mono); }
+  a { color: inherit; }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--vv-fill-blue); outline-offset: 2px; }
+
+  .gnav {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: var(--vv-surface);
+    border-bottom: 1px solid var(--vv-border);
+  }
+  .gnav-in {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 24px;
+    min-height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    letter-spacing: -0.02em;
+    min-height: 48px;
+    color: var(--vv-text);
+    flex-shrink: 0;
+  }
+  .brand-mark { width: 24px; height: 24px; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .nav-links { display: flex; align-items: center; gap: 4px; }
+  .nav-links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 48px;
+    padding: 0 12px;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--vv-text-sec);
+    text-decoration: none;
+    border-radius: var(--r-btn);
+  }
+  .nav-links a:hover { color: var(--vv-text); }
+  .nav-links a.cur { color: var(--vv-text); font-weight: 600; border: 1px solid var(--vv-border); }
+  .nav-links a.nav-cta {
+    margin-left: 8px;
+    min-height: 48px;
+    padding: 0 16px;
+    background: var(--vv-fill-dark);
+    color: #FFFFFF;
+    font-weight: 600;
+    border-radius: var(--r-btn);
+  }
+
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 48px 24px 96px; }
+  .crumb {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    color: var(--vv-text-muted);
+    margin-bottom: 20px;
+  }
+  .crumb a { text-decoration: none; color: var(--vv-text-sec); border-bottom: 1px solid var(--vv-border); }
+  .crumb a:hover { color: var(--vv-text); border-color: var(--vv-text); }
+
+  h1 {
+    margin: 0 0 14px;
+    font-size: clamp(30px, 4.2vw, 44px);
+    font-weight: 700;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+  }
+  h2 {
+    margin: 48px 0 14px;
+    font-size: clamp(22px, 2.6vw, 28px);
+    font-weight: 600;
+    line-height: 1.18;
+    letter-spacing: -0.025em;
+  }
+  h3 {
+    margin: 0 0 8px;
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+  }
+  .lead {
+    margin: 0 0 28px;
+    max-width: 68ch;
+    font-size: 16px;
+    color: var(--vv-text-sec);
+  }
+
+  .kpis {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    background: var(--vv-surface);
+    border: 1px solid var(--vv-border);
+    border-radius: var(--r-card);
+    margin-bottom: 28px;
+  }
+  .kpi {
+    padding: 18px 20px;
+    border-right: 1px solid var(--vv-border);
+  }
+  .kpi:last-child { border-right: none; }
+  .kpi-k {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--vv-text-muted);
+    margin-bottom: 6px;
+  }
+  .kpi-v {
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: var(--vv-text);
+  }
+
+  .cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 20px 0 36px;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 0 18px;
+    font-family: var(--font-sans);
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: var(--r-btn);
+    text-decoration: none;
+    cursor: pointer;
+    border: 1px solid transparent;
+    white-space: nowrap;
+  }
+  .btn-dark {
+    background: var(--vv-fill-dark);
+    color: #FFFFFF;
+    border-color: var(--vv-fill-dark);
+  }
+  .btn-blue {
+    background: var(--vv-fill-blue);
+    color: #FFFFFF;
+    border-color: var(--vv-fill-blue);
+  }
+  .btn-outline {
+    background: var(--vv-surface);
+    color: var(--vv-text);
+    border-color: var(--vv-border);
+  }
+  .btn-outline:hover { border-color: var(--vv-fill-dark); }
+
+  .table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid var(--vv-border);
+    border-radius: var(--r-card);
+    background: var(--vv-surface);
+  }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; background: var(--vv-surface); }
+  th {
+    text-align: left;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--vv-text-muted);
+    background: var(--vv-bg);
+    padding: 12px 14px;
+    border-bottom: 1px solid var(--vv-border);
+    white-space: nowrap;
+  }
+  td {
+    padding: 14px;
+    border-bottom: 1px solid var(--vv-border);
+    vertical-align: top;
+  }
+  tr:last-child td { border-bottom: none; }
+  td a { color: var(--vv-fill-blue); text-decoration: underline; text-underline-offset: 3px; }
+
+  .grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 12px;
+  }
+  .card {
+    background: var(--vv-surface);
+    border: 1px solid var(--vv-border);
+    border-radius: var(--r-card);
+    padding: 24px;
+    min-width: 0;
+  }
+  .card p {
+    margin: 0;
+    font-size: 14px;
+    color: var(--vv-text-sec);
+  }
+
+  .cta-box {
+    margin-top: 48px;
+    background: var(--vv-surface);
+    border: 1px solid var(--vv-border);
+    border-radius: var(--r-card);
+    padding: 28px;
+  }
+  .cta-box p {
+    margin: 0 0 18px;
+    max-width: 66ch;
+    color: var(--vv-text-sec);
+  }
+
+  footer {
+    background: var(--vv-surface);
+    border-top: 1px solid var(--vv-border);
+    padding: 36px 24px;
+    font-size: 13px;
+    color: var(--vv-text-muted);
+  }
+  .foot-in {
+    max-width: 1120px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 14px;
+  }
+  footer a { color: var(--vv-text-sec); text-decoration: none; }
+  footer a:hover { color: var(--vv-text); text-decoration: underline; }
+  .foot-cta { font-weight: 600; color: var(--vv-text); text-decoration: underline; text-underline-offset: 3px; }
+
+  .sticky-bar {
+    display: none;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 50;
+    min-height: 64px;
+    padding: 8px 16px;
+    background: var(--vv-surface);
+    color: var(--vv-text);
+    border-top: 1px solid var(--vv-border);
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .sticky-bar.show { display: flex; }
+  .sticky-bar-txt { font-size: 14px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+  @media (max-width: 900px) {
+    .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .kpi:nth-child(2) { border-right: none; }
+    .kpi:nth-child(1), .kpi:nth-child(2) { border-bottom: 1px solid var(--vv-border); }
+    .grid-2 { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 767px) {
+    body { padding-bottom: 72px; }
+    .btn { width: 100%; }
+  }
+  @media (max-width: 640px) {
+    .gnav-in { padding: 0 14px; min-height: 56px; }
+    .nav-links a { padding: 0 8px; font-size: 13px; }
+    .nav-links a.nav-cta { padding: 0 12px; font-size: 13px; margin-left: 4px; }
+    .nav-links .hide-sm { display: none; }
+    .wrap { padding: 28px 16px 64px; }
+    .card, .cta-box { padding: 20px; }
+    .kpi { padding: 14px; }
+    .kpi-v { font-size: 19px; }
+  }
+</style>
+</head>
+<body>
+<header class="gnav">
+  <div class="gnav-in">
+    <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="32" height="32" rx="6" fill="#111827"/><path d="M7.5 9h4.3l4.2 11.2L20.2 9h4.3l-6.8 15h-3.4L7.5 9z" fill="#FFFFFF"/></svg></span><span>Void Vera</span></a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="/#directory">Plugins</a>
+      <a href="/tools/">Tools</a>
+      <a href="/brat/">BRAT</a>
+      <a href="/compare/">Compare</a>
+      <a href="/guides/" class="cur">Guides</a>
+      <a class="nav-cta" href="/starter-vaults/" data-cta="header_get_vaults">Get Vaults</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="crumb"><a href="/">Home</a> / <a href="/guides/">Guides</a> / Obsidian Bases Migration Checklist</div>
+  <h1>Obsidian Bases Migration Checklist</h1>
+  <p class="lead">A 7-step local-first runbook for migrating Dataview queries, Notion exports, Airtable CSVs, or Zotero libraries into native Obsidian Bases without breaking links or uploading private notes.</p>
+
+  <div class="kpis" role="region" aria-label="Migration checklist metrics">
+    <div class="kpi">
+      <div class="kpi-k">Checklist Phases</div>
+      <div class="kpi-v">7 Steps</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-k">Server Uploads</div>
+      <div class="kpi-v">0 Bytes</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-k">All 15 Vaults</div>
+      <div class="kpi-v">$79 Once</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-k">Lab PO License</div>
+      <div class="kpi-v">$249 / $490</div>
+    </div>
+  </div>
+
+  <div class="cta-row">
+    <a class="btn btn-blue" href="/tools/vault-migrator/" data-cta="guide_chk_hero_migrator">Open Vault ZIP Migrator ($0)</a>
+    <a class="btn btn-outline" href="/tools/dataview-to-bases/" data-cta="guide_chk_hero_dql">Dataview to Bases Converter</a>
+    <a class="btn btn-outline" href="/brat/" data-cta="guide_chk_hero_brat">BRAT Beta Plugins</a>
+    <a class="btn btn-dark" href="/starter-vaults/" data-cta="guide_chk_hero_starter_vaults_79">All 15 Starter Vaults ($79)</a>
+    <a class="btn btn-outline" href="/academic-lab/invoice/" data-cta="guide_chk_hero_academic_invoice">$249 / $490 Lab PO Invoice</a>
+  </div>
+
+  <h2>7-Step Local-First Migration Table</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Step</th>
+          <th>Phase</th>
+          <th>Action</th>
+          <th>Verification Gate</th>
+          <th>Tool</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="mono">01</td>
+          <td>Backup Snapshot</td>
+          <td>Create a local Git commit or dated ZIP archive of your existing vault and source exports before editing any files.</td>
+          <td>Archive opens cleanly and file count matches source folder.</td>
+          <td class="mono">git / zip</td>
+        </tr>
+        <tr>
+          <td class="mono">02</td>
+          <td>Source Export</td>
+          <td>Export Notion databases as Markdown plus CSV, Airtable views as CSV, Zotero collections as BibTeX, or zip your Dataview vault.</td>
+          <td>Export ZIP or CSV sits locally on disk with zero missing attachments.</td>
+          <td><a href="/tools/vault-migrator/">Vault Migrator</a></td>
+        </tr>
+        <tr>
+          <td class="mono">03</td>
+          <td>Frontmatter Normalization</td>
+          <td>Convert inline Dataview key:: value pairs and CSV headers into consistent lowercase YAML keys with ISO-8601 dates.</td>
+          <td>Zero duplicate YAML keys, unquoted colons, or malformed dates.</td>
+          <td><a href="/tools/frontmatter-linter/">Frontmatter Linter</a></td>
+        </tr>
+        <tr>
+          <td class="mono">04</td>
+          <td>DQL to .base Translation</td>
+          <td>Translate Dataview TABLE and LIST queries into declarative .base YAML views with typed column ordering and filters.</td>
+          <td>Each .base file renders expected rows in Obsidian 1.6.0+ without syntax errors.</td>
+          <td><a href="/tools/dataview-to-bases/">Dataview to Bases</a></td>
+        </tr>
+        <tr>
+          <td class="mono">05</td>
+          <td>Companion BRAT Plugins</td>
+          <td>Install verified MIT plugins such as Bases Dataview Migrator or Bases Milestone Roadmap directly through Obsidian BRAT.</td>
+          <td>Release SHA-256 checksums match GitHub tag 1.0.1 assets.</td>
+          <td><a href="/brat/">BRAT Catalog</a></td>
+        </tr>
+        <tr>
+          <td class="mono">06</td>
+          <td>Desktop and Mobile QA</td>
+          <td>Open the migrated vault on desktop and mobile, test inline cell edits, and confirm wikilinks and PDFs resolve offline.</td>
+          <td>Fast cold start and zero broken internal links across target folders.</td>
+          <td><a href="/compare/obsidian-bases-vs-dataview/">Bases vs Dataview</a></td>
+        </tr>
+        <tr>
+          <td class="mono">07</td>
+          <td>Production Rollout</td>
+          <td>Adopt pre-wired Starter Vault schemas for solo workflows or distribute licensed lab templates to researchers via Net-30 PO.</td>
+          <td>Team members open shared .base views with identical property schemas.</td>
+          <td><a href="/starter-vaults/">Starter Vaults</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Common Migration Failure Modes to Avoid</h2>
+  <div class="grid-2">
+    <div class="card">
+      <h3>Mixed Date Formats in YAML</h3>
+      <p>Store every due date, publication date, and review timestamp in ISO-8601 format (YYYY-MM-DD) so Obsidian Bases sorts chronologically without string coercion bugs.</p>
+    </div>
+    <div class="card">
+      <h3>Unescaped Colons in Titles</h3>
+      <p>Wrap YAML string values containing colons or leading hash marks in double quotes before loading a folder into a .base view to prevent silent property parse failures.</p>
+    </div>
+  </div>
+
+  <section class="cta-box" aria-label="Migration tools and Starter Vaults">
+    <h2>Run Your Migration Offline With Zero Lock-In</h2>
+    <p>Start with the free zero-upload Vault ZIP Migrator or Dataview to Bases converter, install our MIT BRAT plugins, download all 15 verified Starter Vaults ($79 once), or generate a university Net-30 PO invoice ($249 for 15 seats or $490 for 50 seats).</p>
+    <div class="cta-row" style="margin:0">
+      <a class="btn btn-blue" href="/tools/vault-migrator/" data-cta="guide_chk_footer_migrator">Open Vault ZIP Migrator ($0)</a>
+      <a class="btn btn-outline" href="/tools/dataview-to-bases/" data-cta="guide_chk_footer_dql">Dataview to Bases ($0)</a>
+      <a class="btn btn-outline" href="/brat/" data-cta="guide_chk_footer_brat">Install via BRAT</a>
+      <a class="btn btn-dark" href="/starter-vaults/" data-cta="guide_chk_footer_starter_vaults_79">Browse All 15 Starter Vaults ($79 once)</a>
+      <a class="btn btn-outline" href="/academic-lab/invoice/" data-cta="guide_chk_footer_academic_invoice">Generate $249 / $490 Lab PO Invoice</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="foot-in">
+    <span>Void Vera Studio. Offline MIT Obsidian plugins and verified starter vaults. <a class="foot-cta" href="/starter-vaults/" data-cta="footer_get_vaults">Get 15 Starter Vaults, $79 once</a></span>
+    <span><a href="/">Home</a> · <a href="/starter-vaults/">Vaults</a> · <a href="/academic-lab/invoice/">Lab PO Invoice</a> · <a href="/tools/vault-migrator/">Vault Migrator</a> · <a href="/tools/dataview-to-bases/">Dataview Converter</a> · <a href="/brat/">BRAT</a> · <a href="/llms.txt">llms.txt</a></span>
+  </div>
+</footer>
+
+<div class="sticky-bar" id="vvStickyBar" role="region" aria-label="Quick offer">
+  <span class="sticky-bar-txt">15 Starter Vaults, $79 once</span>
+  <a class="btn btn-dark" href="/starter-vaults/" data-cta="sticky_get_vaults">Get Vaults</a>
+</div>
+
+<script>
+document.addEventListener("click", function (e) {
+  var el = e.target.closest("[data-cta]");
+  if (!el) return;
+  var id = el.getAttribute("data-cta");
+  try { sessionStorage.setItem("vv_last_cta", id); } catch (_) {}
+  if (typeof gtag === "function") {
+    gtag("event", "cta_click", { cta_id: id, page_path: location.pathname });
+  }
+});
+(function () {
+  var bar = document.getElementById("vvStickyBar");
+  if (!bar) return;
+  function upd() {
+    if (window.innerWidth < 768 && window.scrollY > 360) bar.classList.add("show");
+    else bar.classList.remove("show");
+  }
+  window.addEventListener("scroll", upd, { passive: true });
+  window.addEventListener("resize", upd, { passive: true });
+  upd();
+})();
+</script>
+<script defer src="/assets/js/vv-utm-telemetry-module.js"></script>
+<script defer src="/assets/js/vv-email-capture-module.js"></script>
+</body>
+</html>

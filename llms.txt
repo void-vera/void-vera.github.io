@@ -43,6 +43,14 @@
 - [Roam & Logseq to Obsidian Bases Comparison](https://voidvera.com/compare/roam-logseq-to-obsidian-bases/): Markdown portability and query comparison for migrating Roam Research and Logseq graphs into native Obsidian Bases via offline ZIP migrator.
 - [Obsidian Bases vs Tana & Capacities Comparison](https://voidvera.com/compare/obsidian-bases-vs-tana-capacities/): Supertags, structured YAML properties, and local Markdown ownership comparison with offline ZIP migration and BRAT plugins.
 
+## Implementation Guides
+
+- [Academic Lab Grant & Zotero Vault Setup Guide](https://voidvera.com/guides/academic-lab-grant-vault-setup/): Step-by-step Zotero Better BibTeX CSL-YAML setup, grant milestone `.base` views, and SHA-256 offline lab rollout.
+
+## Step-by-Step Migration Guides
+
+- [Obsidian Bases Migration Checklist](https://voidvera.com/guides/obsidian-bases-migration-checklist/): 7-step local-first migration runbook covering Git snapshots, Dataview and Notion conversion, YAML linting, BRAT plugins, and Starter Vault rollout.
+
 ## Open-Source Distribution & Direct Package Mirrors
 
 - [1-Click Obsidian BRAT Beta Plugins](https://voidvera.com/brat/): Install Void Vera MIT flagship plugins directly via Obsidian BRAT with verified GitHub Release assets.
