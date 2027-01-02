@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Void Vera Operator Handoff (Access 999)</title>
+  <style>
+    :root {
+      --bg: #FAFAFA;
+      --surface: #FFFFFF;
+      --border: #E5E7EB;
+      --ink: #111827;
+      --muted: #4B5563;
+      --accent: #2563EB;
+      --ok-bg: #ECFDF5;
+      --ok-ink: #065F46;
+      --warn-bg: #FFFBEB;
+      --warn-ink: #92400E;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif;
+      line-height: 1.55;
+      overflow-x: hidden;
+    }
+    .wrap {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 24px;
+      margin-bottom: 24px;
+    }
+    .eyebrow {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+    h1 {
+      font-size: 30px;
+      line-height: 1.2;
+      margin: 0 0 10px;
+      letter-spacing: -0.02em;
+    }
+    h2 {
+      font-size: 20px;
+      margin: 30px 0 12px;
+      letter-spacing: -0.01em;
+    }
+    h3 {
+      font-size: 16px;
+      margin: 0 0 8px;
+    }
+    p {
+      margin: 0 0 12px;
+      color: var(--muted);
+    }
+    .forward-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 8px;
+      padding: 20px;
+      margin: 20px 0 28px;
+    }
+    .forward-box p {
+      color: var(--ink);
+      margin-bottom: 12px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 20px;
+      margin-bottom: 14px;
+    }
+    .card-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .badge-p0 {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 4px;
+      font-size: 12px;
+      font-weight: 600;
+      background: var(--ok-bg);
+      color: var(--ok-ink);
+      font-variant-numeric: tabular-nums;
+    }
+    .badge-p1 {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 4px;
+      font-size: 12px;
+      font-weight: 600;
+      background: var(--warn-bg);
+      color: var(--warn-ink);
+      font-variant-numeric: tabular-nums;
+    }
+    ol, ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+      color: var(--ink);
+    }
+    li {
+      margin-bottom: 7px;
+      font-size: 14.5px;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12.5px;
+      background: #F3F4F6;
+      padding: 2px 6px;
+      border-radius: 4px;
+      color: var(--ink);
+    }
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      margin: 14px 0 24px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      min-width: 620px;
+    }
+    th, td {
+      text-align: left;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      background: #F9FAFB;
+    }
+    tr:last-child td { border-bottom: none; }
+    .num {
+      font-variant-numeric: tabular-nums;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 14px;
+    }
+    .btn-primary, .btn-accent {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 0 20px;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid transparent;
+    }
+    .btn-primary {
+      background: var(--ink);
+      color: #FFFFFF;
+    }
+    .btn-accent {
+      background: var(--accent);
+      color: #FFFFFF;
+    }
+    footer {
+      margin-top: 36px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="eyebrow">Void Vera Private Operator Portal · Access 999</div>
+      <h1>Vivian 15-Minute API and Webhook Handoff Instructions</h1>
+      <p>Complete the 5 priority items below so the autonomous fleet can measure search traffic, capture emails on all 18 free tools, issue B2B lab invoices, and deploy all 20 Telegram bots 24/7.</p>
+    </header>
+
+    <section class="forward-box" aria-label="Forwarding Instructions">
+      <h3>Where to Send Keys, Info, and Updates</h3>
+      <p>When you generate any API key, webhook secret, account note, or extra product info, forward it directly to <code>lipmichal@gmail.com</code> so it can be pushed safely into Cloudflare Worker Secrets and the autonomous agent fleet.</p>
+      <div class="actions">
+        <a class="btn-accent" href="mailto:lipmichal@gmail.com?subject=Void%20Vera%20API%20Handoff%20(Access%20999)&amp;body=Hi%2C%0A%0AHere%20are%20the%20updated%20Void%20Vera%20details%20for%20the%20agents%3A%0A%0A1.%20Google%20Search%20Console%20%2F%20Bing%3A%0A2.%20Resend%20Email%20ESP%3A%0A3.%20Cloudflare%20Scoped%20Token%3A%0A4.%20Stripe%20B2B%20Key%3A%0A5.%20Polar.sh%20Org%20Token%3A%0A6.%20Bonus%20(Zenodo%20%2F%20npm%20%2F%20Notes)%3A%0A">Forward Data to lipmichal@gmail.com</a>
+        <a class="btn-primary" href="https://voidvera.com/academic-lab/invoice/" target="_blank" rel="noopener">View Live B2B Invoice Page</a>
+      </div>
+    </section>
+
+    <h2>Part 1. Five Priority Items (15 Minutes Total)</h2>
+
+    <div class="card">
+      <div class="card-head">
+        <h3>1. Google Search Console and Bing Webmaster (Read-Only)</h3>
+        <span class="badge-p0">P0-1 · ROI 94 / 100 · 3 min</span>
+      </div>
+      <ol>
+        <li>Open Google Search Console for property <code>sc-domain:voidvera.com</code>.</li>
+        <li>Go to Settings, then Users and permissions, then Add user with Restricted (read-only) access using the GCP Service Account email (or create a read-only GCP Service Account JSON key).</li>
+        <li>Open Bing Webmaster Tools for <code>voidvera.com</code> and copy the read-only API key.</li>
+        <li>Forward the JSON key and Bing key to <code>lipmichal@gmail.com</code>.</li>
+      </ol>
+    </div>
+
+    <div class="card">
+      <div class="card-head">
+        <h3>2. Resend Email ESP for mail.voidvera.com</h3>
+        <span class="badge-p0">P0-2 · ROI 91 / 100 · 3 min</span>
+      </div>
+      <ol>
+        <li>Create or open the Void Vera account at Resend (<code>resend.com</code>) and add sending domain <code>mail.voidvera.com</code>.</li>
+        <li>Copy the DKIM, SPF, and DMARC DNS records shown by Resend (agents can add them via Porkbun DNS).</li>
+        <li>Create one scoped API key with Sending access only (starts with <code>re_</code>).</li>
+        <li>Forward the DNS records and <code>re_</code> API key to <code>lipmichal@gmail.com</code>.</li>
+      </ol>
+    </div>
+
+    <div class="card">
+      <div class="card-head">
+        <h3>3. Cloudflare Scoped API Token (Workers, D1, Pages)</h3>
+        <span class="badge-p0">P0-3 · ROI 90 / 100 · 3 min</span>
+      </div>
+      <ol>
+        <li>Open Cloudflare Dashboard, go to My Profile, then API Tokens, then Create Custom Token.</li>
+        <li>Grant only four permissions: <code>Workers Scripts: Edit</code>, <code>D1: Edit</code>, <code>Cloudflare Pages: Edit</code>, and <code>Zone DNS: Edit</code>.</li>
+        <li>Copy the generated token once and forward it to <code>lipmichal@gmail.com</code>.</li>
+      </ol>
+    </div>
+
+    <div class="card">
+      <div class="card-head">
+        <h3>4. Stripe Restricted Key for $249 / $490 University Lab Invoices</h3>
+        <span class="badge-p0">P0-4 · ROI 88 / 100 · 3 min</span>
+      </div>
+      <ol>
+        <li>Open Stripe Dashboard, go to Developers, then API keys, then Create restricted key (<code>rk_live_...</code>).</li>
+        <li>Grant Write access only to <code>Invoices</code>, <code>Customers</code>, and <code>Payment Links</code>.</li>
+        <li>Enable ACH / Bank Transfer and Net-30 invoice payment methods so university labs can pay directly.</li>
+        <li>Forward the restricted key to <code>lipmichal@gmail.com</code>.</li>
+      </ol>
+    </div>
+
+    <div class="card">
+      <div class="card-head">
+        <h3>5. Polar.sh Organization Token and Webhook Secret</h3>
+        <span class="badge-p0">P0-5 · ROI 84 / 100 · 3 min</span>
+      </div>
+      <ol>
+        <li>Open the Void Vera Polar.sh organization settings and create one scoped Organization Access Token (<code>polar_oat_...</code>).</li>
+        <li>Create a webhook endpoint pointing to <code>https://brain-voidvera.lipmichal.workers.dev/webhooks/polar</code> subscribed to <code>order.paid</code>, <code>benefit_grant.created</code>, and <code>checkout.updated</code>.</li>
+        <li>Copy the token and webhook signing secret and forward them to <code>lipmichal@gmail.com</code>.</li>
+      </ol>
+    </div>
+
+    <h2>Part 2. Optional High-ROI Bonus Items (10 Minutes)</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Item</th>
+            <th>What to Create</th>
+            <th>ROI</th>
+            <th>What Agents Do Automatically</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Zenodo API Token</strong></td>
+            <td>Personal access token with <code>deposit:write</code> and <code>deposit:actions</code></td>
+            <td class="num">93 / 100</td>
+            <td>Mints permanent academic DOIs for all 5 flagship plugins into Google Scholar.</td>
+          </tr>
+          <tr>
+            <td><strong>npm Automation Token</strong></td>
+            <td>Granular Automation token for scope <code>@voidvera</code></td>
+            <td class="num">91 / 100</td>
+            <td>Publishes <code>@voidvera/bases-migrate</code> CLI onto <code>npmjs.com</code> search.</td>
+          </tr>
+          <tr>
+            <td><strong>Telegram Fragment Payout</strong></td>
+            <td>Confirm TON wallet link in Fragment once Stars pass <code>1,000 XTR</code></td>
+            <td class="num">88 / 100</td>
+            <td>All 20 bots route through <code>@VoidVeraStoreBot</code> (350 XTR group pass).</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Part 3. Security Rules</h2>
+    <div class="card">
+      <ul>
+        <li>Never paste secret keys into public GitHub issues, pull requests, or website files.</li>
+        <li>Send credentials and any extra product notes only to <code>lipmichal@gmail.com</code>.</li>
+        <li>All commercial keys are stored strictly inside Cloudflare Worker Secrets, never in public repositories.</li>
+      </ul>
+    </div>
+
+    <footer>
+      Void Vera Private Operator Instructions (Access 999) · Forward all updates to lipmichal@gmail.com
+    </footer>
+  </div>
+</body>
+</html>
