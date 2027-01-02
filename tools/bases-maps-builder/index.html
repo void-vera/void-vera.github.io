@@ -641,8 +641,7 @@ London Archive, 51.5072, -0.1276, Library</textarea></label>
       `      - ${lng}`,
       "      - category",
       "      - formula.coord_pair"
-    ].join("\n")+"
-";
+    ].join("\n")+"\n";
     mpOut.value=yml;
     const pins=pts.map(p=>{
       const x=((Number(p[2])+180)/360)*420;
