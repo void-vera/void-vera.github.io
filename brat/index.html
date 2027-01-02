@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Void Vera Obsidian BRAT Beta Plugins | 1-Click Install</title>
+<meta name="description" content="Install live Void Vera Obsidian Bases beta plugins via BRAT with 1-click copy repository URLs, verified SHA-256 release assets, and direct Starter Vault and Academic Lab links.">
+<link rel="canonical" href="https://voidvera.com/brat/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Void Vera">
+<meta property="og:title" content="Void Vera Obsidian BRAT Beta Plugins | 1-Click Install">
+<meta property="og:description" content="Install live Void Vera Obsidian Bases beta plugins via BRAT with 1-click copy repository URLs and verified SHA-256 release assets.">
+<meta property="og:url" content="https://voidvera.com/brat/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Void Vera Obsidian BRAT Beta Plugins | 1-Click Install">
+<meta name="twitter:description" content="Install live Void Vera Obsidian Bases beta plugins via BRAT with 1-click copy repository URLs and verified SHA-256 release assets.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23111827'/%3E%3Cpath d='M7.5 9h4.3l4.2 11.2L20.2 9h4.3l-6.8 15h-3.4L7.5 9z' fill='%23FFFFFF'/%3E%3C/svg%3E">
+<link rel="alternate" type="application/atom+xml" title="Void Vera Atom Feed" href="https://voidvera.com/feed.xml">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PN06YXVC2F"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-PN06YXVC2F");</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Void Vera Obsidian BRAT Beta Plugins", "url": "https://voidvera.com/brat/", "dateModified": "2027-01-02", "description": "Live Void Vera Obsidian BRAT beta plugins with 1-click copy repository URLs and verified SHA-256 release assets.", "mainEntity": {"@type": "ItemList", "numberOfItems": 2, "itemListElement": [{"@type": "SoftwareApplication", "position": 1, "name": "Bases Milestone Roadmap", "softwareVersion": "1.0.1", "applicationCategory": "ProductivityApplication", "operatingSystem": "Obsidian 1.6.0+", "url": "https://github.com/void-vera/bases-milestone-roadmap", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "SoftwareApplication", "position": 2, "name": "Bases Dataview Migrator", "softwareVersion": "1.0.1", "applicationCategory": "ProductivityApplication", "operatingSystem": "Obsidian 1.6.0+", "url": "https://github.com/void-vera/bases-dataview-migrator", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}]}}</script>
+<style>
+  :root {
+    --vv-bg: #FAFAFA;
+    --vv-surface: #FFFFFF;
+    --vv-text: #111827;
+    --vv-text-sec: #4B5563;
+    --vv-text-muted: #6B7280;
+    --vv-border: #E5E7EB;
+    --vv-fill-dark: #111827;
+    --vv-fill-blue: #2563EB;
+    --font-sans: "Geist", Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    --r-card: 12px;
+    --r-btn: 8px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; overflow-x: hidden; }
+  body {
+    margin: 0;
+    background: var(--vv-bg);
+    color: var(--vv-text);
+    font-family: var(--font-sans);
+    font-size: 15px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  h1, h2, h3, .brand { font-family: var(--font-sans); color: var(--vv-text); }
+  .mono, .num, .kpi-v, .meta-line, .hash-cell, td, th { font-variant-numeric: tabular-nums; }
+  .mono { font-family: var(--font-mono); }
+  a { color: inherit; }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--vv-fill-blue); outline-offset: 2px; }
+
+  .gnav {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: var(--vv-surface);
+    border-bottom: 1px solid var(--vv-border);
+  }
+  .gnav-in {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 24px;
+    min-height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    letter-spacing: -0.02em;
+    min-height: 48px;
+    color: var(--vv-text);
+    flex-shrink: 0;
+  }
+  .brand-mark { width: 24px; height: 24px; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .nav-links { display: flex; align-items: center; gap: 4px; }
+  .nav-links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 48px;
+    padding: 0 12px;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--vv-text-sec);
+    text-decoration: none;
+    border-radius: var(--r-btn);
+  }
+  .nav-links a:hover { color: var(--vv-text); }
+  .nav-links a.cur { color: var(--vv-text); font-weight: 600; border: 1px solid var(--vv-border); }
+  .nav-links a.nav-cta {
+    margin-left: 8px;
+    min-height: 48px;
+    padding: 0 16px;
+    background: var(--vv-fill-dark);
+    color: #FFFFFF;
+    font-weight: 600;
+    border-radius: var(--r-btn);
+  }
+
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 48px 24px 96px; }
+  .crumb {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    color: var(--vv-text-muted);
+    margin-bottom: 20px;
+  }
+  .crumb a { text-decoration: none; color: var(--vv-text-sec); border-bottom: 1px solid var(--vv-border); }
+  .crumb a:hover { color: var(--vv-text); border-color: var(--vv-text); }
+
+  h1 {
+    margin: 0 0 14px;
+    font-size: clamp(30px, 4.2vw, 44px);
+    font-weight: 700;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+  }
+  h2 {
+    margin: 48px 0 14px;
+    font-size: clamp(22px, 2.6vw, 28px);
+    font-weight: 600;
+    line-height: 1.18;
+    letter-spacing: -0.025em;
+  }
+  h3 {
+    margin: 0 0 8px;
+    font-size: 19px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+  }
+  .lead {
+    margin: 0 0 28px;
+    max-width: 68ch;
+    font-size: 16px;
+    color: var(--vv-text-sec);
+  }
+
+  .kpis {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    background: var(--vv-surface);
+    border: 1px solid var(--vv-border);
+    border-radius: var(--r-card);
+    margin-bottom: 32px;
+  }
+  .kpi {
+    padding: 18px 20px;
+    border-right: 1px solid var(--vv-border);
+  }
+  .kpi:last-child { border-right: none; }
+  .kpi-k {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--vv-text-muted);
+    margin-bottom: 6px;
+  }
+  .kpi-v {
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: var(--vv-text);
+  }
+
+  .cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 20px 0 36px;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 0 18px;
+    font-family: var(--font-sans);
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: var(--r-btn);
+    text-decoration: none;
+    cursor: pointer;
+    border: 1px solid transparent;
+    white-space: nowrap;
+  }
+  .btn-dark {
+    background: var(--vv-fill-dark);
+    color: #FFFFFF;
+    border-color: var(--vv-fill-dark);
+  }
+  .btn-blue {
+    background: var(--vv-fill-blue);
+    color: #FFFFFF;
+    border-color: var(--vv-fill-blue);
+  }
+  .btn-outline {
+    background: var(--vv-surface);
+    color: var(--vv-text);
+    border-color: var(--vv-border);
+  }
+  .btn-outline:hover { border-color: var(--vv-fill-dark); }
+
+  .plugin-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+  .card {
+    background: var(--vv-surface);
+    border: 1px solid var(--vv-border);
+    border-radius: var(--r-card);
+    padding: 24px;
+    min-width: 0;
+  }
+  .card-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 10px;
+  }
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 10px;
+    border-radius: 6px;
+    border: 1px solid var(--vv-border);
+    background: var(--vv-bg);
+    font-family: var(--font-mono);
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--vv-text);
+    flex-shrink: 0;
+  }
+  .card-desc {
+    margin: 0 0 16px;
+    color: var(--vv-text-sec);
+    font-size: 14px;
+  }
+  .meta-line {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--vv-text-muted);
+    margin: 0 0 16px;
+  }
+  .copy-box {
+    display: flex;
+    align-items: stretch;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  .repo-code {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    min-height: 48px;
+    padding: 8px 12px;
+    background: var(--vv-bg);
+    border: 1px solid var(--vv-border);
+    border-radius: var(--r-btn);
+    font-family: var(--font-mono);
+    font-size: 13px;
+    color: var(--vv-text);
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+  .card-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 12px;
+  }
+  .card-links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 48px;
+    padding: 0 14px;
+    border: 1px solid var(--vv-border);
+    border-radius: var(--r-btn);
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--vv-text);
+    text-decoration: none;
+    background: var(--vv-surface);
+  }
+  .card-links a:hover { border-color: var(--vv-fill-dark); }
+
+  .steps-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 12px;
+  }
+  .step-num {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--vv-fill-blue);
+    margin-bottom: 6px;
+  }
+  .step-text {
+    margin: 0;
+    font-size: 14px;
+    color: var(--vv-text-sec);
+  }
+
+  .table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid var(--vv-border);
+    border-radius: var(--r-card);
+    background: var(--vv-surface);
+  }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; background: var(--vv-surface); }
+  th {
+    text-align: left;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--vv-text-muted);
+    background: var(--vv-bg);
+    padding: 12px 14px;
+    border-bottom: 1px solid var(--vv-border);
+    white-space: nowrap;
+  }
+  td {
+    padding: 14px;
+    border-bottom: 1px solid var(--vv-border);
+    vertical-align: middle;
+  }
+  tr:last-child td { border-bottom: none; }
+
+  .cta-box {
+    margin-top: 48px;
+    background: var(--vv-surface);
+    border: 1px solid var(--vv-border);
+    border-radius: var(--r-card);
+    padding: 28px;
+  }
+  .cta-box p {
+    margin: 0 0 18px;
+    max-width: 64ch;
+    color: var(--vv-text-sec);
+  }
+
+  footer {
+    background: var(--vv-surface);
+    border-top: 1px solid var(--vv-border);
+    padding: 36px 24px;
+    font-size: 13px;
+    color: var(--vv-text-muted);
+  }
+  .foot-in {
+    max-width: 1120px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 14px;
+  }
+  footer a { color: var(--vv-text-sec); text-decoration: none; }
+  footer a:hover { color: var(--vv-text); text-decoration: underline; }
+  .foot-cta { font-weight: 600; color: var(--vv-text); text-decoration: underline; text-underline-offset: 3px; }
+
+  .sticky-bar {
+    display: none;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 50;
+    min-height: 64px;
+    padding: 8px 16px;
+    background: var(--vv-surface);
+    color: var(--vv-text);
+    border-top: 1px solid var(--vv-border);
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .sticky-bar.show { display: flex; }
+  .sticky-bar-txt { font-size: 14px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+  @media (max-width: 900px) {
+    .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .kpi:nth-child(2) { border-right: none; }
+    .kpi:nth-child(1), .kpi:nth-child(2) { border-bottom: 1px solid var(--vv-border); }
+    .plugin-grid, .steps-grid { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 767px) {
+    body { padding-bottom: 72px; }
+    .copy-box { flex-direction: column; }
+    .btn { width: 100%; }
+  }
+  @media (max-width: 640px) {
+    .gnav-in { padding: 0 14px; min-height: 56px; }
+    .nav-links a { padding: 0 8px; font-size: 13px; }
+    .nav-links a.nav-cta { padding: 0 12px; font-size: 13px; margin-left: 4px; }
+    .nav-links .hide-sm { display: none; }
+    .wrap { padding: 28px 16px 64px; }
+    .card, .cta-box { padding: 20px; }
+    .kpi { padding: 14px; }
+    .kpi-v { font-size: 20px; }
+  }
+</style>
+</head>
+<body>
+<header class="gnav">
+  <div class="gnav-in">
+    <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="32" height="32" rx="6" fill="#111827"/><path d="M7.5 9h4.3l4.2 11.2L20.2 9h4.3l-6.8 15h-3.4L7.5 9z" fill="#FFFFFF"/></svg></span><span>Void Vera</span></a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="/#directory">Plugins</a>
+      <a href="/tools/">Tools</a>
+      <a href="/brat/" class="cur">BRAT</a>
+      <a href="/compare/">Compare</a>
+      <a class="hide-sm" href="/methodology/">Methodology</a>
+      <a class="nav-cta" href="/starter-vaults/" data-cta="header_get_vaults">Get Vaults</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="crumb"><a href="/">Home</a> / BRAT Beta Plugins</div>
+  <h1>Obsidian BRAT Beta Plugins</h1>
+  <p class="lead">Install live Void Vera Obsidian Bases plugins directly through BRAT. Copy any repository URL below, verify release SHA-256 digests, and run locally on desktop or mobile with zero telemetry.</p>
+
+  <div class="kpis" role="region" aria-label="Catalog metrics">
+    <div class="kpi">
+      <div class="kpi-k">Live BRAT Plugins</div>
+      <div class="kpi-v">2</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-k">Verified Releases</div>
+      <div class="kpi-v">4</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-k">Min Obsidian</div>
+      <div class="kpi-v">1.6.0</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-k">Catalog Audit</div>
+      <div class="kpi-v">2027-01-02</div>
+    </div>
+  </div>
+
+  <div class="cta-row">
+    <a class="btn btn-dark" href="/starter-vaults/" data-cta="brat_hero_starter_vaults_79">Get All 15 Starter Vaults ($79 once)</a>
+    <a class="btn btn-blue" href="/academic-lab/invoice/" data-cta="brat_hero_academic_invoice">Request $249 / $490 Lab PO Invoice</a>
+  </div>
+
+  <h2>Live BRAT-Ready Repositories</h2>
+  <div class="plugin-grid">
+    <article class="card">
+      <div class="card-top">
+        <h3>Bases Milestone Roadmap</h3>
+        <span class="badge">v1.0.1</span>
+      </div>
+      <p class="card-desc">Builds horizontal milestone roadmaps from Bases start and due date properties, computes schedule slack, flags overdue items, and exports Markdown summaries.</p>
+      <p class="meta-line">ID: bases-milestone-roadmap | Desktop + Mobile | Obsidian 1.6.0+ | 23,691 B total</p>
+      <div class="copy-box">
+        <code class="repo-code" id="repo-roadmap">https://github.com/void-vera/bases-milestone-roadmap</code>
+        <button type="button" class="btn btn-blue" data-copy-target="repo-roadmap" data-cta="brat_copy_roadmap">Copy URL</button>
+      </div>
+      <div class="card-links">
+        <button type="button" class="btn btn-outline" data-copy-text="void-vera/bases-milestone-roadmap" data-cta="brat_copy_slug_roadmap">Copy Short Slug</button>
+        <a href="https://github.com/void-vera/bases-milestone-roadmap" target="_blank" rel="noopener">GitHub Repo</a>
+        <a href="https://github.com/void-vera/bases-milestone-roadmap/releases/tag/1.0.1" target="_blank" rel="noopener">Release 1.0.1</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-top">
+        <h3>Bases Dataview Migrator</h3>
+        <span class="badge">v1.0.1</span>
+      </div>
+      <p class="card-desc">Converts Dataview TABLE and LIST DQL blocks and inline key:: value fields into native Bases YAML views and frontmatter safely.</p>
+      <p class="meta-line">ID: bases-dataview-migrator | Desktop + Mobile | Obsidian 1.6.0+ | 32,573 B total</p>
+      <div class="copy-box">
+        <code class="repo-code" id="repo-migrator">https://github.com/void-vera/bases-dataview-migrator</code>
+        <button type="button" class="btn btn-blue" data-copy-target="repo-migrator" data-cta="brat_copy_migrator">Copy URL</button>
+      </div>
+      <div class="card-links">
+        <button type="button" class="btn btn-outline" data-copy-text="void-vera/bases-dataview-migrator" data-cta="brat_copy_slug_migrator">Copy Short Slug</button>
+        <a href="https://github.com/void-vera/bases-dataview-migrator" target="_blank" rel="noopener">GitHub Repo</a>
+        <a href="https://github.com/void-vera/bases-dataview-migrator/releases/tag/1.0.1" target="_blank" rel="noopener">Release 1.0.1</a>
+      </div>
+    </article>
+  </div>
+
+  <h2>How to Install via BRAT</h2>
+  <div class="steps-grid">
+    <div class="card">
+      <div class="step-num">STEP 01</div>
+      <h3>Install BRAT</h3>
+      <p class="step-text">Open Obsidian Settings, select Community Plugins, search for BRAT (Beta Reviewers Auto-update Tester), install it, and enable it.</p>
+    </div>
+    <div class="card">
+      <div class="step-num">STEP 02</div>
+      <h3>Paste Repository URL</h3>
+      <p class="step-text">Open BRAT settings, click Add Beta plugin, paste the copied GitHub repository URL or short owner/repo slug, and select Add Plugin.</p>
+    </div>
+    <div class="card">
+      <div class="step-num">STEP 03</div>
+      <h3>Enable and Auto-Update</h3>
+      <p class="step-text">Toggle the plugin on under Community Plugins. BRAT checks tagged semver releases automatically with manifest.json, main.js, and styles.css.</p>
+    </div>
+  </div>
+
+  <h2>Verified Release Assets and SHA-256 Digests</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Plugin</th>
+          <th>Tag</th>
+          <th>Asset</th>
+          <th>Bytes</th>
+          <th>SHA-256 (Prefix)</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Bases Milestone Roadmap</td>
+          <td class="mono">1.0.1</td>
+          <td class="mono">manifest.json</td>
+          <td class="num">488</td>
+          <td class="mono hash-cell">907fff28c48bc153</td>
+          <td class="mono">HTTP 200</td>
+        </tr>
+        <tr>
+          <td>Bases Milestone Roadmap</td>
+          <td class="mono">1.0.1</td>
+          <td class="mono">main.js</td>
+          <td class="num">18,605</td>
+          <td class="mono hash-cell">8e6acacece6cd2f4</td>
+          <td class="mono">HTTP 200</td>
+        </tr>
+        <tr>
+          <td>Bases Milestone Roadmap</td>
+          <td class="mono">1.0.1</td>
+          <td class="mono">styles.css</td>
+          <td class="num">4,598</td>
+          <td class="mono hash-cell">ac976ae3876929ad</td>
+          <td class="mono">HTTP 200</td>
+        </tr>
+        <tr>
+          <td>Bases Dataview Migrator</td>
+          <td class="mono">1.0.1</td>
+          <td class="mono">manifest.json</td>
+          <td class="num">446</td>
+          <td class="mono hash-cell">307584e35c1a5e12</td>
+          <td class="mono">HTTP 200</td>
+        </tr>
+        <tr>
+          <td>Bases Dataview Migrator</td>
+          <td class="mono">1.0.1</td>
+          <td class="mono">main.js</td>
+          <td class="num">29,614</td>
+          <td class="mono hash-cell">760fd0e43a90d5f9</td>
+          <td class="mono">HTTP 200</td>
+        </tr>
+        <tr>
+          <td>Bases Dataview Migrator</td>
+          <td class="mono">1.0.1</td>
+          <td class="mono">styles.css</td>
+          <td class="num">2,513</td>
+          <td class="mono hash-cell">6b4761fbd6d0e57e</td>
+          <td class="mono">HTTP 200</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Staged Release Queue</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Slot</th>
+          <th>Target Repository</th>
+          <th>Version</th>
+          <th>Target Publish (UTC)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="num">1</td>
+          <td class="mono">voidvera/bases-task-bridge</td>
+          <td class="mono">1.0.0</td>
+          <td class="mono">2027-01-02</td>
+        </tr>
+        <tr>
+          <td class="num">2</td>
+          <td class="mono">voidvera/bases-formula-inspector</td>
+          <td class="mono">1.0.0</td>
+          <td class="mono">2027-01-04</td>
+        </tr>
+        <tr>
+          <td class="num">3</td>
+          <td class="mono">voidvera/academic-citation-graph</td>
+          <td class="mono">1.0.0</td>
+          <td class="mono">2027-01-06</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <section class="cta-box" aria-label="Starter Vaults and Academic Lab Licensing">
+    <h2>Pair BRAT Plugins with Pre-Wired Vaults</h2>
+    <p>Download all 15 production Obsidian Starter Vaults (773 verified files, 100 Bases views, 28 JSON Canvas boards) for one flat $79 payment, or generate a self-serve Net-30 procurement PO invoice for university research labs ($249 for 15 seats or $490 for 50 seats).</p>
+    <div class="cta-row" style="margin:0">
+      <a class="btn btn-dark" href="/starter-vaults/" data-cta="brat_footer_starter_vaults_79">Browse All 15 Starter Vaults ($79 once)</a>
+      <a class="btn btn-blue" href="/academic-lab/invoice/" data-cta="brat_footer_academic_invoice">Generate $249 / $490 Lab PO Invoice</a>
+      <a class="btn btn-outline" href="/tools/vault-migrator/" data-cta="brat_vault_migrator">Open 1-Click ZIP Migrator</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="foot-in">
+    <span>Void Vera Studio. Offline MIT Obsidian plugins and verified starter vaults. <a class="foot-cta" href="/starter-vaults/" data-cta="footer_get_vaults">Get 15 Starter Vaults, $79 once</a></span>
+    <span><a href="/">Home</a> · <a href="/starter-vaults/">Vaults</a> · <a href="/academic-lab/invoice/">Lab PO Invoice</a> · <a href="/brat/">BRAT</a> · <a href="/tools/">Tools</a> · <a href="/compare/">Compare</a> · <a href="/llms.txt">llms.txt</a> · <a href="/feed.xml">Atom Feed</a></span>
+  </div>
+</footer>
+
+<div class="sticky-bar" id="vvStickyBar" role="region" aria-label="Quick offer">
+  <span class="sticky-bar-txt">15 Starter Vaults, $79 once</span>
+  <a class="btn btn-dark" href="/starter-vaults/" data-cta="sticky_get_vaults">Get Vaults</a>
+</div>
+
+<script>
+(function () {
+  function copyText(text, btn) {
+    var orig = btn.textContent;
+    function done() {
+      btn.textContent = "Copied";
+      setTimeout(function () { btn.textContent = orig; }, 1600);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done).catch(function () {
+        fallback(text);
+        done();
+      });
+    } else {
+      fallback(text);
+      done();
+    }
+  }
+  function fallback(text) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.left = "-9999px";
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand("copy"); } catch (_) {}
+    document.body.removeChild(ta);
+  }
+  document.addEventListener("click", function (e) {
+    var copyBtn = e.target.closest("[data-copy-target], [data-copy-text]");
+    if (copyBtn) {
+      var targetId = copyBtn.getAttribute("data-copy-target");
+      var val = targetId ? (document.getElementById(targetId) || {}).textContent : copyBtn.getAttribute("data-copy-text");
+      if (val) copyText(val.trim(), copyBtn);
+    }
+    var cta = e.target.closest("[data-cta]");
+    if (!cta) return;
+    var id = cta.getAttribute("data-cta");
+    try { sessionStorage.setItem("vv_last_cta", id); } catch (_) {}
+    if (typeof gtag === "function") {
+      gtag("event", "cta_click", { cta_id: id, page_path: location.pathname });
+    }
+  });
+  var bar = document.getElementById("vvStickyBar");
+  if (bar) {
+    function upd() {
+      if (window.innerWidth < 768 && window.scrollY > 360) bar.classList.add("show");
+      else bar.classList.remove("show");
+    }
+    window.addEventListener("scroll", upd, { passive: true });
+    window.addEventListener("resize", upd, { passive: true });
+    upd();
+  }
+})();
+</script>
+</body>
+</html>
