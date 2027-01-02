@@ -28,20 +28,22 @@
 <script type="application/ld+json">{'@context': 'https://schema.org', '@type': 'Dataset', 'name': 'Obsidian Bases YAML vs Dataview Inline-Field Benchmarks', 'url': 'https://voidvera.com/benchmarks/', 'dateModified': '2027-01-02'}</script>
 <style>
   :root {
-    --vv-bg: #FFFFFF;
-    --vv-surface: #FAFAFA;
-    --vv-surface-alt: #F4F4F5;
+    --vv-bg: #FAFAFA;
+    --vv-surface: #FFFFFF;
+    --vv-surface-alt: #F3F4F6;
     --vv-dark-bg: #09090B;
     --vv-dark-surface: #18181B;
     --vv-ink-text: #FAFAFA;
     --vv-ink-muted: #A1A1AA;
-    --vv-text: #09090B;
-    --vv-text-sec: #52525B;
-    --vv-text-muted: #63636E;
-    --vv-border: #E4E4E7;
-    --vv-border-strong: #D4D4D8;
-    --vv-accent: #09090B;
-    --vv-accent-hover: #27272A;
+    --vv-text: #111827;
+    --vv-text-sec: #4B5563;
+    --vv-text-muted: #6B7280;
+    --vv-border: #E5E7EB;
+    --vv-border-strong: #D1D5DB;
+    --vv-accent: #111827;
+    --vv-accent-hover: #1F2937;
+    --vv-accent-blue: #2563EB;
+    --vv-accent-blue-hover: #1D4ED8;
     --vv-accent-subtle: #F4F4F5;
     --vv-accent-dark: #FFFFFF;
     --vv-accent-dark-hover: #E4E4E7;
@@ -55,6 +57,8 @@
     --r-pill: 8px;
   }
   * { box-sizing: border-box; }
+  input, select, textarea { max-width: 100%; }
+  button, input[type="text"], input[type="number"], input[type="search"], select { min-height: 48px; }
   html { scroll-behavior: smooth; }
   body {
     margin: 0;
@@ -75,8 +79,7 @@
     position: sticky;
     top: 0;
     z-index: 40;
-    background: rgba(255, 255, 255, 0.92);
-    backdrop-filter: blur(12px);
+    background: #FFFFFF;
     border-bottom: 1px solid var(--vv-border);
   }
   .gnav-in {
@@ -119,7 +122,7 @@
   .nav-links a.cur { color: var(--vv-text); font-weight: 600; background: var(--vv-surface-alt); }
   .nav-links a.nav-cta {
     margin-left: 8px;
-    min-height: 38px;
+    min-height: 48px;
     padding: 0 14px;
     background: var(--vv-accent);
     color: #FFFFFF;
@@ -184,6 +187,8 @@
   }
   .pill-primary { background: var(--vv-accent); color: #FFFFFF; border-color: var(--vv-accent); }
   .pill-primary:hover { background: var(--vv-accent-hover); border-color: var(--vv-accent-hover); }
+  .pill-secondary { background: var(--vv-accent-blue); color: #FFFFFF; border-color: var(--vv-accent-blue); }
+  .pill-secondary:hover { background: var(--vv-accent-blue-hover); border-color: var(--vv-accent-blue-hover); }
   .pill-dark-primary { background: #FFFFFF; color: #09090B; border-color: #FFFFFF; font-weight: 600; }
   .pill-dark-primary:hover { background: #E4E4E7; border-color: #E4E4E7; }
   .pill-ghost { background: #FFFFFF; color: var(--vv-text); border-color: var(--vv-border-strong); }
@@ -366,6 +371,7 @@
   }
 
   .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .grid-2 > *, .grid-3 > * { min-width: 0; }
   .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
   .card {
     background: #FFFFFF;
@@ -418,15 +424,16 @@
   .text-link:hover { text-decoration-color: var(--vv-text); }
 
   .code-box {
-    background: var(--vv-dark-bg);
-    color: var(--vv-ink-text);
+    background: #FFFFFF;
+    color: var(--vv-text);
     border-radius: 10px;
     padding: 18px 20px;
     font-family: var(--font-mono);
     font-size: 13px;
     overflow-x: auto;
     line-height: 1.6;
-    border: 1px solid #27272A;
+    border: 1px solid var(--vv-border);
+    font-variant-numeric: tabular-nums;
   }
   pre.code-box { margin: 16px 0 22px; white-space: pre; max-width: 100%; }
   pre.code-box code { font-family: inherit; font-size: inherit; color: inherit; }
@@ -488,7 +495,7 @@
     border: 1px solid var(--vv-border);
   }
 
-  table { width: 100%; border-collapse: collapse; font-size: 14px; background: #FFFFFF; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; background: #FFFFFF; font-variant-numeric: tabular-nums; }
   th {
     text-align: left;
     font-family: var(--font-mono);
@@ -578,7 +585,7 @@
   </div>
 </header>
 <main class="wrap">
-<div class="wrap" style="max-width:1060px;margin:0 auto;padding:32px 20px;"><h1>Obsidian Bases YAML vs Dataview Inline-Field Benchmarks</h1><p style="color:#c4c4d4;max-width:780px;">Automated reproducible benchmarks measuring header-bounded YAML frontmatter filtering vs full-body Dataview inline-field scanning across 1k–10k notes.</p><nav style="display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 24px;"><a class="pill pill-ghost" href="/tools/">All Tools</a><a class="pill pill-ghost" href="/tools/vault-migrator/">Vault ZIP Migrator</a><a class="pill pill-ghost" href="/tools/dataview-to-bases/">Dataview to Bases</a><a class="pill pill-ghost" href="/tools/dataviewjs-to-bases/">DataviewJS Inspector</a><a class="pill pill-ghost" href="/tools/inline-to-frontmatter/">Inline to YAML</a><a class="pill pill-ghost" href="/tools/bases-playground/">Bases Playground</a><a class="pill pill-ghost" href="/tools/bases-dynamic-views/">Dynamic Views Builder</a><a class="pill pill-ghost" href="/tools/bases-calendar-builder/">Bases Calendar Builder</a><a class="pill pill-ghost" href="/tools/bases-kanban-builder/">Bases Kanban Builder</a><a class="pill pill-ghost" href="/tools/bases-chart-builder/">Bases Chart Builder</a><a class="pill pill-ghost" href="/tools/bibtex-batch-to-bases/">BibTeX to Bases</a><a class="pill pill-ghost" href="/tools/frontmatter-linter/">Frontmatter Linter</a><a class="pill pill-ghost" href="/tools/canvas-validator/">Canvas Validator</a><a class="pill pill-ghost" href="/tools/bases-maps-builder/">Maps Builder</a><a class="pill pill-ghost" href="/tools/bases-feed-builder/">Feed Builder</a><a class="pill pill-ghost" href="/benchmarks/" style="font-weight:700;border-color:#fff;color:#fff;">Benchmarks</a></nav><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin:20px 0;"><div style="padding:16px;border:1px solid #2b2b36;border-radius:10px;background:#121218;"><div style="font-size:0.82rem;color:#9ca3af;">Obsidian Plugins</div><div style="font-size:1.5rem;font-weight:700;">12,640</div></div><div style="padding:16px;border:1px solid #2b2b36;border-radius:10px;background:#121218;"><div style="font-size:0.82rem;color:#9ca3af;">Bases Plugins</div><div style="font-size:1.5rem;font-weight:700;">245 (1.94%)</div></div><div style="padding:16px;border:1px solid #2b2b36;border-radius:10px;background:#121218;"><div style="font-size:0.82rem;color:#9ca3af;">Last Run (UTC)</div><div style="font-size:1rem;font-weight:700;margin-top:6px;">2027-01-02T05:54:14Z</div></div></div><table style="width:100%;border-collapse:collapse;font-size:0.95rem;"><thead><tr style="text-align:left;color:#9ca3af;border-bottom:1px solid #333;"><th style="padding:10px;">Vault</th><th style="padding:10px;">YAML (Bases)</th><th style="padding:10px;">Inline Regex (Dataview)</th><th style="padding:10px;">Speedup</th><th style="padding:10px;">Matches</th></tr></thead><tbody><tr><td style="padding:10px;border-bottom:1px solid #232330;">1,000 notes</td><td style="padding:10px;border-bottom:1px solid #232330;color:#86efac;font-weight:700;">22.99 ms</td><td style="padding:10px;border-bottom:1px solid #232330;">94.09 ms</td><td style="padding:10px;border-bottom:1px solid #232330;font-weight:700;">4.09x faster</td><td style="padding:10px;border-bottom:1px solid #232330;">250 matched</td></tr><tr><td style="padding:10px;border-bottom:1px solid #232330;">5,000 notes</td><td style="padding:10px;border-bottom:1px solid #232330;color:#86efac;font-weight:700;">115.88 ms</td><td style="padding:10px;border-bottom:1px solid #232330;">476.06 ms</td><td style="padding:10px;border-bottom:1px solid #232330;font-weight:700;">4.11x faster</td><td style="padding:10px;border-bottom:1px solid #232330;">1,250 matched</td></tr><tr><td style="padding:10px;border-bottom:1px solid #232330;">10,000 notes</td><td style="padding:10px;border-bottom:1px solid #232330;color:#86efac;font-weight:700;">226.99 ms</td><td style="padding:10px;border-bottom:1px solid #232330;">949.48 ms</td><td style="padding:10px;border-bottom:1px solid #232330;font-weight:700;">4.18x faster</td><td style="padding:10px;border-bottom:1px solid #232330;">2,500 matched</td></tr></tbody></table><p style="color:#c4c4d4;margin-top:18px;">Deterministic synthetic Markdown vaults (1k/5k/10k notes): header-bounded YAML frontmatter vs full-body Dataview inline-field regex. Try the <a href="/tools/inline-to-frontmatter/">Inline Fields to YAML Migrator</a>.</p><section style="margin:36px 0;padding:24px;border:1px solid #2b2b36;border-radius:12px;background:#121218;"><h2 style="margin:0 0 8px;font-size:1.25rem;">Move your vault to native Obsidian Bases cleanly</h2><p style="margin:0 0 16px;color:#b8b8c8;">Start with our free Bases Lite Vault ($0) or unlock all 15 Starter Vaults for $79.</p><div style="display:flex;flex-wrap:wrap;gap:12px;"><a class="pill pill-primary" href="https://buy.polar.sh/polar_cl_3ttruck9UyF2SsuhKHFGTBfafPenr9XcxPYFu0NlffJ" data-cta="benchmarks_page_polar_79" target="_blank" rel="noopener">Get All 15 Bases Starter Vaults ($79)</a><a class="pill pill-ghost" href="https://buy.polar.sh/polar_cl_ElXTJSljWyBo9Doo2axn8BH3SYqZ7ZnkA67iI3Y51jF" data-cta="benchmarks_page_free_lite_polar" target="_blank" rel="noopener">Get Free Bases Lite Vault ($0+)</a><span style="font-size:0.82rem;color:#9ca3af;align-self:center;">Instant ZIP download via Polar · Lifetime updates · 100% local Markdown</span></div></section></div>
+<style>.vv-util-root{max-width:100%;}.vv-util-root *{min-width:0;}.vv-util-root button,.vv-util-root .pill,.vv-util-root input[type="text"],.vv-util-root input[type="number"],.vv-util-root input[type="search"],.vv-util-root select{min-height:48px;box-sizing:border-box;}.vv-util-root input,.vv-util-root select,.vv-util-root textarea{background:#FFFFFF;color:#111827;border:1px solid #E5E7EB;font-variant-numeric:tabular-nums;}.vv-util-root textarea[readonly],.vv-util-root pre{background:#F9FAFB;color:#111827;border:1px solid #E5E7EB;overflow-x:auto;font-variant-numeric:tabular-nums;}.vv-util-root table,.vv-util-root th,.vv-util-root td{font-variant-numeric:tabular-nums;}.vv-util-root label{color:#4B5563;font-weight:500;}@media(max-width:820px){.vv-util-root [style*="grid-template-columns:1fr 1fr"],.vv-util-root [style*="grid-template-columns:repeat(2"],.vv-util-root [style*="grid-template-columns:repeat(3"],.vv-util-root [style*="grid-template-columns:repeat(4"],.vv-util-root [style*="grid-template-columns:1.1fr"],.vv-util-root [style*="grid-template-columns:1.2fr"]{grid-template-columns:1fr !important;}}</style><div class="wrap vv-util-root" style="max-width:1060px;margin:0 auto;padding:32px 20px;"><h1>Obsidian Bases YAML vs Dataview Inline-Field Benchmarks</h1><p style="color:#4B5563;max-width:780px;">Automated reproducible benchmarks measuring header-bounded YAML frontmatter filtering vs full-body Dataview inline-field scanning across 1k–10k notes.</p><nav style="display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 24px;"><a class="pill pill-ghost" href="/tools/">All Tools</a><a class="pill pill-ghost" href="/tools/vault-migrator/">Vault ZIP Migrator</a><a class="pill pill-ghost" href="/tools/dataview-to-bases/">Dataview to Bases</a><a class="pill pill-ghost" href="/tools/dataviewjs-to-bases/">DataviewJS Inspector</a><a class="pill pill-ghost" href="/tools/inline-to-frontmatter/">Inline to YAML</a><a class="pill pill-ghost" href="/tools/bases-playground/">Bases Playground</a><a class="pill pill-ghost" href="/tools/bases-dynamic-views/">Dynamic Views Builder</a><a class="pill pill-ghost" href="/tools/bases-calendar-builder/">Bases Calendar Builder</a><a class="pill pill-ghost" href="/tools/bases-kanban-builder/">Bases Kanban Builder</a><a class="pill pill-ghost" href="/tools/bases-chart-builder/">Bases Chart Builder</a><a class="pill pill-ghost" href="/tools/bibtex-batch-to-bases/">BibTeX to Bases</a><a class="pill pill-ghost" href="/tools/frontmatter-linter/">Frontmatter Linter</a><a class="pill pill-ghost" href="/tools/canvas-validator/">Canvas Validator</a><a class="pill pill-ghost" href="/tools/bases-maps-builder/">Maps Builder</a><a class="pill pill-ghost" href="/tools/bases-feed-builder/">Feed Builder</a><a class="pill pill-ghost" href="/benchmarks/" style="font-weight:600;background:#111827;border-color:#111827;color:#FFFFFF;">Benchmarks</a></nav><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin:20px 0;"><div style="padding:16px;border:1px solid #E5E7EB;border-radius:10px;background:#FFFFFF;"><div style="font-size:0.82rem;color:#4B5563;">Obsidian Plugins</div><div style="font-size:1.5rem;font-weight:700;">12,640</div></div><div style="padding:16px;border:1px solid #E5E7EB;border-radius:10px;background:#FFFFFF;"><div style="font-size:0.82rem;color:#4B5563;">Bases Plugins</div><div style="font-size:1.5rem;font-weight:700;">245 (1.94%)</div></div><div style="padding:16px;border:1px solid #E5E7EB;border-radius:10px;background:#FFFFFF;"><div style="font-size:0.82rem;color:#4B5563;">Last Run (UTC)</div><div style="font-size:1rem;font-weight:700;margin-top:6px;">2027-01-02T05:54:14Z</div></div></div><table style="width:100%;border-collapse:collapse;font-size:0.95rem;"><thead><tr style="text-align:left;color:#4B5563;border-bottom:1px solid #E5E7EB;"><th style="padding:10px;">Vault</th><th style="padding:10px;">YAML (Bases)</th><th style="padding:10px;">Inline Regex (Dataview)</th><th style="padding:10px;">Speedup</th><th style="padding:10px;">Matches</th></tr></thead><tbody><tr><td style="padding:10px;border-bottom:1px solid #E5E7EB;">1,000 notes</td><td style="padding:10px;border-bottom:1px solid #E5E7EB;color:#15803D;font-weight:700;font-variant-numeric:tabular-nums;">22.99 ms</td><td style="padding:10px;border-bottom:1px solid #E5E7EB;">94.09 ms</td><td style="padding:10px;border-bottom:1px solid #E5E7EB;font-weight:700;">4.09x faster</td><td style="padding:10px;border-bottom:1px solid #E5E7EB;">250 matched</td></tr><tr><td style="padding:10px;border-bottom:1px solid #E5E7EB;">5,000 notes</td><td style="padding:10px;border-bottom:1px solid #E5E7EB;color:#15803D;font-weight:700;font-variant-numeric:tabular-nums;">115.88 ms</td><td style="padding:10px;border-bottom:1px solid #E5E7EB;">476.06 ms</td><td style="padding:10px;border-bottom:1px solid #E5E7EB;font-weight:700;">4.11x faster</td><td style="padding:10px;border-bottom:1px solid #E5E7EB;">1,250 matched</td></tr><tr><td style="padding:10px;border-bottom:1px solid #E5E7EB;">10,000 notes</td><td style="padding:10px;border-bottom:1px solid #E5E7EB;color:#15803D;font-weight:700;font-variant-numeric:tabular-nums;">226.99 ms</td><td style="padding:10px;border-bottom:1px solid #E5E7EB;">949.48 ms</td><td style="padding:10px;border-bottom:1px solid #E5E7EB;font-weight:700;">4.18x faster</td><td style="padding:10px;border-bottom:1px solid #E5E7EB;">2,500 matched</td></tr></tbody></table><p style="color:#4B5563;margin-top:18px;">Deterministic synthetic Markdown vaults (1k/5k/10k notes): header-bounded YAML frontmatter vs full-body Dataview inline-field regex. Try the <a href="/tools/inline-to-frontmatter/">Inline Fields to YAML Migrator</a>.</p><section style="margin:36px 0;padding:24px;border:1px solid #E5E7EB;border-radius:12px;background:#FFFFFF;"><h2 style="margin:0 0 8px;font-size:1.25rem;">Move your vault to native Obsidian Bases cleanly</h2><p style="margin:0 0 16px;color:#4B5563;">Start with our free Bases Lite Vault ($0) or unlock all 15 Starter Vaults for $79.</p><div style="display:flex;flex-wrap:wrap;gap:12px;"><a class="pill pill-primary" href="https://buy.polar.sh/polar_cl_3ttruck9UyF2SsuhKHFGTBfafPenr9XcxPYFu0NlffJ" data-cta="benchmarks_page_polar_79" target="_blank" rel="noopener">Get All 15 Bases Starter Vaults ($79)</a><a class="pill pill-ghost" href="https://buy.polar.sh/polar_cl_ElXTJSljWyBo9Doo2axn8BH3SYqZ7ZnkA67iI3Y51jF" data-cta="benchmarks_page_free_lite_polar" target="_blank" rel="noopener">Get Free Bases Lite Vault ($0+)</a><span style="font-size:0.82rem;color:#4B5563;align-self:center;">Instant ZIP download via Polar · Lifetime updates · 100% local Markdown</span></div></section></div>
 </main>
 <footer>
   <div class="foot-in">

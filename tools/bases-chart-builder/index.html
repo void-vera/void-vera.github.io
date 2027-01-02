@@ -28,20 +28,22 @@
 <script type="application/ld+json">{'@context': 'https://schema.org', '@type': 'WebApplication', 'name': 'Obsidian Bases Rollup & Chart Formula Builder', 'url': 'https://voidvera.com/tools/bases-chart-builder/', 'dateModified': '2027-01-02', 'applicationCategory': 'DeveloperApplication', 'operatingSystem': 'Any', 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'}}</script>
 <style>
   :root {
-    --vv-bg: #FFFFFF;
-    --vv-surface: #FAFAFA;
-    --vv-surface-alt: #F4F4F5;
+    --vv-bg: #FAFAFA;
+    --vv-surface: #FFFFFF;
+    --vv-surface-alt: #F3F4F6;
     --vv-dark-bg: #09090B;
     --vv-dark-surface: #18181B;
     --vv-ink-text: #FAFAFA;
     --vv-ink-muted: #A1A1AA;
-    --vv-text: #09090B;
-    --vv-text-sec: #52525B;
-    --vv-text-muted: #63636E;
-    --vv-border: #E4E4E7;
-    --vv-border-strong: #D4D4D8;
-    --vv-accent: #09090B;
-    --vv-accent-hover: #27272A;
+    --vv-text: #111827;
+    --vv-text-sec: #4B5563;
+    --vv-text-muted: #6B7280;
+    --vv-border: #E5E7EB;
+    --vv-border-strong: #D1D5DB;
+    --vv-accent: #111827;
+    --vv-accent-hover: #1F2937;
+    --vv-accent-blue: #2563EB;
+    --vv-accent-blue-hover: #1D4ED8;
     --vv-accent-subtle: #F4F4F5;
     --vv-accent-dark: #FFFFFF;
     --vv-accent-dark-hover: #E4E4E7;
@@ -55,6 +57,8 @@
     --r-pill: 8px;
   }
   * { box-sizing: border-box; }
+  input, select, textarea { max-width: 100%; }
+  button, input[type="text"], input[type="number"], input[type="search"], select { min-height: 48px; }
   html { scroll-behavior: smooth; }
   body {
     margin: 0;
@@ -75,8 +79,7 @@
     position: sticky;
     top: 0;
     z-index: 40;
-    background: rgba(255, 255, 255, 0.92);
-    backdrop-filter: blur(12px);
+    background: #FFFFFF;
     border-bottom: 1px solid var(--vv-border);
   }
   .gnav-in {
@@ -119,7 +122,7 @@
   .nav-links a.cur { color: var(--vv-text); font-weight: 600; background: var(--vv-surface-alt); }
   .nav-links a.nav-cta {
     margin-left: 8px;
-    min-height: 38px;
+    min-height: 48px;
     padding: 0 14px;
     background: var(--vv-accent);
     color: #FFFFFF;
@@ -184,6 +187,8 @@
   }
   .pill-primary { background: var(--vv-accent); color: #FFFFFF; border-color: var(--vv-accent); }
   .pill-primary:hover { background: var(--vv-accent-hover); border-color: var(--vv-accent-hover); }
+  .pill-secondary { background: var(--vv-accent-blue); color: #FFFFFF; border-color: var(--vv-accent-blue); }
+  .pill-secondary:hover { background: var(--vv-accent-blue-hover); border-color: var(--vv-accent-blue-hover); }
   .pill-dark-primary { background: #FFFFFF; color: #09090B; border-color: #FFFFFF; font-weight: 600; }
   .pill-dark-primary:hover { background: #E4E4E7; border-color: #E4E4E7; }
   .pill-ghost { background: #FFFFFF; color: var(--vv-text); border-color: var(--vv-border-strong); }
@@ -366,6 +371,7 @@
   }
 
   .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .grid-2 > *, .grid-3 > * { min-width: 0; }
   .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
   .card {
     background: #FFFFFF;
@@ -418,15 +424,16 @@
   .text-link:hover { text-decoration-color: var(--vv-text); }
 
   .code-box {
-    background: var(--vv-dark-bg);
-    color: var(--vv-ink-text);
+    background: #FFFFFF;
+    color: var(--vv-text);
     border-radius: 10px;
     padding: 18px 20px;
     font-family: var(--font-mono);
     font-size: 13px;
     overflow-x: auto;
     line-height: 1.6;
-    border: 1px solid #27272A;
+    border: 1px solid var(--vv-border);
+    font-variant-numeric: tabular-nums;
   }
   pre.code-box { margin: 16px 0 22px; white-space: pre; max-width: 100%; }
   pre.code-box code { font-family: inherit; font-size: inherit; color: inherit; }
@@ -488,7 +495,7 @@
     border: 1px solid var(--vv-border);
   }
 
-  table { width: 100%; border-collapse: collapse; font-size: 14px; background: #FFFFFF; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; background: #FFFFFF; font-variant-numeric: tabular-nums; }
   th {
     text-align: left;
     font-family: var(--font-mono);
@@ -578,21 +585,21 @@
   </div>
 </header>
 <main class="wrap">
-<div class="wrap" style="max-width:1060px;margin:0 auto;padding:32px 20px;"><h1>Obsidian Bases Rollup &amp; Chart Formula Builder</h1><p style="color:#c4c4d4;max-width:780px;">Choose a numeric metric, group-by field, and aggregation formula to preview a live inline SVG bar chart and generate a valid Obsidian <code>.base</code> rollup file.</p><nav style="display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 24px;"><a class="pill pill-ghost" href="/tools/">All Tools</a><a class="pill pill-ghost" href="/tools/vault-migrator/">Vault ZIP Migrator</a><a class="pill pill-ghost" href="/tools/dataview-to-bases/">Dataview to Bases</a><a class="pill pill-ghost" href="/tools/dataviewjs-to-bases/">DataviewJS Inspector</a><a class="pill pill-ghost" href="/tools/inline-to-frontmatter/">Inline to YAML</a><a class="pill pill-ghost" href="/tools/bases-playground/">Bases Playground</a><a class="pill pill-ghost" href="/tools/bases-dynamic-views/">Dynamic Views Builder</a><a class="pill pill-ghost" href="/tools/bases-calendar-builder/">Bases Calendar Builder</a><a class="pill pill-ghost" href="/tools/bases-kanban-builder/">Bases Kanban Builder</a><a class="pill pill-ghost" href="/tools/bases-chart-builder/" style="font-weight:700;border-color:#fff;color:#fff;">Bases Chart Builder</a><a class="pill pill-ghost" href="/tools/bibtex-batch-to-bases/">BibTeX to Bases</a><a class="pill pill-ghost" href="/tools/frontmatter-linter/">Frontmatter Linter</a><a class="pill pill-ghost" href="/tools/canvas-validator/">Canvas Validator</a><a class="pill pill-ghost" href="/tools/bases-maps-builder/">Maps Builder</a><a class="pill pill-ghost" href="/tools/bases-feed-builder/">Feed Builder</a><a class="pill pill-ghost" href="/benchmarks/">Benchmarks</a></nav><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px;">
-<div style="padding:18px;border:1px solid #303040;border-radius:10px;background:#121218;">
+<style>.vv-util-root{max-width:100%;}.vv-util-root *{min-width:0;}.vv-util-root button,.vv-util-root .pill,.vv-util-root input[type="text"],.vv-util-root input[type="number"],.vv-util-root input[type="search"],.vv-util-root select{min-height:48px;box-sizing:border-box;}.vv-util-root input,.vv-util-root select,.vv-util-root textarea{background:#FFFFFF;color:#111827;border:1px solid #E5E7EB;font-variant-numeric:tabular-nums;}.vv-util-root textarea[readonly],.vv-util-root pre{background:#F9FAFB;color:#111827;border:1px solid #E5E7EB;overflow-x:auto;font-variant-numeric:tabular-nums;}.vv-util-root table,.vv-util-root th,.vv-util-root td{font-variant-numeric:tabular-nums;}.vv-util-root label{color:#4B5563;font-weight:500;}@media(max-width:820px){.vv-util-root [style*="grid-template-columns:1fr 1fr"],.vv-util-root [style*="grid-template-columns:repeat(2"],.vv-util-root [style*="grid-template-columns:repeat(3"],.vv-util-root [style*="grid-template-columns:repeat(4"],.vv-util-root [style*="grid-template-columns:1.1fr"],.vv-util-root [style*="grid-template-columns:1.2fr"]{grid-template-columns:1fr !important;}}</style><div class="wrap vv-util-root" style="max-width:1060px;margin:0 auto;padding:32px 20px;"><h1>Obsidian Bases Rollup &amp; Chart Formula Builder</h1><p style="color:#4B5563;max-width:780px;">Choose a numeric metric, group-by field, and aggregation formula to preview a live inline SVG bar chart and generate a valid Obsidian <code>.base</code> rollup file.</p><nav style="display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 24px;"><a class="pill pill-ghost" href="/tools/">All Tools</a><a class="pill pill-ghost" href="/tools/vault-migrator/">Vault ZIP Migrator</a><a class="pill pill-ghost" href="/tools/dataview-to-bases/">Dataview to Bases</a><a class="pill pill-ghost" href="/tools/dataviewjs-to-bases/">DataviewJS Inspector</a><a class="pill pill-ghost" href="/tools/inline-to-frontmatter/">Inline to YAML</a><a class="pill pill-ghost" href="/tools/bases-playground/">Bases Playground</a><a class="pill pill-ghost" href="/tools/bases-dynamic-views/">Dynamic Views Builder</a><a class="pill pill-ghost" href="/tools/bases-calendar-builder/">Bases Calendar Builder</a><a class="pill pill-ghost" href="/tools/bases-kanban-builder/">Bases Kanban Builder</a><a class="pill pill-ghost" href="/tools/bases-chart-builder/" style="font-weight:600;background:#111827;border-color:#111827;color:#FFFFFF;">Bases Chart Builder</a><a class="pill pill-ghost" href="/tools/bibtex-batch-to-bases/">BibTeX to Bases</a><a class="pill pill-ghost" href="/tools/frontmatter-linter/">Frontmatter Linter</a><a class="pill pill-ghost" href="/tools/canvas-validator/">Canvas Validator</a><a class="pill pill-ghost" href="/tools/bases-maps-builder/">Maps Builder</a><a class="pill pill-ghost" href="/tools/bases-feed-builder/">Feed Builder</a><a class="pill pill-ghost" href="/benchmarks/">Benchmarks</a></nav><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px;">
+<div style="padding:18px;border:1px solid #E5E7EB;border-radius:10px;background:#FFFFFF;">
   <h2 style="margin:0 0 12px;font-size:1.05rem;">1. Configure Rollup &amp; Chart Formula</h2>
   <div style="display:grid;gap:12px;">
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
-      <div><label for="chFolder" style="display:block;font-size:0.86rem;color:#c4c4d4;margin-bottom:4px;">Vault Folder</label>
-        <input id="chFolder" type="text" value="Projects" style="width:100%;padding:9px 11px;border-radius:8px;border:1px solid #303040;background:#0e0e14;color:#f0f0f8;font-family:ui-monospace,monospace;font-size:13px;"></div>
-      <div><label for="chMetric" style="display:block;font-size:0.86rem;color:#c4c4d4;margin-bottom:4px;">Numeric Metric Property</label>
-        <input id="chMetric" type="text" value="budget" style="width:100%;padding:9px 11px;border-radius:8px;border:1px solid #303040;background:#0e0e14;color:#f0f0f8;font-family:ui-monospace,monospace;font-size:13px;"></div>
+      <div><label for="chFolder" style="display:block;font-size:0.86rem;color:#4B5563;margin-bottom:4px;">Vault Folder</label>
+        <input id="chFolder" type="text" value="Projects" style="width:100%;padding:10px 12px;min-height:48px;border-radius:8px;border:1px solid #E5E7EB;background:#FFFFFF;color:#111827;font-family:ui-monospace,monospace;font-size:13px;"></div>
+      <div><label for="chMetric" style="display:block;font-size:0.86rem;color:#4B5563;margin-bottom:4px;">Numeric Metric Property</label>
+        <input id="chMetric" type="text" value="budget" style="width:100%;padding:10px 12px;min-height:48px;border-radius:8px;border:1px solid #E5E7EB;background:#FFFFFF;color:#111827;font-family:ui-monospace,monospace;font-size:13px;"></div>
     </div>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
-      <div><label for="chGroup" style="display:block;font-size:0.86rem;color:#c4c4d4;margin-bottom:4px;">Group Field</label>
-        <input id="chGroup" type="text" value="category" style="width:100%;padding:9px 11px;border-radius:8px;border:1px solid #303040;background:#0e0e14;color:#f0f0f8;font-family:ui-monospace,monospace;font-size:13px;"></div>
-      <div><label for="chAgg" style="display:block;font-size:0.86rem;color:#c4c4d4;margin-bottom:4px;">Aggregation Formula</label>
-        <select id="chAgg" style="width:100%;padding:9px 11px;border-radius:8px;border:1px solid #303040;background:#0e0e14;color:#f0f0f8;font-size:13px;">
+      <div><label for="chGroup" style="display:block;font-size:0.86rem;color:#4B5563;margin-bottom:4px;">Group Field</label>
+        <input id="chGroup" type="text" value="category" style="width:100%;padding:10px 12px;min-height:48px;border-radius:8px;border:1px solid #E5E7EB;background:#FFFFFF;color:#111827;font-family:ui-monospace,monospace;font-size:13px;"></div>
+      <div><label for="chAgg" style="display:block;font-size:0.86rem;color:#4B5563;margin-bottom:4px;">Aggregation Formula</label>
+        <select id="chAgg" style="width:100%;padding:10px 12px;min-height:48px;border-radius:8px;border:1px solid #E5E7EB;background:#FFFFFF;color:#111827;font-size:13px;">
           <option value="Sum" selected>Sum</option>
           <option value="Average">Average</option>
           <option value="Count">Count</option>
@@ -600,26 +607,26 @@
           <option value="Min">Min</option>
         </select></div>
     </div>
-    <div><label for="chData" style="display:block;font-size:0.86rem;color:#c4c4d4;margin-bottom:4px;">Sample Frontmatter Rows (JSON for live SVG chart)</label>
-      <textarea id="chData" rows="6" style="width:100%;font-family:ui-monospace,monospace;font-size:12px;padding:10px;border-radius:8px;border:1px solid #303040;background:#0e0e14;color:#cbd5e1;">[{"category":"Engineering","budget":14500},{"category":"Engineering","budget":8200},{"category":"Design","budget":6400},{"category":"Research","budget":9800},{"category":"Operations","budget":4100},{"category":"Design","budget":3200}]</textarea></div>
+    <div><label for="chData" style="display:block;font-size:0.86rem;color:#4B5563;margin-bottom:4px;">Sample Frontmatter Rows (JSON for live SVG chart)</label>
+      <textarea id="chData" rows="6" style="width:100%;font-family:ui-monospace,monospace;font-size:12px;padding:10px;border-radius:8px;border:1px solid #E5E7EB;background:#FFFFFF;color:#4B5563;">[{"category":"Engineering","budget":14500},{"category":"Engineering","budget":8200},{"category":"Design","budget":6400},{"category":"Research","budget":9800},{"category":"Operations","budget":4100},{"category":"Design","budget":3200}]</textarea></div>
   </div>
   <div style="margin-top:14px;display:flex;flex-wrap:wrap;gap:10px;">
     <button id="chBuild" class="pill pill-primary" type="button">Generate .base &amp; Chart</button>
     <button id="chCopy" class="pill pill-ghost" type="button">Copy .base</button>
     <button id="chDownload" class="pill pill-ghost" type="button">Download .base</button>
   </div>
-  <div id="chMsg" style="margin-top:10px;font-size:0.85rem;color:#9fd3b8;"></div>
+  <div id="chMsg" style="margin-top:10px;font-size:0.85rem;color:#15803D;"></div>
 </div>
 <div>
   <strong style="display:block;margin-bottom:6px;">2. Live Inline SVG Bar Chart Preview</strong>
-  <div id="chChartBox" style="padding:14px;border:1px solid #303040;border-radius:10px;background:#0b0d12;margin-bottom:14px;overflow-x:auto;"></div>
+  <div id="chChartBox" style="padding:14px;border:1px solid #E5E7EB;border-radius:10px;background:#F9FAFB;margin-bottom:14px;overflow-x:auto;"></div>
   <label for="chOut" style="display:block;margin-bottom:6px;"><strong>3. Generated Obsidian Rollup &amp; Chart .base YAML</strong></label>
-  <textarea id="chOut" rows="16" readonly style="width:100%;font-family:ui-monospace,monospace;font-size:12.5px;padding:12px;border-radius:10px;border:1px solid #303040;background:#0b0d12;color:#d6f5e3;"></textarea>
+  <textarea id="chOut" rows="16" readonly style="width:100%;font-family:ui-monospace,monospace;font-size:12.5px;padding:12px;border-radius:10px;border:1px solid #E5E7EB;background:#F9FAFB;color:#111827;"></textarea>
 </div></div>
 <script>(function(){
   const clean=s=>(s||"").trim().replace(/[^\w.\-\/ ]/g,"");
   const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
-  const palette=["#60a5fa","#34d399","#a78bfa","#fbbf24","#f472b6","#38bdf8"];
+  const palette=["#111827","#2563EB","#0D9488","#D97706","#4B5563","#1D4ED8"];
   function aggregate(vals,fn){
     if(!vals.length)return 0;
     if(fn==="Count")return vals.length;
@@ -635,7 +642,7 @@
     const agg=chAgg.value||"Sum";
     let rows=[];
     try{rows=JSON.parse(chData.value||"[]");if(!Array.isArray(rows))rows=[];}
-    catch(e){chChartBox.innerHTML=`<div style="color:#fca5a5;font-size:13px;">Invalid JSON: ${esc(e.message)}</div>`;return;}
+    catch(e){chChartBox.innerHTML=`<div style="color:#B91C1C;font-size:13px;">Invalid JSON: ${esc(e.message)}</div>`;return;}
     const buckets=new Map();
     rows.forEach(r=>{
       const k=String(r[grp]??"Uncategorized");
@@ -652,9 +659,9 @@
       const y=18+i*rowH;
       const bw=Math.max(4,Math.round((s.value/maxVal)*barW));
       const col=palette[i%palette.length];
-      return `<text x="${padL-10}" y="${y+16}" text-anchor="end" fill="#d4d4e4" font-size="12" font-family="ui-sans-serif,system-ui,sans-serif">${esc(s.label.slice(0,15))}</text><rect x="${padL}" y="${y+3}" width="${bw}" height="18" rx="4" fill="${col}"/><text x="${padL+bw+8}" y="${y+16}" fill="#e5e7eb" font-size="12" font-family="ui-monospace,monospace">${esc(s.value.toLocaleString())}</text>`;
+      return `<text x="${padL-10}" y="${y+16}" text-anchor="end" fill="#4B5563" font-size="12" font-family="ui-sans-serif,system-ui,sans-serif">${esc(s.label.slice(0,15))}</text><rect x="${padL}" y="${y+3}" width="${bw}" height="18" rx="4" fill="${col}"/><text x="${padL+bw+8}" y="${y+16}" fill="#e5e7eb" font-size="12" font-family="ui-monospace,monospace">${esc(s.value.toLocaleString())}</text>`;
     }).join("");
-    chChartBox.innerHTML=`<div style="display:flex;justify-content:space-between;font-size:12px;color:#9ca3af;margin-bottom:8px;"><span>${esc(agg)}(${esc(metric)}) by ${esc(grp)}</span><span>Total: <strong style="color:#d6f5e3;">${esc(Math.round(totalVal*100)/100)}</strong> across ${series.length} groups</span></div><svg viewBox="0 0 ${w} ${h}" width="100%" role="img" aria-label="${esc(agg)} of ${esc(metric)} grouped by ${esc(grp)}" style="display:block;max-height:240px;">${bars}</svg>`;
+    chChartBox.innerHTML=`<div style="display:flex;justify-content:space-between;font-size:12px;color:#4B5563;margin-bottom:8px;"><span>${esc(agg)}(${esc(metric)}) by ${esc(grp)}</span><span>Total: <strong style="color:#111827;">${esc(Math.round(totalVal*100)/100)}</strong> across ${series.length} groups</span></div><svg viewBox="0 0 ${w} ${h}" width="100%" role="img" aria-label="${esc(agg)} of ${esc(metric)} grouped by ${esc(grp)}" style="display:block;max-height:240px;">${bars}</svg>`;
     const lines=[
       "# Generated locally with https://voidvera.com/tools/bases-chart-builder/ (MIT)",
       "filters:",
@@ -695,7 +702,7 @@
   chCopy.onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText(chOut.value);chMsg.textContent="Copied Rollup & Chart .base YAML.";if(window.gtag){gtag("event","free_tool_complete",{tool:"bases_chart_builder",action:"copy"});}};
   chDownload.onclick=()=>{const b=new Blob([chOut.value],{type:"text/yaml;charset=utf-8"});const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download="rollup-charts.base";a.click();chMsg.textContent="Downloaded rollup-charts.base.";if(window.gtag){gtag("event","free_tool_complete",{tool:"bases_chart_builder",action:"download"});}};
   build(false);
-})();</script><section style="margin:36px 0;padding:24px;border:1px solid #2b2b36;border-radius:12px;background:#121218;"><h2 style="margin:0 0 8px;font-size:1.25rem;">Want pre-wired analytics, finance, and KPI dashboards for Obsidian Bases?</h2><p style="margin:0 0 16px;color:#b8b8c8;">Grab all 15 Starter Vaults ($79 once) or try the Free Bases Lite Vault ($0+).</p><div style="display:flex;flex-wrap:wrap;gap:12px;"><a class="pill pill-primary" href="https://buy.polar.sh/polar_cl_3ttruck9UyF2SsuhKHFGTBfafPenr9XcxPYFu0NlffJ" data-cta="bases_chart_tool_polar_79" target="_blank" rel="noopener">Get All 15 Bases Starter Vaults ($79)</a><a class="pill pill-ghost" href="https://buy.polar.sh/polar_cl_ElXTJSljWyBo9Doo2axn8BH3SYqZ7ZnkA67iI3Y51jF" data-cta="bases_chart_tool_free_lite_polar" target="_blank" rel="noopener">Get Free Bases Lite Vault ($0+)</a><span style="font-size:0.82rem;color:#9ca3af;align-self:center;">Instant ZIP download via Polar · Lifetime updates · 100% local Markdown</span></div></section></div>
+})();</script><section style="margin:36px 0;padding:24px;border:1px solid #E5E7EB;border-radius:12px;background:#FFFFFF;"><h2 style="margin:0 0 8px;font-size:1.25rem;">Want pre-wired analytics, finance, and KPI dashboards for Obsidian Bases?</h2><p style="margin:0 0 16px;color:#4B5563;">Grab all 15 Starter Vaults ($79 once) or try the Free Bases Lite Vault ($0+).</p><div style="display:flex;flex-wrap:wrap;gap:12px;"><a class="pill pill-primary" href="https://buy.polar.sh/polar_cl_3ttruck9UyF2SsuhKHFGTBfafPenr9XcxPYFu0NlffJ" data-cta="bases_chart_tool_polar_79" target="_blank" rel="noopener">Get All 15 Bases Starter Vaults ($79)</a><a class="pill pill-ghost" href="https://buy.polar.sh/polar_cl_ElXTJSljWyBo9Doo2axn8BH3SYqZ7ZnkA67iI3Y51jF" data-cta="bases_chart_tool_free_lite_polar" target="_blank" rel="noopener">Get Free Bases Lite Vault ($0+)</a><span style="font-size:0.82rem;color:#4B5563;align-self:center;">Instant ZIP download via Polar · Lifetime updates · 100% local Markdown</span></div></section></div>
 </main>
 <footer>
   <div class="foot-in">

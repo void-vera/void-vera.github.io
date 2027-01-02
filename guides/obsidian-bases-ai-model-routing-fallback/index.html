@@ -28,20 +28,22 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Track Multi-Model LLM Routing and Fallback SLAs in Obsidian Bases", "description": "Monitor primary vs fallback LLM route ratios, circuit-breaker trips, timeout rates, and blended inference costs in Obsidian Bases.", "url": "https://voidvera.com/guides/obsidian-bases-ai-model-routing-fallback/", "image": "https://voidvera.com/assets/previews/bases-sla-monitor.png", "datePublished": "2027-01-02", "dateModified": "2027-01-02", "author": {"@type": "Organization", "name": "Void Vera Studio", "url": "https://voidvera.com/"}, "publisher": {"@type": "Organization", "name": "Void Vera Studio", "url": "https://voidvera.com/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://voidvera.com/guides/obsidian-bases-ai-model-routing-fallback/"}}</script>
 <style>
   :root {
-    --vv-bg: #FFFFFF;
-    --vv-surface: #FAFAFA;
-    --vv-surface-alt: #F4F4F5;
+    --vv-bg: #FAFAFA;
+    --vv-surface: #FFFFFF;
+    --vv-surface-alt: #F3F4F6;
     --vv-dark-bg: #09090B;
     --vv-dark-surface: #18181B;
     --vv-ink-text: #FAFAFA;
     --vv-ink-muted: #A1A1AA;
-    --vv-text: #09090B;
-    --vv-text-sec: #52525B;
-    --vv-text-muted: #63636E;
-    --vv-border: #E4E4E7;
-    --vv-border-strong: #D4D4D8;
-    --vv-accent: #09090B;
-    --vv-accent-hover: #27272A;
+    --vv-text: #111827;
+    --vv-text-sec: #4B5563;
+    --vv-text-muted: #6B7280;
+    --vv-border: #E5E7EB;
+    --vv-border-strong: #D1D5DB;
+    --vv-accent: #111827;
+    --vv-accent-hover: #1F2937;
+    --vv-accent-blue: #2563EB;
+    --vv-accent-blue-hover: #1D4ED8;
     --vv-accent-subtle: #F4F4F5;
     --vv-accent-dark: #FFFFFF;
     --vv-accent-dark-hover: #E4E4E7;
@@ -55,6 +57,8 @@
     --r-pill: 8px;
   }
   * { box-sizing: border-box; }
+  input, select, textarea { max-width: 100%; }
+  button, input[type="text"], input[type="number"], input[type="search"], select { min-height: 48px; }
   html { scroll-behavior: smooth; }
   body {
     margin: 0;
@@ -75,8 +79,7 @@
     position: sticky;
     top: 0;
     z-index: 40;
-    background: rgba(255, 255, 255, 0.92);
-    backdrop-filter: blur(12px);
+    background: #FFFFFF;
     border-bottom: 1px solid var(--vv-border);
   }
   .gnav-in {
@@ -119,7 +122,7 @@
   .nav-links a.cur { color: var(--vv-text); font-weight: 600; background: var(--vv-surface-alt); }
   .nav-links a.nav-cta {
     margin-left: 8px;
-    min-height: 38px;
+    min-height: 48px;
     padding: 0 14px;
     background: var(--vv-accent);
     color: #FFFFFF;
@@ -184,6 +187,8 @@
   }
   .pill-primary { background: var(--vv-accent); color: #FFFFFF; border-color: var(--vv-accent); }
   .pill-primary:hover { background: var(--vv-accent-hover); border-color: var(--vv-accent-hover); }
+  .pill-secondary { background: var(--vv-accent-blue); color: #FFFFFF; border-color: var(--vv-accent-blue); }
+  .pill-secondary:hover { background: var(--vv-accent-blue-hover); border-color: var(--vv-accent-blue-hover); }
   .pill-dark-primary { background: #FFFFFF; color: #09090B; border-color: #FFFFFF; font-weight: 600; }
   .pill-dark-primary:hover { background: #E4E4E7; border-color: #E4E4E7; }
   .pill-ghost { background: #FFFFFF; color: var(--vv-text); border-color: var(--vv-border-strong); }
@@ -366,6 +371,7 @@
   }
 
   .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .grid-2 > *, .grid-3 > * { min-width: 0; }
   .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
   .card {
     background: #FFFFFF;
@@ -418,15 +424,16 @@
   .text-link:hover { text-decoration-color: var(--vv-text); }
 
   .code-box {
-    background: var(--vv-dark-bg);
-    color: var(--vv-ink-text);
+    background: #FFFFFF;
+    color: var(--vv-text);
     border-radius: 10px;
     padding: 18px 20px;
     font-family: var(--font-mono);
     font-size: 13px;
     overflow-x: auto;
     line-height: 1.6;
-    border: 1px solid #27272A;
+    border: 1px solid var(--vv-border);
+    font-variant-numeric: tabular-nums;
   }
   pre.code-box { margin: 16px 0 22px; white-space: pre; max-width: 100%; }
   pre.code-box code { font-family: inherit; font-size: inherit; color: inherit; }
@@ -488,7 +495,7 @@
     border: 1px solid var(--vv-border);
   }
 
-  table { width: 100%; border-collapse: collapse; font-size: 14px; background: #FFFFFF; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; background: #FFFFFF; font-variant-numeric: tabular-nums; }
   th {
     text-align: left;
     font-family: var(--font-mono);

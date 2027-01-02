@@ -28,20 +28,22 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Void Vera open-source Obsidian Bases cookbooks and mirrors", "description": "Clone 8 public MIT Obsidian repositories across GitHub and GitLab with runnable .base templates, Dataview migration recipes, JSON Canvas 1.0 blueprints, and 10,000-note benchmarks.", "url": "https://voidvera.com/oss/", "dateModified": "2027-01-02", "publisher": {"@type": "Organization", "name": "Void Vera Studio", "url": "https://voidvera.com/", "sameAs": ["https://github.com/voidvera", "https://github.com/void-vera", "https://gitlab.com/void-vera", "https://github.com/void-vera/awesome-obsidian-bases", "https://github.com/void-vera/obsidian-bases-starter-kit", "https://voidvera.com/oss/"]}, "mainEntity": {"@type": "ItemList", "numberOfItems": 8, "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "SoftwareSourceCode", "name": "Awesome Obsidian Bases", "codeRepository": "https://github.com/void-vera/awesome-obsidian-bases", "license": "https://opensource.org/licenses/MIT", "description": "Curated Obsidian Bases formula cookbook, Dataview-to-Bases migration cheatsheet, runnable .base templates, and JSON Canvas 1.0 patterns.", "url": "https://github.com/void-vera/awesome-obsidian-bases"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "SoftwareSourceCode", "name": "Obsidian Bases Starter Kit", "codeRepository": "https://github.com/void-vera/obsidian-bases-starter-kit", "license": "https://opensource.org/licenses/MIT", "description": "Free local-first Obsidian Bases starter kit with pre-wired .base views for projects, reading lists, and weekly tasks.", "url": "https://github.com/void-vera/obsidian-bases-starter-kit"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "SoftwareSourceCode", "name": "Dataview to Bases Cookbook", "codeRepository": "https://gitlab.com/void-vera/obsidian-dataview-to-bases-cookbook", "license": "https://opensource.org/licenses/MIT", "description": "Over 60 exact Dataview DQL and DataviewJS to native Obsidian Bases (.base) migration recipes paired with 6 runnable templates.", "url": "https://gitlab.com/void-vera/obsidian-dataview-to-bases-cookbook"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "SoftwareSourceCode", "name": "JSON Canvas Blueprints", "codeRepository": "https://gitlab.com/void-vera/obsidian-json-canvas-blueprints", "license": "https://opensource.org/licenses/MIT", "description": "15 zero-overlap runnable JSON Canvas 1.0 architecture, SRE, UX, and research blueprints ready to open in Obsidian.", "url": "https://gitlab.com/void-vera/obsidian-json-canvas-blueprints"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "SoftwareSourceCode", "name": "Academic Research Stack", "codeRepository": "https://gitlab.com/void-vera/obsidian-academic-research-stack", "license": "https://opensource.org/licenses/MIT", "description": "Local-first Zotero, BibTeX, PRISMA screening, meta-analysis, IRB ethics, and grant milestone templates for Obsidian.", "url": "https://gitlab.com/void-vera/obsidian-academic-research-stack"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "SoftwareSourceCode", "name": "Vault Hygiene Benchmarks", "codeRepository": "https://gitlab.com/void-vera/obsidian-vault-hygiene-benchmarks", "license": "https://opensource.org/licenses/MIT", "description": "Synthetic 10,000-note Obsidian benchmark generator, YAML schema audit views, and large-vault tuning guides.", "url": "https://gitlab.com/void-vera/obsidian-vault-hygiene-benchmarks"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "SoftwareSourceCode", "name": "Obsidian Bases Finance Pack", "codeRepository": "https://gitlab.com/void-vera/obsidian-bases-finance-pack", "license": "https://opensource.org/licenses/MIT", "description": "5 runnable Obsidian Bases (.base) financial templates with 33 formulas and 16 views for SaaS MRR, runway, LTV/CAC, budget variance, and sales comp.", "url": "https://gitlab.com/void-vera/obsidian-bases-finance-pack"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "SoftwareSourceCode", "name": "Obsidian Bases Engineering OS", "codeRepository": "https://gitlab.com/void-vera/obsidian-bases-engineering-os", "license": "https://opensource.org/licenses/MIT", "description": "5 runnable Obsidian Bases (.base) engineering templates with 15 formulas and 16 views for DORA metrics, tech debt, ADRs, error budgets, and release trains.", "url": "https://gitlab.com/void-vera/obsidian-bases-engineering-os"}}]}}</script>
 <style>
   :root {
-    --vv-bg: #FFFFFF;
-    --vv-surface: #FAFAFA;
-    --vv-surface-alt: #F4F4F5;
+    --vv-bg: #FAFAFA;
+    --vv-surface: #FFFFFF;
+    --vv-surface-alt: #F3F4F6;
     --vv-dark-bg: #09090B;
     --vv-dark-surface: #18181B;
     --vv-ink-text: #FAFAFA;
     --vv-ink-muted: #A1A1AA;
-    --vv-text: #09090B;
-    --vv-text-sec: #52525B;
-    --vv-text-muted: #63636E;
-    --vv-border: #E4E4E7;
-    --vv-border-strong: #D4D4D8;
-    --vv-accent: #09090B;
-    --vv-accent-hover: #27272A;
+    --vv-text: #111827;
+    --vv-text-sec: #4B5563;
+    --vv-text-muted: #6B7280;
+    --vv-border: #E5E7EB;
+    --vv-border-strong: #D1D5DB;
+    --vv-accent: #111827;
+    --vv-accent-hover: #1F2937;
+    --vv-accent-blue: #2563EB;
+    --vv-accent-blue-hover: #1D4ED8;
     --vv-accent-subtle: #F4F4F5;
     --vv-accent-dark: #FFFFFF;
     --vv-accent-dark-hover: #E4E4E7;
@@ -55,6 +57,8 @@
     --r-pill: 8px;
   }
   * { box-sizing: border-box; }
+  input, select, textarea { max-width: 100%; }
+  button, input[type="text"], input[type="number"], input[type="search"], select { min-height: 48px; }
   html { scroll-behavior: smooth; }
   body {
     margin: 0;
@@ -75,8 +79,7 @@
     position: sticky;
     top: 0;
     z-index: 40;
-    background: rgba(255, 255, 255, 0.92);
-    backdrop-filter: blur(12px);
+    background: #FFFFFF;
     border-bottom: 1px solid var(--vv-border);
   }
   .gnav-in {
@@ -119,7 +122,7 @@
   .nav-links a.cur { color: var(--vv-text); font-weight: 600; background: var(--vv-surface-alt); }
   .nav-links a.nav-cta {
     margin-left: 8px;
-    min-height: 38px;
+    min-height: 48px;
     padding: 0 14px;
     background: var(--vv-accent);
     color: #FFFFFF;
@@ -184,6 +187,8 @@
   }
   .pill-primary { background: var(--vv-accent); color: #FFFFFF; border-color: var(--vv-accent); }
   .pill-primary:hover { background: var(--vv-accent-hover); border-color: var(--vv-accent-hover); }
+  .pill-secondary { background: var(--vv-accent-blue); color: #FFFFFF; border-color: var(--vv-accent-blue); }
+  .pill-secondary:hover { background: var(--vv-accent-blue-hover); border-color: var(--vv-accent-blue-hover); }
   .pill-dark-primary { background: #FFFFFF; color: #09090B; border-color: #FFFFFF; font-weight: 600; }
   .pill-dark-primary:hover { background: #E4E4E7; border-color: #E4E4E7; }
   .pill-ghost { background: #FFFFFF; color: var(--vv-text); border-color: var(--vv-border-strong); }
@@ -366,6 +371,7 @@
   }
 
   .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .grid-2 > *, .grid-3 > * { min-width: 0; }
   .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
   .card {
     background: #FFFFFF;
@@ -418,15 +424,16 @@
   .text-link:hover { text-decoration-color: var(--vv-text); }
 
   .code-box {
-    background: var(--vv-dark-bg);
-    color: var(--vv-ink-text);
+    background: #FFFFFF;
+    color: var(--vv-text);
     border-radius: 10px;
     padding: 18px 20px;
     font-family: var(--font-mono);
     font-size: 13px;
     overflow-x: auto;
     line-height: 1.6;
-    border: 1px solid #27272A;
+    border: 1px solid var(--vv-border);
+    font-variant-numeric: tabular-nums;
   }
   pre.code-box { margin: 16px 0 22px; white-space: pre; max-width: 100%; }
   pre.code-box code { font-family: inherit; font-size: inherit; color: inherit; }
@@ -488,7 +495,7 @@
     border: 1px solid var(--vv-border);
   }
 
-  table { width: 100%; border-collapse: collapse; font-size: 14px; background: #FFFFFF; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; background: #FFFFFF; font-variant-numeric: tabular-nums; }
   th {
     text-align: left;
     font-family: var(--font-mono);

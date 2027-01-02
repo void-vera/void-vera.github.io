@@ -28,20 +28,22 @@
 <script type="application/ld+json">{'@context': 'https://schema.org', '@type': 'WebApplication', 'name': 'Zotero BibTeX Batch to Obsidian Bases Vault Converter', 'url': 'https://voidvera.com/tools/bibtex-batch-to-bases/', 'dateModified': '2027-01-02', 'applicationCategory': 'DeveloperApplication', 'operatingSystem': 'Any', 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'}}</script>
 <style>
   :root {
-    --vv-bg: #FFFFFF;
-    --vv-surface: #FAFAFA;
-    --vv-surface-alt: #F4F4F5;
+    --vv-bg: #FAFAFA;
+    --vv-surface: #FFFFFF;
+    --vv-surface-alt: #F3F4F6;
     --vv-dark-bg: #09090B;
     --vv-dark-surface: #18181B;
     --vv-ink-text: #FAFAFA;
     --vv-ink-muted: #A1A1AA;
-    --vv-text: #09090B;
-    --vv-text-sec: #52525B;
-    --vv-text-muted: #63636E;
-    --vv-border: #E4E4E7;
-    --vv-border-strong: #D4D4D8;
-    --vv-accent: #09090B;
-    --vv-accent-hover: #27272A;
+    --vv-text: #111827;
+    --vv-text-sec: #4B5563;
+    --vv-text-muted: #6B7280;
+    --vv-border: #E5E7EB;
+    --vv-border-strong: #D1D5DB;
+    --vv-accent: #111827;
+    --vv-accent-hover: #1F2937;
+    --vv-accent-blue: #2563EB;
+    --vv-accent-blue-hover: #1D4ED8;
     --vv-accent-subtle: #F4F4F5;
     --vv-accent-dark: #FFFFFF;
     --vv-accent-dark-hover: #E4E4E7;
@@ -55,6 +57,8 @@
     --r-pill: 8px;
   }
   * { box-sizing: border-box; }
+  input, select, textarea { max-width: 100%; }
+  button, input[type="text"], input[type="number"], input[type="search"], select { min-height: 48px; }
   html { scroll-behavior: smooth; }
   body {
     margin: 0;
@@ -75,8 +79,7 @@
     position: sticky;
     top: 0;
     z-index: 40;
-    background: rgba(255, 255, 255, 0.92);
-    backdrop-filter: blur(12px);
+    background: #FFFFFF;
     border-bottom: 1px solid var(--vv-border);
   }
   .gnav-in {
@@ -119,7 +122,7 @@
   .nav-links a.cur { color: var(--vv-text); font-weight: 600; background: var(--vv-surface-alt); }
   .nav-links a.nav-cta {
     margin-left: 8px;
-    min-height: 38px;
+    min-height: 48px;
     padding: 0 14px;
     background: var(--vv-accent);
     color: #FFFFFF;
@@ -184,6 +187,8 @@
   }
   .pill-primary { background: var(--vv-accent); color: #FFFFFF; border-color: var(--vv-accent); }
   .pill-primary:hover { background: var(--vv-accent-hover); border-color: var(--vv-accent-hover); }
+  .pill-secondary { background: var(--vv-accent-blue); color: #FFFFFF; border-color: var(--vv-accent-blue); }
+  .pill-secondary:hover { background: var(--vv-accent-blue-hover); border-color: var(--vv-accent-blue-hover); }
   .pill-dark-primary { background: #FFFFFF; color: #09090B; border-color: #FFFFFF; font-weight: 600; }
   .pill-dark-primary:hover { background: #E4E4E7; border-color: #E4E4E7; }
   .pill-ghost { background: #FFFFFF; color: var(--vv-text); border-color: var(--vv-border-strong); }
@@ -366,6 +371,7 @@
   }
 
   .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .grid-2 > *, .grid-3 > * { min-width: 0; }
   .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
   .card {
     background: #FFFFFF;
@@ -418,15 +424,16 @@
   .text-link:hover { text-decoration-color: var(--vv-text); }
 
   .code-box {
-    background: var(--vv-dark-bg);
-    color: var(--vv-ink-text);
+    background: #FFFFFF;
+    color: var(--vv-text);
     border-radius: 10px;
     padding: 18px 20px;
     font-family: var(--font-mono);
     font-size: 13px;
     overflow-x: auto;
     line-height: 1.6;
-    border: 1px solid #27272A;
+    border: 1px solid var(--vv-border);
+    font-variant-numeric: tabular-nums;
   }
   pre.code-box { margin: 16px 0 22px; white-space: pre; max-width: 100%; }
   pre.code-box code { font-family: inherit; font-size: inherit; color: inherit; }
@@ -488,7 +495,7 @@
     border: 1px solid var(--vv-border);
   }
 
-  table { width: 100%; border-collapse: collapse; font-size: 14px; background: #FFFFFF; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; background: #FFFFFF; font-variant-numeric: tabular-nums; }
   th {
     text-align: left;
     font-family: var(--font-mono);
@@ -578,20 +585,20 @@
   </div>
 </header>
 <main class="wrap">
-<div class="wrap" style="max-width:1060px;margin:0 auto;padding:32px 20px;"><h1>Zotero BibTeX Batch to Obsidian Bases Vault Converter</h1><p style="color:#c4c4d4;max-width:780px;">Paste a multi-entry <code>.bib</code> export from Zotero or BibTeX. Converts every <code>@article</code>, <code>@book</code>, and <code>@inproceedings</code> entry into clean CSL-YAML notes plus an Academic <code>.base</code> view.</p><nav style="display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 24px;"><a class="pill pill-ghost" href="/tools/">All Tools</a><a class="pill pill-ghost" href="/tools/vault-migrator/">Vault ZIP Migrator</a><a class="pill pill-ghost" href="/tools/dataview-to-bases/">Dataview to Bases</a><a class="pill pill-ghost" href="/tools/dataviewjs-to-bases/">DataviewJS Inspector</a><a class="pill pill-ghost" href="/tools/inline-to-frontmatter/">Inline to YAML</a><a class="pill pill-ghost" href="/tools/bases-playground/">Bases Playground</a><a class="pill pill-ghost" href="/tools/bases-dynamic-views/">Dynamic Views Builder</a><a class="pill pill-ghost" href="/tools/bases-calendar-builder/">Bases Calendar Builder</a><a class="pill pill-ghost" href="/tools/bases-kanban-builder/">Bases Kanban Builder</a><a class="pill pill-ghost" href="/tools/bases-chart-builder/">Bases Chart Builder</a><a class="pill pill-ghost" href="/tools/bibtex-batch-to-bases/" style="font-weight:700;border-color:#fff;color:#fff;">BibTeX to Bases</a><a class="pill pill-ghost" href="/tools/frontmatter-linter/">Frontmatter Linter</a><a class="pill pill-ghost" href="/tools/canvas-validator/">Canvas Validator</a><a class="pill pill-ghost" href="/tools/bases-maps-builder/">Maps Builder</a><a class="pill pill-ghost" href="/tools/bases-feed-builder/">Feed Builder</a><a class="pill pill-ghost" href="/benchmarks/">Benchmarks</a></nav><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px;">
+<style>.vv-util-root{max-width:100%;}.vv-util-root *{min-width:0;}.vv-util-root button,.vv-util-root .pill,.vv-util-root input[type="text"],.vv-util-root input[type="number"],.vv-util-root input[type="search"],.vv-util-root select{min-height:48px;box-sizing:border-box;}.vv-util-root input,.vv-util-root select,.vv-util-root textarea{background:#FFFFFF;color:#111827;border:1px solid #E5E7EB;font-variant-numeric:tabular-nums;}.vv-util-root textarea[readonly],.vv-util-root pre{background:#F9FAFB;color:#111827;border:1px solid #E5E7EB;overflow-x:auto;font-variant-numeric:tabular-nums;}.vv-util-root table,.vv-util-root th,.vv-util-root td{font-variant-numeric:tabular-nums;}.vv-util-root label{color:#4B5563;font-weight:500;}@media(max-width:820px){.vv-util-root [style*="grid-template-columns:1fr 1fr"],.vv-util-root [style*="grid-template-columns:repeat(2"],.vv-util-root [style*="grid-template-columns:repeat(3"],.vv-util-root [style*="grid-template-columns:repeat(4"],.vv-util-root [style*="grid-template-columns:1.1fr"],.vv-util-root [style*="grid-template-columns:1.2fr"]{grid-template-columns:1fr !important;}}</style><div class="wrap vv-util-root" style="max-width:1060px;margin:0 auto;padding:32px 20px;"><h1>Zotero BibTeX Batch to Obsidian Bases Vault Converter</h1><p style="color:#4B5563;max-width:780px;">Paste a multi-entry <code>.bib</code> export from Zotero or BibTeX. Converts every <code>@article</code>, <code>@book</code>, and <code>@inproceedings</code> entry into clean CSL-YAML notes plus an Academic <code>.base</code> view.</p><nav style="display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 24px;"><a class="pill pill-ghost" href="/tools/">All Tools</a><a class="pill pill-ghost" href="/tools/vault-migrator/">Vault ZIP Migrator</a><a class="pill pill-ghost" href="/tools/dataview-to-bases/">Dataview to Bases</a><a class="pill pill-ghost" href="/tools/dataviewjs-to-bases/">DataviewJS Inspector</a><a class="pill pill-ghost" href="/tools/inline-to-frontmatter/">Inline to YAML</a><a class="pill pill-ghost" href="/tools/bases-playground/">Bases Playground</a><a class="pill pill-ghost" href="/tools/bases-dynamic-views/">Dynamic Views Builder</a><a class="pill pill-ghost" href="/tools/bases-calendar-builder/">Bases Calendar Builder</a><a class="pill pill-ghost" href="/tools/bases-kanban-builder/">Bases Kanban Builder</a><a class="pill pill-ghost" href="/tools/bases-chart-builder/">Bases Chart Builder</a><a class="pill pill-ghost" href="/tools/bibtex-batch-to-bases/" style="font-weight:600;background:#111827;border-color:#111827;color:#FFFFFF;">BibTeX to Bases</a><a class="pill pill-ghost" href="/tools/frontmatter-linter/">Frontmatter Linter</a><a class="pill pill-ghost" href="/tools/canvas-validator/">Canvas Validator</a><a class="pill pill-ghost" href="/tools/bases-maps-builder/">Maps Builder</a><a class="pill pill-ghost" href="/tools/bases-feed-builder/">Feed Builder</a><a class="pill pill-ghost" href="/benchmarks/">Benchmarks</a></nav><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px;">
 <div>
   <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px;">
     <div><label for="bibFolder"><strong>Target vault folder</strong></label>
-      <input id="bibFolder" value="Literature" style="width:100%;margin-top:6px;padding:9px;background:#0e0e14;color:#f0f0f8;border:1px solid #333;border-radius:8px;font-family:monospace;"/></div>
+      <input id="bibFolder" value="Literature" style="width:100%;margin-top:6px;padding:10px 12px;min-height:48px;background:#FFFFFF;color:#111827;border:1px solid #E5E7EB;border-radius:8px;font-family:monospace;"/></div>
     <div><label for="bibStatus"><strong>Default reading status</strong></label>
-      <select id="bibStatus" style="width:100%;margin-top:6px;padding:9px;background:#0e0e14;color:#f0f0f8;border:1px solid #333;border-radius:8px;">
+      <select id="bibStatus" style="width:100%;margin-top:6px;padding:10px 12px;min-height:48px;background:#FFFFFF;color:#111827;border:1px solid #E5E7EB;border-radius:8px;">
         <option value="to-read" selected>to-read</option>
         <option value="reading">reading</option>
         <option value="reviewed">reviewed</option>
       </select></div>
   </div>
   <label for="bibIn"><strong>Paste Zotero / BibTeX (.bib) file</strong></label>
-  <textarea id="bibIn" rows="14" style="width:100%;margin-top:6px;padding:12px;background:#0e0e14;color:#f0f0f8;border:1px solid #333;border-radius:8px;font-family:monospace;font-size:12px;">@article{vaswani2017attention,
+  <textarea id="bibIn" rows="14" style="width:100%;margin-top:6px;padding:12px;background:#FFFFFF;color:#111827;border:1px solid #E5E7EB;border-radius:8px;font-family:monospace;font-size:12px;">@article{vaswani2017attention,
   title = {Attention Is All You Need},
   author = {Vaswani, Ashish and Shazeer, Noam and Parmar, Niki},
   journal = {Advances in Neural Information Processing Systems},
@@ -624,19 +631,19 @@
     <button id="bibCopyBase" class="pill pill-ghost" type="button">Copy .base</button>
     <button id="bibDownBase" class="pill pill-ghost" type="button">Download .base</button>
   </div>
-  <p id="bibMsg" style="color:#9fd3b8;font-size:0.88rem;margin-top:10px;"></p>
+  <p id="bibMsg" style="color:#15803D;font-size:0.88rem;margin-top:10px;"></p>
 </div>
 <div>
   <label for="bibBaseOut"><strong>Academic Literature Review View (.base YAML)</strong></label>
-  <textarea id="bibBaseOut" rows="10" readonly style="width:100%;margin-top:6px;padding:12px;background:#0b0b10;color:#d6f5e3;border:1px solid #333;border-radius:8px;font-family:monospace;font-size:12px;"></textarea>
+  <textarea id="bibBaseOut" rows="10" readonly style="width:100%;margin-top:6px;padding:12px;background:#F9FAFB;color:#111827;border:1px solid #E5E7EB;border-radius:8px;font-family:monospace;font-size:12px;"></textarea>
   <label for="bibMdOut" style="display:block;margin-top:12px;"><strong>Generated CSL-YAML Frontmatter Notes</strong></label>
-  <textarea id="bibMdOut" rows="10" readonly style="width:100%;margin-top:6px;padding:12px;background:#0b0b10;color:#e5e7eb;border:1px solid #333;border-radius:8px;font-family:monospace;font-size:12px;"></textarea>
+  <textarea id="bibMdOut" rows="10" readonly style="width:100%;margin-top:6px;padding:12px;background:#F9FAFB;color:#111827;border:1px solid #E5E7EB;border-radius:8px;font-family:monospace;font-size:12px;"></textarea>
 </div>
 </div>
-<div style="margin-top:18px;padding:16px;border:1px solid #2b2b36;border-radius:10px;background:#0d0d13;">
+<div style="margin-top:18px;padding:16px;border:1px solid #E5E7EB;border-radius:10px;background:#FFFFFF;">
   <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
     <strong>Parsed BibTeX Entries</strong>
-    <span id="bibCount" style="font-size:0.85rem;color:#9fd3b8;"></span>
+    <span id="bibCount" style="font-size:0.85rem;color:#15803D;"></span>
   </div>
   <div id="bibTable" style="overflow-x:auto;"></div>
 </div>
@@ -770,14 +777,14 @@
     bibBaseOut.value=baseLines.join("\n")+"\n";
     bibCount.textContent=`${entries.length} BibTeX entr${entries.length===1?"y":"ies"} parsed`;
     if(!entries.length){
-      bibTable.innerHTML='<p style="color:#9ca3af;margin:0;font-size:13px;">Paste one or more @article, @book, or @inproceedings BibTeX entries above.</p>';
+      bibTable.innerHTML='<p style="color:#4B5563;margin:0;font-size:13px;">Paste one or more @article, @book, or @inproceedings BibTeX entries above.</p>';
     }else{
       const rows=entries.map(e=>{
         const f=e.fields,venue=f.journal||f.booktitle||f.publisher||"—";
         const firstA=(f.author||"—").split(/\s+and\s+/i)[0];
-        return `<tr><td style="padding:7px;border-bottom:1px solid #1e1e28;font-family:monospace;">${esc(e.key)}</td><td style="padding:7px;border-bottom:1px solid #1e1e28;">@${esc(e.type)}</td><td style="padding:7px;border-bottom:1px solid #1e1e28;">${esc(f.year||"—")}</td><td style="padding:7px;border-bottom:1px solid #1e1e28;">${esc(firstA)}</td><td style="padding:7px;border-bottom:1px solid #1e1e28;font-weight:600;">${esc(f.title||"—")}</td><td style="padding:7px;border-bottom:1px solid #1e1e28;color:#c4c4d4;">${esc(venue)}</td></tr>`;
+        return `<tr><td style="padding:7px;border-bottom:1px solid #E5E7EB;font-family:monospace;">${esc(e.key)}</td><td style="padding:7px;border-bottom:1px solid #E5E7EB;">@${esc(e.type)}</td><td style="padding:7px;border-bottom:1px solid #E5E7EB;">${esc(f.year||"—")}</td><td style="padding:7px;border-bottom:1px solid #E5E7EB;">${esc(firstA)}</td><td style="padding:7px;border-bottom:1px solid #E5E7EB;font-weight:600;">${esc(f.title||"—")}</td><td style="padding:7px;border-bottom:1px solid #E5E7EB;color:#4B5563;">${esc(venue)}</td></tr>`;
       }).join("");
-      bibTable.innerHTML=`<table style="width:100%;border-collapse:collapse;font-size:13px;"><thead><tr><th style="text-align:left;padding:7px;border-bottom:1px solid #2b2b36;">Citekey</th><th style="text-align:left;padding:7px;border-bottom:1px solid #2b2b36;">Type</th><th style="text-align:left;padding:7px;border-bottom:1px solid #2b2b36;">Year</th><th style="text-align:left;padding:7px;border-bottom:1px solid #2b2b36;">First Author</th><th style="text-align:left;padding:7px;border-bottom:1px solid #2b2b36;">Title</th><th style="text-align:left;padding:7px;border-bottom:1px solid #2b2b36;">Venue</th></tr></thead><tbody>${rows}</tbody></table>`;
+      bibTable.innerHTML=`<table style="width:100%;border-collapse:collapse;font-size:13px;"><thead><tr><th style="text-align:left;padding:7px;border-bottom:1px solid #E5E7EB;">Citekey</th><th style="text-align:left;padding:7px;border-bottom:1px solid #E5E7EB;">Type</th><th style="text-align:left;padding:7px;border-bottom:1px solid #E5E7EB;">Year</th><th style="text-align:left;padding:7px;border-bottom:1px solid #E5E7EB;">First Author</th><th style="text-align:left;padding:7px;border-bottom:1px solid #E5E7EB;">Title</th><th style="text-align:left;padding:7px;border-bottom:1px solid #E5E7EB;">Venue</th></tr></thead><tbody>${rows}</tbody></table>`;
     }
     bibMsg.textContent=`Converted ${entries.length} BibTeX entr${entries.length===1?"y":"ies"} to CSL-YAML notes + Academic .base view.`;
     if(track&&window.gtag){gtag("event","free_tool_complete",{tool:"bibtex_batch_to_bases",entries:entries.length});}
@@ -789,7 +796,7 @@
   bibCopyBase.onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText(bibBaseOut.value);bibMsg.textContent="Copied Academic .base YAML.";if(window.gtag){gtag("event","free_tool_complete",{tool:"bibtex_batch_to_bases",action:"copy_base"});}};
   bibDownBase.onclick=()=>{const b=new Blob([bibBaseOut.value],{type:"text/yaml;charset=utf-8"});const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download="literature-review.base";a.click();bibMsg.textContent="Downloaded literature-review.base.";if(window.gtag){gtag("event","free_tool_complete",{tool:"bibtex_batch_to_bases",action:"download_base"});}};
   build(false);
-})();</script><section style="margin:36px 0;padding:24px;border:1px solid #2b2b36;border-radius:12px;background:#121218;"><h2 style="margin:0 0 8px;font-size:1.25rem;">Building a complete academic literature vault in Obsidian Bases?</h2><p style="margin:0 0 16px;color:#b8b8c8;">Get all 15 Starter Vaults ($79 once) or start with the Free Bases Lite Vault ($0+).</p><div style="display:flex;flex-wrap:wrap;gap:12px;"><a class="pill pill-primary" href="https://buy.polar.sh/polar_cl_3ttruck9UyF2SsuhKHFGTBfafPenr9XcxPYFu0NlffJ" data-cta="bibtex_batch_to_bases_tool_polar_79" target="_blank" rel="noopener">Get All 15 Bases Starter Vaults ($79)</a><a class="pill pill-ghost" href="https://buy.polar.sh/polar_cl_ElXTJSljWyBo9Doo2axn8BH3SYqZ7ZnkA67iI3Y51jF" data-cta="bibtex_batch_to_bases_tool_free_lite_polar" target="_blank" rel="noopener">Get Free Bases Lite Vault ($0+)</a><span style="font-size:0.82rem;color:#9ca3af;align-self:center;">Instant ZIP download via Polar · Lifetime updates · 100% local Markdown</span></div></section></div>
+})();</script><section style="margin:36px 0;padding:24px;border:1px solid #E5E7EB;border-radius:12px;background:#FFFFFF;"><h2 style="margin:0 0 8px;font-size:1.25rem;">Building a complete academic literature vault in Obsidian Bases?</h2><p style="margin:0 0 16px;color:#4B5563;">Get all 15 Starter Vaults ($79 once) or start with the Free Bases Lite Vault ($0+).</p><div style="display:flex;flex-wrap:wrap;gap:12px;"><a class="pill pill-primary" href="https://buy.polar.sh/polar_cl_3ttruck9UyF2SsuhKHFGTBfafPenr9XcxPYFu0NlffJ" data-cta="bibtex_batch_to_bases_tool_polar_79" target="_blank" rel="noopener">Get All 15 Bases Starter Vaults ($79)</a><a class="pill pill-ghost" href="https://buy.polar.sh/polar_cl_ElXTJSljWyBo9Doo2axn8BH3SYqZ7ZnkA67iI3Y51jF" data-cta="bibtex_batch_to_bases_tool_free_lite_polar" target="_blank" rel="noopener">Get Free Bases Lite Vault ($0+)</a><span style="font-size:0.82rem;color:#4B5563;align-self:center;">Instant ZIP download via Polar · Lifetime updates · 100% local Markdown</span></div></section></div>
 </main>
 <footer>
   <div class="foot-in">

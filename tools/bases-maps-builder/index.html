@@ -28,20 +28,22 @@
 <script type="application/ld+json">{'@context': 'https://schema.org', '@type': 'WebApplication', 'name': 'Obsidian Bases Maps & Geo Coordinates View Builder', 'url': 'https://voidvera.com/tools/bases-maps-builder/', 'dateModified': '2027-01-02', 'applicationCategory': 'DeveloperApplication', 'operatingSystem': 'Any', 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'}}</script>
 <style>
   :root {
-    --vv-bg: #FFFFFF;
-    --vv-surface: #FAFAFA;
-    --vv-surface-alt: #F4F4F5;
+    --vv-bg: #FAFAFA;
+    --vv-surface: #FFFFFF;
+    --vv-surface-alt: #F3F4F6;
     --vv-dark-bg: #09090B;
     --vv-dark-surface: #18181B;
     --vv-ink-text: #FAFAFA;
     --vv-ink-muted: #A1A1AA;
-    --vv-text: #09090B;
-    --vv-text-sec: #52525B;
-    --vv-text-muted: #63636E;
-    --vv-border: #E4E4E7;
-    --vv-border-strong: #D4D4D8;
-    --vv-accent: #09090B;
-    --vv-accent-hover: #27272A;
+    --vv-text: #111827;
+    --vv-text-sec: #4B5563;
+    --vv-text-muted: #6B7280;
+    --vv-border: #E5E7EB;
+    --vv-border-strong: #D1D5DB;
+    --vv-accent: #111827;
+    --vv-accent-hover: #1F2937;
+    --vv-accent-blue: #2563EB;
+    --vv-accent-blue-hover: #1D4ED8;
     --vv-accent-subtle: #F4F4F5;
     --vv-accent-dark: #FFFFFF;
     --vv-accent-dark-hover: #E4E4E7;
@@ -55,6 +57,8 @@
     --r-pill: 8px;
   }
   * { box-sizing: border-box; }
+  input, select, textarea { max-width: 100%; }
+  button, input[type="text"], input[type="number"], input[type="search"], select { min-height: 48px; }
   html { scroll-behavior: smooth; }
   body {
     margin: 0;
@@ -75,8 +79,7 @@
     position: sticky;
     top: 0;
     z-index: 40;
-    background: rgba(255, 255, 255, 0.92);
-    backdrop-filter: blur(12px);
+    background: #FFFFFF;
     border-bottom: 1px solid var(--vv-border);
   }
   .gnav-in {
@@ -119,7 +122,7 @@
   .nav-links a.cur { color: var(--vv-text); font-weight: 600; background: var(--vv-surface-alt); }
   .nav-links a.nav-cta {
     margin-left: 8px;
-    min-height: 38px;
+    min-height: 48px;
     padding: 0 14px;
     background: var(--vv-accent);
     color: #FFFFFF;
@@ -184,6 +187,8 @@
   }
   .pill-primary { background: var(--vv-accent); color: #FFFFFF; border-color: var(--vv-accent); }
   .pill-primary:hover { background: var(--vv-accent-hover); border-color: var(--vv-accent-hover); }
+  .pill-secondary { background: var(--vv-accent-blue); color: #FFFFFF; border-color: var(--vv-accent-blue); }
+  .pill-secondary:hover { background: var(--vv-accent-blue-hover); border-color: var(--vv-accent-blue-hover); }
   .pill-dark-primary { background: #FFFFFF; color: #09090B; border-color: #FFFFFF; font-weight: 600; }
   .pill-dark-primary:hover { background: #E4E4E7; border-color: #E4E4E7; }
   .pill-ghost { background: #FFFFFF; color: var(--vv-text); border-color: var(--vv-border-strong); }
@@ -366,6 +371,7 @@
   }
 
   .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .grid-2 > *, .grid-3 > * { min-width: 0; }
   .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
   .card {
     background: #FFFFFF;
@@ -418,15 +424,16 @@
   .text-link:hover { text-decoration-color: var(--vv-text); }
 
   .code-box {
-    background: var(--vv-dark-bg);
-    color: var(--vv-ink-text);
+    background: #FFFFFF;
+    color: var(--vv-text);
     border-radius: 10px;
     padding: 18px 20px;
     font-family: var(--font-mono);
     font-size: 13px;
     overflow-x: auto;
     line-height: 1.6;
-    border: 1px solid #27272A;
+    border: 1px solid var(--vv-border);
+    font-variant-numeric: tabular-nums;
   }
   pre.code-box { margin: 16px 0 22px; white-space: pre; max-width: 100%; }
   pre.code-box code { font-family: inherit; font-size: inherit; color: inherit; }
@@ -488,7 +495,7 @@
     border: 1px solid var(--vv-border);
   }
 
-  table { width: 100%; border-collapse: collapse; font-size: 14px; background: #FFFFFF; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; background: #FFFFFF; font-variant-numeric: tabular-nums; }
   th {
     text-align: left;
     font-family: var(--font-mono);
@@ -578,14 +585,14 @@
   </div>
 </header>
 <main class="wrap">
-<div class="wrap" style="max-width:1060px;margin:0 auto;padding:32px 20px;"><h1>Obsidian Bases Maps &amp; Geo Coordinates View Builder</h1><p style="color:#c4c4d4;max-width:780px;">Validate latitude and longitude frontmatter properties, preview map pins locally, and export a clean Obsidian <code>.base</code> geo index file.</p><nav style="display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 24px;"><a class="pill pill-ghost" href="/tools/">All Tools</a><a class="pill pill-ghost" href="/tools/vault-migrator/">Vault ZIP Migrator</a><a class="pill pill-ghost" href="/tools/dataview-to-bases/">Dataview to Bases</a><a class="pill pill-ghost" href="/tools/dataviewjs-to-bases/">DataviewJS Inspector</a><a class="pill pill-ghost" href="/tools/inline-to-frontmatter/">Inline to YAML</a><a class="pill pill-ghost" href="/tools/bases-playground/">Bases Playground</a><a class="pill pill-ghost" href="/tools/bases-dynamic-views/">Dynamic Views Builder</a><a class="pill pill-ghost" href="/tools/bases-calendar-builder/">Bases Calendar Builder</a><a class="pill pill-ghost" href="/tools/bases-kanban-builder/">Bases Kanban Builder</a><a class="pill pill-ghost" href="/tools/bases-chart-builder/">Bases Chart Builder</a><a class="pill pill-ghost" href="/tools/bibtex-batch-to-bases/">BibTeX to Bases</a><a class="pill pill-ghost" href="/tools/frontmatter-linter/">Frontmatter Linter</a><a class="pill pill-ghost" href="/tools/canvas-validator/">Canvas Validator</a><a class="pill pill-ghost" href="/tools/bases-maps-builder/" style="font-weight:700;border-color:#fff;color:#fff;">Maps Builder</a><a class="pill pill-ghost" href="/tools/bases-feed-builder/">Feed Builder</a><a class="pill pill-ghost" href="/benchmarks/">Benchmarks</a></nav><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;">
+<style>.vv-util-root{max-width:100%;}.vv-util-root *{min-width:0;}.vv-util-root button,.vv-util-root .pill,.vv-util-root input[type="text"],.vv-util-root input[type="number"],.vv-util-root input[type="search"],.vv-util-root select{min-height:48px;box-sizing:border-box;}.vv-util-root input,.vv-util-root select,.vv-util-root textarea{background:#FFFFFF;color:#111827;border:1px solid #E5E7EB;font-variant-numeric:tabular-nums;}.vv-util-root textarea[readonly],.vv-util-root pre{background:#F9FAFB;color:#111827;border:1px solid #E5E7EB;overflow-x:auto;font-variant-numeric:tabular-nums;}.vv-util-root table,.vv-util-root th,.vv-util-root td{font-variant-numeric:tabular-nums;}.vv-util-root label{color:#4B5563;font-weight:500;}@media(max-width:820px){.vv-util-root [style*="grid-template-columns:1fr 1fr"],.vv-util-root [style*="grid-template-columns:repeat(2"],.vv-util-root [style*="grid-template-columns:repeat(3"],.vv-util-root [style*="grid-template-columns:repeat(4"],.vv-util-root [style*="grid-template-columns:1.1fr"],.vv-util-root [style*="grid-template-columns:1.2fr"]{grid-template-columns:1fr !important;}}</style><div class="wrap vv-util-root" style="max-width:1060px;margin:0 auto;padding:32px 20px;"><h1>Obsidian Bases Maps &amp; Geo Coordinates View Builder</h1><p style="color:#4B5563;max-width:780px;">Validate latitude and longitude frontmatter properties, preview map pins locally, and export a clean Obsidian <code>.base</code> geo index file.</p><nav style="display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 24px;"><a class="pill pill-ghost" href="/tools/">All Tools</a><a class="pill pill-ghost" href="/tools/vault-migrator/">Vault ZIP Migrator</a><a class="pill pill-ghost" href="/tools/dataview-to-bases/">Dataview to Bases</a><a class="pill pill-ghost" href="/tools/dataviewjs-to-bases/">DataviewJS Inspector</a><a class="pill pill-ghost" href="/tools/inline-to-frontmatter/">Inline to YAML</a><a class="pill pill-ghost" href="/tools/bases-playground/">Bases Playground</a><a class="pill pill-ghost" href="/tools/bases-dynamic-views/">Dynamic Views Builder</a><a class="pill pill-ghost" href="/tools/bases-calendar-builder/">Bases Calendar Builder</a><a class="pill pill-ghost" href="/tools/bases-kanban-builder/">Bases Kanban Builder</a><a class="pill pill-ghost" href="/tools/bases-chart-builder/">Bases Chart Builder</a><a class="pill pill-ghost" href="/tools/bibtex-batch-to-bases/">BibTeX to Bases</a><a class="pill pill-ghost" href="/tools/frontmatter-linter/">Frontmatter Linter</a><a class="pill pill-ghost" href="/tools/canvas-validator/">Canvas Validator</a><a class="pill pill-ghost" href="/tools/bases-maps-builder/" style="font-weight:600;background:#111827;border-color:#111827;color:#FFFFFF;">Maps Builder</a><a class="pill pill-ghost" href="/tools/bases-feed-builder/">Feed Builder</a><a class="pill pill-ghost" href="/benchmarks/">Benchmarks</a></nav><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;">
   <div style="display:flex;flex-direction:column;gap:12px;">
-    <label style="font-size:0.88rem;color:#c4c4d4;">Folder Filter<input id="mpFolder" value="Places" style="width:100%;margin-top:4px;padding:9px;border-radius:8px;border:1px solid #303040;background:#0b0d12;color:#fff;"></label>
+    <label style="font-size:0.88rem;color:#4B5563;">Folder Filter<input id="mpFolder" value="Places" style="width:100%;margin-top:4px;padding:9px;border-radius:8px;border:1px solid #E5E7EB;background:#F9FAFB;color:#fff;"></label>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
-      <label style="font-size:0.88rem;color:#c4c4d4;">Latitude Key<input id="mpLat" value="lat" style="width:100%;margin-top:4px;padding:9px;border-radius:8px;border:1px solid #303040;background:#0b0d12;color:#fff;"></label>
-      <label style="font-size:0.88rem;color:#c4c4d4;">Longitude Key<input id="mpLng" value="lng" style="width:100%;margin-top:4px;padding:9px;border-radius:8px;border:1px solid #303040;background:#0b0d12;color:#fff;"></label>
+      <label style="font-size:0.88rem;color:#4B5563;">Latitude Key<input id="mpLat" value="lat" style="width:100%;margin-top:4px;padding:9px;border-radius:8px;border:1px solid #E5E7EB;background:#F9FAFB;color:#fff;"></label>
+      <label style="font-size:0.88rem;color:#4B5563;">Longitude Key<input id="mpLng" value="lng" style="width:100%;margin-top:4px;padding:9px;border-radius:8px;border:1px solid #E5E7EB;background:#F9FAFB;color:#fff;"></label>
     </div>
-    <label style="font-size:0.88rem;color:#c4c4d4;">Sample Coordinates (Name, Lat, Lng, Category)<textarea id="mpSample" rows="5" style="width:100%;margin-top:4px;padding:9px;border-radius:8px;border:1px solid #303040;background:#0b0d12;color:#e5e7eb;font-family:monospace;font-size:12.5px;">Kyoto Lab, 35.0116, 135.7681, Research
+    <label style="font-size:0.88rem;color:#4B5563;">Sample Coordinates (Name, Lat, Lng, Category)<textarea id="mpSample" rows="5" style="width:100%;margin-top:4px;padding:9px;border-radius:8px;border:1px solid #E5E7EB;background:#F9FAFB;color:#111827;font-family:monospace;font-size:12.5px;">Kyoto Lab, 35.0116, 135.7681, Research
 Zurich Hub, 47.3769, 8.5417, Conference
 Austin Office, 30.2672, -97.7431, Client
 London Archive, 51.5072, -0.1276, Library</textarea></label>
@@ -594,13 +601,13 @@ London Archive, 51.5072, -0.1276, Library</textarea></label>
       <button id="mpCopy" class="pill pill-ghost" type="button">Copy YAML</button>
       <button id="mpDown" class="pill pill-ghost" type="button">Download .base</button>
     </div>
-    <div id="mpMsg" style="font-size:0.85rem;color:#9fd3b8;"></div>
+    <div id="mpMsg" style="font-size:0.85rem;color:#15803D;"></div>
   </div>
   <div style="display:flex;flex-direction:column;gap:12px;">
     <strong>Live Coordinate Pin Preview</strong>
-    <div id="mpSvg" style="min-height:160px;padding:12px;border-radius:10px;border:1px solid #303040;background:#0b0d12;"></div>
+    <div id="mpSvg" style="min-height:160px;padding:12px;border-radius:10px;border:1px solid #E5E7EB;background:#F9FAFB;"></div>
     <strong>Generated Obsidian .base YAML</strong>
-    <textarea id="mpOut" rows="11" readonly style="width:100%;padding:10px;border-radius:10px;border:1px solid #303040;background:#0b0d12;color:#c7f9cc;font-family:monospace;font-size:12.5px;"></textarea>
+    <textarea id="mpOut" rows="11" readonly style="width:100%;padding:10px;border-radius:10px;border:1px solid #E5E7EB;background:#F9FAFB;color:#111827;font-family:monospace;font-size:12.5px;"></textarea>
   </div>
 </div>
 <script>(function(){
@@ -637,9 +644,9 @@ London Archive, 51.5072, -0.1276, Library</textarea></label>
     const pins=pts.map(p=>{
       const x=((Number(p[2])+180)/360)*420;
       const y=((90-Number(p[1]))/180)*150;
-      return `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="5" fill="#86efac"/><text x="${(x+7).toFixed(1)}" y="${(y+4).toFixed(1)}" fill="#e5e7eb" font-size="11">${esc(p[0])}</text>`;
+      return `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="5" fill="#2563EB"/><text x="${(x+7).toFixed(1)}" y="${(y+4).toFixed(1)}" fill="#111827" font-size="11">${esc(p[0])}</text>`;
     }).join("");
-    mpSvg.innerHTML=`<svg viewBox="0 0 460 160" style="width:100%;height:150px;display:block;"><rect width="460" height="160" rx="8" fill="#12141c"/><line x1="0" y1="80" x2="460" y2="80" stroke="#232736" stroke-dasharray="4 4"/><line x1="210" y1="0" x2="210" y2="160" stroke="#232736" stroke-dasharray="4 4"/>${pins}</svg>`;
+    mpSvg.innerHTML=`<svg viewBox="0 0 460 160" style="width:100%;height:150px;display:block;"><rect width="460" height="160" rx="8" fill="#F9FAFB"/><line x1="0" y1="80" x2="460" y2="80" stroke="#E5E7EB" stroke-dasharray="4 4"/><line x1="210" y1="0" x2="210" y2="160" stroke="#E5E7EB" stroke-dasharray="4 4"/>${pins}</svg>`;
     mpMsg.textContent=`Validated ${pts.length} geo coordinates for "${folder}".`;
     if(track&&window.gtag){gtag("event","free_tool_complete",{tool:"bases_maps_builder",pins:pts.length});}
   }
@@ -648,7 +655,7 @@ London Archive, 51.5072, -0.1276, Library</textarea></label>
   mpCopy.onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText(mpOut.value);mpMsg.textContent="Copied Map .base YAML.";if(window.gtag){gtag("event","free_tool_complete",{tool:"bases_maps_builder",action:"copy"});}};
   mpDown.onclick=()=>{const b=new Blob([mpOut.value],{type:"text/yaml;charset=utf-8"});const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download="places-map.base";a.click();mpMsg.textContent="Downloaded places-map.base.";if(window.gtag){gtag("event","free_tool_complete",{tool:"bases_maps_builder",action:"download"});}};
   build(false);
-})();</script><section style="margin:36px 0;padding:24px;border:1px solid #2b2b36;border-radius:12px;background:#121218;"><h2 style="margin:0 0 8px;font-size:1.25rem;">Want 15 pre-wired Obsidian Bases vaults ready in 30 seconds?</h2><p style="margin:0 0 16px;color:#b8b8c8;">Unlock all 15 Starter Vaults ($79 once) or grab the Free Bases Lite Vault ($0+).</p><div style="display:flex;flex-wrap:wrap;gap:12px;"><a class="pill pill-primary" href="https://buy.polar.sh/polar_cl_3ttruck9UyF2SsuhKHFGTBfafPenr9XcxPYFu0NlffJ" data-cta="bases_maps_tool_polar_79" target="_blank" rel="noopener">Get All 15 Bases Starter Vaults ($79)</a><a class="pill pill-ghost" href="https://buy.polar.sh/polar_cl_ElXTJSljWyBo9Doo2axn8BH3SYqZ7ZnkA67iI3Y51jF" data-cta="bases_maps_tool_free_lite_polar" target="_blank" rel="noopener">Get Free Bases Lite Vault ($0+)</a><span style="font-size:0.82rem;color:#9ca3af;align-self:center;">Instant ZIP download via Polar · Lifetime updates · 100% local Markdown</span></div></section></div>
+})();</script><section style="margin:36px 0;padding:24px;border:1px solid #E5E7EB;border-radius:12px;background:#FFFFFF;"><h2 style="margin:0 0 8px;font-size:1.25rem;">Want 15 pre-wired Obsidian Bases vaults ready in 30 seconds?</h2><p style="margin:0 0 16px;color:#4B5563;">Unlock all 15 Starter Vaults ($79 once) or grab the Free Bases Lite Vault ($0+).</p><div style="display:flex;flex-wrap:wrap;gap:12px;"><a class="pill pill-primary" href="https://buy.polar.sh/polar_cl_3ttruck9UyF2SsuhKHFGTBfafPenr9XcxPYFu0NlffJ" data-cta="bases_maps_tool_polar_79" target="_blank" rel="noopener">Get All 15 Bases Starter Vaults ($79)</a><a class="pill pill-ghost" href="https://buy.polar.sh/polar_cl_ElXTJSljWyBo9Doo2axn8BH3SYqZ7ZnkA67iI3Y51jF" data-cta="bases_maps_tool_free_lite_polar" target="_blank" rel="noopener">Get Free Bases Lite Vault ($0+)</a><span style="font-size:0.82rem;color:#4B5563;align-self:center;">Instant ZIP download via Polar · Lifetime updates · 100% local Markdown</span></div></section></div>
 </main>
 <footer>
   <div class="foot-in">
