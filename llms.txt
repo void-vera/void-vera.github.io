@@ -26,10 +26,14 @@
 - [Academic Lab Net-30 PO Invoice Generator](https://voidvera.com/academic-lab/invoice/): Self-serve procurement PDF invoices for $249 University Lab (15 seats) and $490 Department or Multi-Lab (50 seats) licenses.
 - [Academic Lab Net-30 PO & Vendor Info Packet](https://voidvera.com/academic-lab/po-packet/): Print-ready W-9, vendor onboarding, security checklist, and Net-30 PO packet for university procurement teams.
 
+## Technical Comparisons
+
+- [Obsidian Bases vs Dataview vs Notion Comparison](https://voidvera.com/compare/): Technical comparison across Bases, Dataview, Notion, Zotero, Readwise, and Academic Lab PO procurement.
+- [Obsidian Bases vs Notion Databases Comparison](https://voidvera.com/compare/obsidian-bases-vs-notion/): Side-by-side local-first comparison of Obsidian Bases and Notion Databases with offline CSV migration and lab PO pricing.
+
 ## Open-Source Distribution & Direct Package Mirrors
 
 - [1-Click Obsidian BRAT Beta Plugins](https://voidvera.com/brat/): Install Void Vera MIT flagship plugins directly via Obsidian BRAT with verified GitHub Release assets.
-- [Obsidian Bases vs Dataview vs Notion Comparison](https://voidvera.com/compare/): Technical comparison across Bases, Dataview, Notion, Zotero, Readwise, and Academic Lab PO procurement.
 - [GitHub Organization & Repositories](https://github.com/voidvera): Official Void Vera GitHub organization and MIT release repositories.
 - [GitLab Mirrors & 420/420 SHA-256 Package Registry](https://gitlab.com/void-vera): Direct 1-click SHA-256 verified ZIP downloads and CI-tested source repos for all 420 plugins.
 - [Methodology & 10-Gate QA Pipeline](https://voidvera.com/methodology/): Full Ubuntu Obsidian v1.16.2 E2E test and zero-telemetry audit protocol.
