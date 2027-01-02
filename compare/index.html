@@ -25,7 +25,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
-<script type="application/ld+json">{'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': 'How do I migrate from Obsidian Dataview to native Obsidian Bases?', 'acceptedAnswer': {'@type': 'Answer', 'text': 'Use the free offline converter at https://voidvera.com/tools/dataview-to-bases/ or the MIT Bases Dataview Migrator plugin to convert DQL tables into native .base YAML views.'}}, {'@type': 'Question', 'name': 'Are Void Vera Starter Vaults completely offline?', 'acceptedAnswer': {'@type': 'Answer', 'text': 'Yes. All 15 paid Starter Vaults and the Free Bases Lite Vault are 100% local Markdown, YAML, and .base files with zero telemetry or cloud lock-in.'}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I migrate from Obsidian Dataview to native Obsidian Bases?", "acceptedAnswer": {"@type": "Answer", "text": "Use the free offline converter at https://voidvera.com/tools/dataview-to-bases/ or the MIT Bases Dataview Migrator plugin to convert DQL tables into native .base YAML views."}}, {"@type": "Question", "name": "Are Void Vera Starter Vaults completely offline?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. All 15 paid Starter Vaults and the Free Bases Lite Vault are 100% local Markdown, YAML, and .base files with zero telemetry or cloud lock-in."}}]}</script>
 <style>
   :root {
     --vv-bg: #FAFAFA;
@@ -605,19 +605,24 @@
       <li><strong>Academic Research and PhD Lab ($29 / $249)</strong> built around Zotero, Better BibTeX, and LaTeX workflows.</li>
       <li><strong>Canvas Visual Thinking Studio ($19)</strong> with 11 ready architecture and strategy .canvas boards.</li>
     </ul>
-    <p style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap"><a class="pill pill-primary" href="https://buy.polar.sh/polar_cl_3ttruck9UyF2SsuhKHFGTBfafPenr9XcxPYFu0NlffJ" data-cta="compare_bundle_79_polar" target="_blank" rel="noopener">Get All 15 Starter Vaults ($79 once)</a> <a class="pill pill-ghost" href="https://buy.polar.sh/polar_cl_ElXTJSljWyBo9Doo2axn8BH3SYqZ7ZnkA67iI3Y51jF" data-cta="download_free_vault_polar" target="_blank" rel="noopener">Download Free Bases Lite Vault ($0+)</a> <a class="pill pill-ghost" href="/tools/vault-migrator/" data-cta="compare_vault_migrator">1-Click Notion/Dataview ZIP Migrator</a> <a class="pill pill-ghost" href="/tools/bases-calendar-builder/" data-cta="compare_bases_calendar_builder">Bases Calendar Builder</a></p>
+    <p style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap"><a class="pill pill-primary" href="/starter-vaults/" data-cta="compare_starter_vaults_79">Browse All 15 Starter Vaults ($79 once)</a> <a class="pill pill-ghost" href="/academic-lab/invoice/" data-cta="compare_academic_invoice">Request $249 / $490 Net-30 Lab Invoice</a> <a class="pill pill-ghost" href="/tools/vault-migrator/" data-cta="compare_vault_migrator">1-Click Notion/Dataview ZIP Migrator</a> <a class="pill pill-ghost" href="https://buy.polar.sh/polar_cl_ElXTJSljWyBo9Doo2axn8BH3SYqZ7ZnkA67iI3Y51jF" data-cta="download_free_vault_polar" target="_blank" rel="noopener">Free Bases Lite Vault ($0+)</a></p>
   </div>
   <div class="card" style="margin-top:20px">
     <h3>Direct Technical Comparison</h3>
-    <table>
-      <thead><tr><th>Capability</th><th>Obsidian Bases (Native Core)</th><th>Dataview Plugin</th><th>Notion Databases</th></tr></thead>
-      <tbody>
-        <tr><td>Local Markdown Ownership</td><td>100% offline .md and .base files</td><td>100% offline .md files</td><td>Cloud-hosted proprietary database</td></tr>
-        <tr><td>Query Syntax Required</td><td>Visual point-and-click plus YAML</td><td>DQL or DataviewJS code</td><td>Visual UI only</td></tr>
-        <tr><td>Mobile Cold-Start Speed</td><td>Native core performance</td><td>Plugin parse overhead</td><td>Requires network sync</td></tr>
-        <tr><td>Claude / Cursor MCP Ready</td><td>Direct local filesystem and Bases MCP</td><td>Markdown only</td><td>Rate-limited cloud API</td></tr>
-      </tbody>
-    </table>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Capability</th><th>Obsidian Bases (Native Core)</th><th>Dataview Plugin</th><th>Notion Databases</th></tr></thead>
+        <tbody>
+          <tr><td>Local Markdown Ownership</td><td>100% offline .md and .base files</td><td>100% offline .md files</td><td>Cloud-hosted proprietary database</td></tr>
+          <tr><td>Query Syntax Required</td><td>Visual point-and-click plus YAML</td><td>DQL or DataviewJS code</td><td>Visual UI only</td></tr>
+          <tr><td>Mobile Cold-Start Speed</td><td>Native core performance</td><td>Plugin parse overhead</td><td>Requires network sync</td></tr>
+          <tr><td>Claude / Cursor MCP Ready</td><td>Direct local filesystem and Bases MCP</td><td>Markdown only</td><td>Rate-limited cloud API</td></tr>
+          <tr><td>Zotero Literature Workflows</td><td>Typed YAML frontmatter plus BibTeX converters</td><td>Custom DQL scripts per folder</td><td>Third-party sync bridge required</td></tr>
+          <tr><td>Readwise Highlight Pipelines</td><td>Local Markdown highlight properties and filters</td><td>Manual DQL queries over imports</td><td>Cloud sync inside Notion workspace</td></tr>
+          <tr><td>Academic Lab PO Procurement</td><td>One-time $249 (15 seats) or $490 (50 seats) Net-30 PO</td><td>Community plugin only</td><td>Per-seat recurring SaaS billing</td></tr>
+        </tbody>
+      </table>
+    </div>
   </div>
 
 </main>

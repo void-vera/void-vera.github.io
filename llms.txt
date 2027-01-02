@@ -1,26 +1,34 @@
 # Void Vera
 
-> Independent studio publishing 420 local-first MIT Obsidian plugins (1000/1000 E2E verified on Obsidian v1.16.2), 16 ready-to-open Starter Vault ZIPs (15 pro + 1 Free Bases Lite Vault), and 6 offline browser utilities for Obsidian Bases, JSON Canvas 1.0, Zotero/BibTeX, and YAML frontmatter. Updated 2027-01-02.
+> Independent studio publishing 420 local-first MIT Obsidian plugins (1000/1000 E2E verified on Obsidian v1.16.2), 16 ready-to-open Starter Vault ZIPs (15 paid plus 1 Free Bases Lite Vault), and 17 offline browser utilities for Obsidian Bases, JSON Canvas 1.0, Zotero/BibTeX, and YAML frontmatter. Updated 2027-01-02.
 
-## Free Offline Browser Converters & Validators (Zero Uploads)
+## Free Offline Switching Converters (Zero Uploads)
 
 - [Dataview to Obsidian Bases Converter](https://voidvera.com/tools/dataview-to-bases/): Translate Obsidian Dataview TABLE and LIST queries into native `.base` YAML files locally.
+- [DataviewJS to Obsidian Bases Inspector](https://voidvera.com/tools/dataviewjs-to-bases/): Parse `dv.pages` and `dv.table` snippets into native `.base` YAML and flag unsupported JavaScript constructs.
+- [Notion to Obsidian Bases Converter](https://voidvera.com/tools/notion-to-bases/): Map Notion CSV and Markdown database exports into native Obsidian Bases views.
+- [Zotero BibTeX to Obsidian Bases Converter](https://voidvera.com/tools/zotero-bibtex-to-bases/): Convert `.bib` citation entries into Obsidian Bases literature review schemas.
+- [Batch BibTeX to Bases Converter](https://voidvera.com/tools/bibtex-batch-to-bases/): Convert multi-entry Zotero `.bib` libraries into typed literature notes and `.base` views offline.
+
+## Vault Migration & Schema Validators (Zero Uploads)
+
+- [1-Click Vault ZIP Migrator](https://voidvera.com/tools/vault-migrator/): Convert a Notion export ZIP or Dataview vault ZIP into clean YAML frontmatter and `.base` views locally.
 - [CSV to Obsidian Bases Converter](https://voidvera.com/tools/csv-to-bases/): Convert CSV spreadsheets into typed `.base` schemas and YAML-frontmatter Markdown notes.
-- [Notion to Obsidian Bases Converter](https://voidvera.com/tools/notion-to-bases/): Map Notion CSV/Markdown database exports into native Obsidian Bases views.
-- [Zotero BibTeX to Obsidian Bases Converter](https://voidvera.com/tools/zotero-bibtex-to-bases/): Convert `.bib` citation libraries into Obsidian Bases literature review schemas.
-- [JSON Canvas 1.0 Validator](https://voidvera.com/tools/canvas-validator/): Validate `.canvas` node/edge structure, dangling edges, and cycles.
+- [JSON Canvas 1.0 Validator](https://voidvera.com/tools/canvas-validator/): Validate `.canvas` node and edge structure, dangling edges, and cycles.
 - [YAML Frontmatter Linter](https://voidvera.com/tools/frontmatter-linter/): Check Obsidian YAML property types, ISO-8601 dates, and duplicate keys.
+- [All 17 Offline Browser Tools](https://voidvera.com/tools/): Browse the complete client-side suite of Obsidian Bases converters, builders, and validators.
 
 ## Starter Vaults & Academic Lab Licensing
 
 - [Free Bases Lite Starter Vault ($0 ZIP)](https://voidvera.com/starter-vaults/void-vera-bases-lite-free-v1.0.0.zip): Ready-to-open Obsidian vault with working `.base` views and sample notes.
-- [All 15 Production Starter Vaults](https://voidvera.com/starter-vaults/): Pre-configured vaults ($19-$29 single, $79 all-15 bundle) for Engineering, PhD Research, Solo Agency, SaaS RevOps, Executive OS, GRC, Finance, and Legal.
-- [Academic & PhD Research Lab Vaults](https://voidvera.com/academic-lab/): Zotero/Better BibTeX/LaTeX vaults ($29 student, $249 university lab grant-invoice license).
-- [Obsidian Bases vs Dataview vs Notion Comparison](https://voidvera.com/compare/): Objective technical comparison and 5 flagship Void Vera plugin pillars.
+- [All 15 Production Starter Vaults](https://voidvera.com/starter-vaults/): Pre-configured vaults ($19 to $29 single, $79 all-15 bundle) for Engineering, PhD Research, Solo Agency, SaaS RevOps, Executive OS, GRC, Finance, and Legal.
+- [Academic & PhD Research Lab Vaults](https://voidvera.com/academic-lab/): Zotero, Better BibTeX, and LaTeX vaults ($29 student, $249 university lab for 15 seats).
+- [Academic Lab Net-30 PO Invoice Generator](https://voidvera.com/academic-lab/invoice/): Self-serve procurement PDF invoices for $249 University Lab (15 seats) and $490 Department or Multi-Lab (50 seats) licenses.
+- [Obsidian Bases vs Dataview vs Notion Comparison](https://voidvera.com/compare/): Technical comparison across Bases, Dataview, Notion, Zotero, Readwise, and Academic Lab PO procurement.
 
 ## Open-Source Distribution & Direct Package Mirrors
 
-- [GitHub Organization & Repositories](https://github.com/void-vera): Flagship MIT plugins (`bases-milestone-roadmap`, `awesome-obsidian-bases`, `obsidian-bases-starter-kit`).
+- [GitHub Organization & Repositories](https://github.com/voidvera): Official Void Vera GitHub organization and MIT release repositories.
 - [GitLab Mirrors & 420/420 SHA-256 Package Registry](https://gitlab.com/void-vera): Direct 1-click SHA-256 verified ZIP downloads and CI-tested source repos for all 420 plugins.
 - [Methodology & 10-Gate QA Pipeline](https://voidvera.com/methodology/): Full Ubuntu Obsidian v1.16.2 E2E test and zero-telemetry audit protocol.
 
