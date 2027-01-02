@@ -724,5 +724,7 @@ last_audit: 2026-06-10
   <a class="pill pill-dark-primary" href="/starter-vaults/" data-cta="sticky_get_vaults">Get Vaults</a>
 </div>
 <script>document.addEventListener("click",function(e){var el=e.target.closest("[data-cta]");if(!el)return;var id=el.getAttribute("data-cta");try{sessionStorage.setItem("vv_last_cta",id);}catch(_){}if(typeof gtag==="function"){gtag("event","cta_click",{cta_id:id,page_path:location.pathname});}});(function(){var bar=document.getElementById("vvStickyBar");if(!bar)return;function upd(){if(window.innerWidth<768&&window.scrollY>360){bar.classList.add("show");}else{bar.classList.remove("show");}}window.addEventListener("scroll",upd,{passive:true});window.addEventListener("resize",upd,{passive:true});upd();})();</script>
+<script defer src="/assets/js/vv-utm-telemetry-module.js"></script>
+<script defer src="/assets/js/vv-email-capture-module.js"></script>
 </body>
 </html>
