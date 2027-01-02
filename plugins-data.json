@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T18:01:35+08:00",
+  "updated_at": "2027-01-02T18:14:27+08:00",
   "total": 421,
   "live_count": 2,
   "avg_kb": 27.5,
@@ -6863,11 +6863,11 @@
       "release_url": "https://github.com/void-vera",
       "img": "assets/previews/bases-task-bridge.bak-20270102100107.png",
       "desc": "Aggregates Markdown checklist tasks, due dates, overdue counts, and completion ratios into frontmatter properties for Bases.",
-      "score": 95,
-      "expects": 30,
+      "score": 14,
+      "expects": 0,
       "commands": [],
       "cmd_count": 2,
-      "settings_count": 3,
+      "settings_count": 0,
       "onload_ms": null
     },
     {

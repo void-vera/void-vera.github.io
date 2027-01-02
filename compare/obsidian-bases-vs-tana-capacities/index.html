@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Obsidian Bases vs Tana &amp; Capacities | Supertags &amp; Local Ownership | Void Vera</title>
+<meta name="description" content="Factual comparison of Obsidian Bases, Tana supertags, and Capacities object types across structured properties, offline Markdown ownership, and one-time licensing.">
+<link rel="canonical" href="https://voidvera.com/compare/obsidian-bases-vs-tana-capacities/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Void Vera">
+<meta property="og:title" content="Obsidian Bases vs Tana &amp; Capacities | Supertags &amp; Local Ownership | Void Vera">
+<meta property="og:description" content="Factual comparison of Obsidian Bases, Tana supertags, and Capacities object types across structured properties, offline Markdown ownership, and one-time licensing.">
+<meta property="og:url" content="https://voidvera.com/compare/obsidian-bases-vs-tana-capacities/">
+<meta property="og:image" content="https://voidvera.com/assets/og/compare.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Obsidian Bases vs Tana &amp; Capacities | Supertags &amp; Local Ownership | Void Vera">
+<meta name="twitter:description" content="Factual comparison of Obsidian Bases, Tana supertags, and Capacities object types across structured properties, offline Markdown ownership, and one-time licensing.">
+<meta name="twitter:image" content="https://voidvera.com/assets/og/compare.png">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23111827'/%3E%3Cpath d='M7.5 9h4.3l4.2 11.2L20.2 9h4.3l-6.8 15h-3.4L7.5 9z' fill='%23FFFFFF'/%3E%3C/svg%3E">
+<link rel="alternate" type="application/atom+xml" title="Void Vera Atom Feed" href="https://voidvera.com/feed.xml">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PN06YXVC2F"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-PN06YXVC2F");</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do Obsidian Bases properties compare to Tana supertags and Capacities object types?", "acceptedAnswer": {"@type": "Answer", "text": "Obsidian Bases models typed entities using standard YAML frontmatter keys (such as type, status, owner, and due_date) paired with declarative .base views on local Markdown files, delivering structured filtering without locking schemas inside a cloud object graph."}}, {"@type": "Question", "name": "How do I move exported Markdown notes from Tana or Capacities into Obsidian Bases?", "acceptedAnswer": {"@type": "Answer", "text": "Export your Tana workspace or Capacities space as a Markdown ZIP archive, then drop it into the free offline 1-Click Vault ZIP Migrator at https://voidvera.com/tools/vault-migrator/ to normalize frontmatter properties and generate .base views locally."}}, {"@type": "Question", "name": "What do Void Vera Starter Vaults and University Lab licenses cost?", "acceptedAnswer": {"@type": "Answer", "text": "All 15 production Starter Vaults cost $79 once at https://voidvera.com/starter-vaults/. University labs can generate a self-serve Net-30 PO invoice at https://voidvera.com/academic-lab/invoice/ for $249 (15 seats) or $490 (50 seats) one-time."}}]}</script>
+<style>
+  :root {
+    --vv-bg: #FAFAFA;
+    --vv-surface: #FFFFFF;
+    --vv-text: #111827;
+    --vv-text-sec: #4B5563;
+    --vv-text-muted: #6B7280;
+    --vv-border: #E5E7EB;
+    --vv-fill-dark: #111827;
+    --vv-fill-blue: #2563EB;
+    --font-sans: "Geist", Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    --r-card: 12px;
+    --r-btn: 8px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; overflow-x: hidden; }
+  body {
+    margin: 0;
+    background: var(--vv-bg);
+    color: var(--vv-text);
+    font-family: var(--font-sans);
+    font-size: 15px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  h1, h2, h3, .brand { font-family: var(--font-sans); color: var(--vv-text); }
+  .mono, .num, .kpi-v, td, th { font-variant-numeric: tabular-nums; }
+  .mono { font-family: var(--font-mono); }
+  a { color: inherit; }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--vv-fill-blue); outline-offset: 2px; }
+
+  .gnav {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: var(--vv-surface);
+    border-bottom: 1px solid var(--vv-border);
+  }
+  .gnav-in {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 24px;
+    min-height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    letter-spacing: -0.02em;
+    min-height: 48px;
+    color: var(--vv-text);
+    flex-shrink: 0;
+  }
+  .brand-mark { width: 24px; height: 24px; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .nav-links { display: flex; align-items: center; gap: 4px; }
+  .nav-links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 48px;
+    padding: 0 12px;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--vv-text-sec);
+    text-decoration: none;
+    border-radius: var(--r-btn);
+  }
+  .nav-links a:hover { color: var(--vv-text); }
+  .nav-links a.cur { color: var(--vv-text); font-weight: 600; border: 1px solid var(--vv-border); }
+  .nav-links a.nav-cta {
+    margin-left: 8px;
+    min-height: 48px;
+    padding: 0 16px;
+    background: var(--vv-fill-dark);
+    color: #FFFFFF;
+    font-weight: 600;
+    border-radius: var(--r-btn);
+  }
+
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 48px 24px 96px; }
+  .crumb {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    color: var(--vv-text-muted);
+    margin-bottom: 20px;
+  }
+  .crumb a { text-decoration: none; color: var(--vv-text-sec); border-bottom: 1px solid var(--vv-border); }
+  .crumb a:hover { color: var(--vv-text); border-color: var(--vv-text); }
+
+  h1 {
+    margin: 0 0 14px;
+    font-size: clamp(30px, 4.2vw, 44px);
+    font-weight: 700;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+  }
+  h2 {
+    margin: 48px 0 14px;
+    font-size: clamp(22px, 2.6vw, 28px);
+    font-weight: 600;
+    line-height: 1.18;
+    letter-spacing: -0.025em;
+  }
+  h3 {
+    margin: 0 0 8px;
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+  }
+  .lead {
+    margin: 0 0 28px;
+    max-width: 68ch;
+    font-size: 16px;
+    color: var(--vv-text-sec);
+  }
+
+  .kpis {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    background: var(--vv-surface);
+    border: 1px solid var(--vv-border);
+    border-radius: var(--r-card);
+    margin-bottom: 28px;
+  }
+  .kpi {
+    padding: 18px 20px;
+    border-right: 1px solid var(--vv-border);
+  }
+  .kpi:last-child { border-right: none; }
+  .kpi-k {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--vv-text-muted);
+    margin-bottom: 6px;
+  }
+  .kpi-v {
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: var(--vv-text);
+  }
+
+  .cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 20px 0 36px;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 0 18px;
+    font-family: var(--font-sans);
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: var(--r-btn);
+    text-decoration: none;
+    cursor: pointer;
+    border: 1px solid transparent;
+    white-space: nowrap;
+  }
+  .btn-dark {
+    background: var(--vv-fill-dark);
+    color: #FFFFFF;
+    border-color: var(--vv-fill-dark);
+  }
+  .btn-blue {
+    background: var(--vv-fill-blue);
+    color: #FFFFFF;
+    border-color: var(--vv-fill-blue);
+  }
+  .btn-outline {
+    background: var(--vv-surface);
+    color: var(--vv-text);
+    border-color: var(--vv-border);
+  }
+  .btn-outline:hover { border-color: var(--vv-fill-dark); }
+
+  .table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid var(--vv-border);
+    border-radius: var(--r-card);
+    background: var(--vv-surface);
+  }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; background: var(--vv-surface); }
+  th {
+    text-align: left;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--vv-text-muted);
+    background: var(--vv-bg);
+    padding: 12px 14px;
+    border-bottom: 1px solid var(--vv-border);
+    white-space: nowrap;
+  }
+  td {
+    padding: 14px;
+    border-bottom: 1px solid var(--vv-border);
+    vertical-align: top;
+  }
+  tr:last-child td { border-bottom: none; }
+
+  .grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 12px;
+  }
+  .grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 12px;
+  }
+  .card {
+    background: var(--vv-surface);
+    border: 1px solid var(--vv-border);
+    border-radius: var(--r-card);
+    padding: 24px;
+    min-width: 0;
+  }
+  .card p {
+    margin: 0;
+    font-size: 14px;
+    color: var(--vv-text-sec);
+  }
+  .step-num {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--vv-fill-blue);
+    margin-bottom: 6px;
+  }
+
+  .cta-box {
+    margin-top: 48px;
+    background: var(--vv-surface);
+    border: 1px solid var(--vv-border);
+    border-radius: var(--r-card);
+    padding: 28px;
+  }
+  .cta-box p {
+    margin: 0 0 18px;
+    max-width: 66ch;
+    color: var(--vv-text-sec);
+  }
+
+  footer {
+    background: var(--vv-surface);
+    border-top: 1px solid var(--vv-border);
+    padding: 36px 24px;
+    font-size: 13px;
+    color: var(--vv-text-muted);
+  }
+  .foot-in {
+    max-width: 1120px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 14px;
+  }
+  footer a { color: var(--vv-text-sec); text-decoration: none; }
+  footer a:hover { color: var(--vv-text); text-decoration: underline; }
+  .foot-cta { font-weight: 600; color: var(--vv-text); text-decoration: underline; text-underline-offset: 3px; }
+
+  .sticky-bar {
+    display: none;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 50;
+    min-height: 64px;
+    padding: 8px 16px;
+    background: var(--vv-surface);
+    color: var(--vv-text);
+    border-top: 1px solid var(--vv-border);
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .sticky-bar.show { display: flex; }
+  .sticky-bar-txt { font-size: 14px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+  @media (max-width: 900px) {
+    .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .kpi:nth-child(2) { border-right: none; }
+    .kpi:nth-child(1), .kpi:nth-child(2) { border-bottom: 1px solid var(--vv-border); }
+    .grid-3, .grid-2 { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 767px) {
+    body { padding-bottom: 72px; }
+    .btn { width: 100%; }
+  }
+  @media (max-width: 640px) {
+    .gnav-in { padding: 0 14px; min-height: 56px; }
+    .nav-links a { padding: 0 8px; font-size: 13px; }
+    .nav-links a.nav-cta { padding: 0 12px; font-size: 13px; margin-left: 4px; }
+    .nav-links .hide-sm { display: none; }
+    .wrap { padding: 28px 16px 64px; }
+    .card, .cta-box { padding: 20px; }
+    .kpi { padding: 14px; }
+    .kpi-v { font-size: 19px; }
+  }
+</style>
+</head>
+<body>
+<header class="gnav">
+  <div class="gnav-in">
+    <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="32" height="32" rx="6" fill="#111827"/><path d="M7.5 9h4.3l4.2 11.2L20.2 9h4.3l-6.8 15h-3.4L7.5 9z" fill="#FFFFFF"/></svg></span><span>Void Vera</span></a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="/#directory">Plugins</a>
+      <a href="/tools/">Tools</a>
+      <a href="/brat/">BRAT</a>
+      <a href="/compare/" class="cur">Compare</a>
+      <a class="hide-sm" href="/methodology/">Methodology</a>
+      <a class="nav-cta" href="/starter-vaults/" data-cta="header_get_vaults">Get Vaults</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="crumb"><a href="/">Home</a> / <a href="/compare/">Compare</a> / Obsidian Bases vs Tana &amp; Capacities</div>
+  <h1>Obsidian Bases vs Tana &amp; Capacities</h1>
+  <p class="lead">A factual comparison of supertags, object-typed properties, and permanent local file ownership for researchers and builders choosing between native Obsidian Bases and cloud-hosted node workspaces.</p>
+
+  <div class="kpis" role="region" aria-label="Key switching numbers">
+    <div class="kpi">
+      <div class="kpi-k">Vault ZIP Migrator</div>
+      <div class="kpi-v">$0 Offline</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-k">BRAT MIT Plugins</div>
+      <div class="kpi-v">1-Click Beta</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-k">All 15 Vaults</div>
+      <div class="kpi-v">$79 Once</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-k">Lab PO License</div>
+      <div class="kpi-v">$249 / $490</div>
+    </div>
+  </div>
+
+  <div class="cta-row">
+    <a class="btn btn-blue" href="/tools/vault-migrator/" data-cta="cmp_tc_hero_vault_migrator">Open 1-Click Vault ZIP Migrator ($0)</a>
+    <a class="btn btn-dark" href="/starter-vaults/" data-cta="cmp_tc_hero_starter_vaults_79">Get All 15 Starter Vaults ($79 once)</a>
+    <a class="btn btn-outline" href="/brat/" data-cta="cmp_tc_hero_brat">Install Flagship Plugins via BRAT</a>
+    <a class="btn btn-outline" href="/academic-lab/invoice/" data-cta="cmp_tc_hero_academic_invoice">Generate $249 / $490 Lab PO Invoice</a>
+  </div>
+
+  <h2>Supertags, Structured Properties, and Local Ownership Comparison</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Dimension</th>
+          <th>Obsidian Bases (Native Core)</th>
+          <th>Tana (Supertag Graph)</th>
+          <th>Capacities (Object Studio)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Entity and Schema Model</td>
+          <td>Standard YAML frontmatter properties (type, status, owner, tags) queried directly by declarative .base view files.</td>
+          <td>Proprietary supertag inheritance over outliner nodes with typed fields and live search nodes.</td>
+          <td>Fixed object-type templates (People, Books, Meetings) with typed property blocks per space.</td>
+        </tr>
+        <tr>
+          <td>Local File Ownership</td>
+          <td>100% local UTF-8 .md and .base files stored on your drive, readable by any editor, Git, or CLI tool forever.</td>
+          <td>Cloud-hosted node graph; local copies require manual JSON or Markdown export dumps.</td>
+          <td>Cloud-first object database; offline use relies on cached client state and manual Markdown ZIP backups.</td>
+        </tr>
+        <tr>
+          <td>Structured Views and Filters</td>
+          <td>Native table, card, and filtered views with date math, formulas, and MIT plugins installable via BRAT.</td>
+          <td>Live search nodes rendered as tables, cards, calendars, or tabs inside the cloud web/desktop app.</td>
+          <td>Built-in object collections with wall, list, and table views scoped to each object type.</td>
+        </tr>
+        <tr>
+          <td>Offline and Air-Gapped Security</td>
+          <td>Zero network requirement, zero account sign-in, zero telemetry, and SHA-256 verified vault archives.</td>
+          <td>Requires cloud account authentication and internet sync for full graph state and AI commands.</td>
+          <td>Requires cloud account login; spaces sync through Capacities infrastructure.</td>
+        </tr>
+        <tr>
+          <td>Local AI and MCP Access</td>
+          <td>Direct filesystem access for Claude Desktop, Cursor, and local Bases MCP servers with zero API caps.</td>
+          <td>Built-in cloud AI credits tied to subscription tier and hosted workspace nodes.</td>
+          <td>Built-in cloud AI assistant gated by paid Pro or Believer plans.</td>
+        </tr>
+        <tr>
+          <td>Pricing and Institutional POs</td>
+          <td>Core Obsidian is free for personal use; Void Vera offers $79 once for 15 vaults or $249 (15 seats) / $490 (50 seats) Net-30 PO lab licenses.</td>
+          <td>Recurring monthly SaaS subscription per user for full supertag, AI, and mobile features.</td>
+          <td>Freemium personal tier with recurring monthly Pro and Believer subscriptions for advanced queries.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>3-Step Tana or Capacities to Obsidian Bases Migration</h2>
+  <div class="grid-3">
+    <div class="card">
+      <div class="step-num">STEP 01</div>
+      <h3>Export Markdown ZIP</h3>
+      <p>Export your Tana workspace or Capacities space as a Markdown ZIP archive to keep every note, property field, and attachment on your local drive.</p>
+    </div>
+    <div class="card">
+      <div class="step-num">STEP 02</div>
+      <h3>Normalize With Vault ZIP Migrator</h3>
+      <p>Drop the archive into the offline 1-Click Vault ZIP Migrator to map supertag fields and object properties into clean YAML frontmatter and .base views locally.</p>
+    </div>
+    <div class="card">
+      <div class="step-num">STEP 03</div>
+      <h3>Add Flagship Plugins via BRAT</h3>
+      <p>Install MIT Void Vera plugins in one click from the BRAT catalog or launch directly from 15 pre-wired Starter Vaults with 100 ready .base views.</p>
+    </div>
+  </div>
+
+  <h2>Choosing Between Local Bases and Cloud Object Apps</h2>
+  <div class="grid-2">
+    <div class="card">
+      <h3>Choose Obsidian Bases</h3>
+      <p>Pick Obsidian Bases when you want typed entities and structured table views on plain Markdown files you own locally, Git version history, direct MCP access, and one-time solo ($79) or lab ($249 / $490) pricing.</p>
+    </div>
+    <div class="card">
+      <h3>Stay on Tana or Capacities</h3>
+      <p>Stay on Tana or Capacities if you rely on inherited node-level supertags inside a pure outliner or prefer a managed cloud object UI with built-in hosted AI subscriptions.</p>
+    </div>
+  </div>
+
+  <section class="cta-box" aria-label="Migration tool, BRAT catalog, and Starter Vaults">
+    <h2>Keep Structured Properties Without Cloud Lock-In</h2>
+    <p>Run the zero-upload Vault ZIP Migrator for free, install verified MIT flagship plugins via BRAT, get all 15 Starter Vaults (773 verified files, 100 Bases views, 28 JSON Canvas boards) for $79 once, or generate a university Net-30 PO invoice.</p>
+    <div class="cta-row" style="margin:0">
+      <a class="btn btn-blue" href="/tools/vault-migrator/" data-cta="cmp_tc_footer_vault_migrator">Open Vault ZIP Migrator ($0)</a>
+      <a class="btn btn-dark" href="/starter-vaults/" data-cta="cmp_tc_footer_starter_vaults_79">Browse All 15 Starter Vaults ($79 once)</a>
+      <a class="btn btn-outline" href="/brat/" data-cta="cmp_tc_footer_brat">Open 1-Click BRAT Catalog</a>
+      <a class="btn btn-outline" href="/academic-lab/invoice/" data-cta="cmp_tc_footer_academic_invoice">Generate $249 / $490 Lab PO Invoice</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="foot-in">
+    <span>Void Vera Studio. Offline MIT Obsidian plugins and verified starter vaults. <a class="foot-cta" href="/starter-vaults/" data-cta="footer_get_vaults">Get 15 Starter Vaults, $79 once</a></span>
+    <span><a href="/">Home</a> · <a href="/starter-vaults/">Vaults</a> · <a href="/academic-lab/invoice/">Lab PO Invoice</a> · <a href="/tools/vault-migrator/">Vault Migrator</a> · <a href="/brat/">BRAT</a> · <a href="/compare/">Compare</a> · <a href="/llms.txt">llms.txt</a></span>
+  </div>
+</footer>
+
+<div class="sticky-bar" id="vvStickyBar" role="region" aria-label="Quick offer">
+  <span class="sticky-bar-txt">15 Starter Vaults, $79 once</span>
+  <a class="btn btn-dark" href="/starter-vaults/" data-cta="sticky_get_vaults">Get Vaults</a>
+</div>
+
+<script>
+document.addEventListener("click", function (e) {
+  var el = e.target.closest("[data-cta]");
+  if (!el) return;
+  var id = el.getAttribute("data-cta");
+  try { sessionStorage.setItem("vv_last_cta", id); } catch (_) {}
+  if (typeof gtag === "function") {
+    gtag("event", "cta_click", { cta_id: id, page_path: location.pathname });
+  }
+});
+(function () {
+  var bar = document.getElementById("vvStickyBar");
+  if (!bar) return;
+  function upd() {
+    if (window.innerWidth < 768 && window.scrollY > 360) bar.classList.add("show");
+    else bar.classList.remove("show");
+  }
+  window.addEventListener("scroll", upd, { passive: true });
+  window.addEventListener("resize", upd, { passive: true });
+  upd();
+})();
+</script>
+<script defer src="/assets/js/vv-utm-telemetry-module.js"></script>
+<script defer src="/assets/js/vv-email-capture-module.js"></script>
+</body>
+</html>

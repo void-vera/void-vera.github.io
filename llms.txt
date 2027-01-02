@@ -39,6 +39,7 @@
 - [Academic Lab Workflows & 3-Year ROI](https://voidvera.com/academic-lab/workflows/): Offline Zotero Better BibTeX literature review, grant milestone, and citation graph workflows with 3-year ROI math for 15-seat ($249) and 50-seat ($490) licenses.
 - [Zotero to Obsidian Bases Academic Research Workflow](https://voidvera.com/compare/zotero-to-obsidian-bases/): BibTeX-to-Bases research workflow comparing Zotero, Better BibTeX, CSL-YAML notes, and Net-30 university lab PO licensing.
 - [Roam & Logseq to Obsidian Bases Comparison](https://voidvera.com/compare/roam-logseq-to-obsidian-bases/): Markdown portability and query comparison for migrating Roam Research and Logseq graphs into native Obsidian Bases via offline ZIP migrator.
+- [Obsidian Bases vs Tana & Capacities Comparison](https://voidvera.com/compare/obsidian-bases-vs-tana-capacities/): Supertags, structured YAML properties, and local Markdown ownership comparison with offline ZIP migration and BRAT plugins.
 
 ## Open-Source Distribution & Direct Package Mirrors
 
