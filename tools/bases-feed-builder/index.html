@@ -614,8 +614,7 @@
     {title:"Designing Calm Knowledge Systems",author:"M. Novak",source:"Newsletter",published:"2026-12-24",rating:"4/5",status:"queued"}
   ];
   function build(track){
-    const folder=(fdFolder.value||"Reading").trim().replace(/["
-]/g,"");
+    const folder=(fdFolder.value||"Reading").trim().replace(/["\n\r]/g,"");
     const dt=(fdDate.value||"published").trim().replace(/[^a-zA-Z0-9_-]/g,"");
     const lim=Math.max(5,Math.min(200,Number(fdLimit.value)||25));
     const cols=(fdCols.value||"author,source,published").split(",").map(s=>s.trim().replace(/[^a-zA-Z0-9_-]/g,"")).filter(Boolean);
