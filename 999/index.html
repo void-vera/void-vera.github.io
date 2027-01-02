@@ -15,8 +15,8 @@
       --accent: #2563EB;
       --ok-bg: #ECFDF5;
       --ok-ink: #065F46;
-      --warn-bg: #FFFBEB;
-      --warn-ink: #92400E;
+      --done-bg: #F3F4F6;
+      --done-ink: #374151;
     }
     * { box-sizing: border-box; }
     html, body {
@@ -102,15 +102,14 @@
       color: var(--ok-ink);
       font-variant-numeric: tabular-nums;
     }
-    .badge-p1 {
+    .badge-done {
       display: inline-block;
       padding: 4px 10px;
       border-radius: 4px;
       font-size: 12px;
       font-weight: 600;
-      background: var(--warn-bg);
-      color: var(--warn-ink);
-      font-variant-numeric: tabular-nums;
+      background: var(--done-bg);
+      color: var(--done-ink);
     }
     ol, ul {
       margin: 8px 0 0;
@@ -201,20 +200,32 @@
   <div class="wrap">
     <header>
       <div class="eyebrow">Void Vera Private Operator Portal · Access 999</div>
-      <h1>Vivian 15-Minute API and Webhook Handoff Instructions</h1>
-      <p>Complete the 5 priority items below so the autonomous fleet can measure search traffic, capture emails on all 18 free tools, issue B2B lab invoices, and deploy all 20 Telegram bots 24/7.</p>
+      <h1>Vivian 10-Minute API and Webhook Handoff</h1>
+      <p>Cloudflare Workers, D1, Porkbun DNS, GitHub, and GitLab are already handled automatically. Complete only the 4 owner-only items below so the autonomous fleet can run email capture, search analytics, and B2B lab billing 24/7.</p>
     </header>
 
     <section class="forward-box" aria-label="Forwarding Instructions">
-      <h3>Where to Send Keys, Info, and Updates</h3>
-      <p>When you generate any API key, webhook secret, account note, or extra product info, forward it directly to <code>lipmichal@gmail.com</code> so it can be pushed safely into Cloudflare Worker Secrets and the autonomous agent fleet.</p>
+      <h3>Where to Forward Keys, Data, and Updates</h3>
+      <p>Whenever you generate a key, webhook secret, account detail, or extra product info, forward it directly to <code>lipmichal@gmail.com</code> so it can be pushed safely into Cloudflare Worker Secrets and the autonomous agents.</p>
       <div class="actions">
-        <a class="btn-accent" href="mailto:lipmichal@gmail.com?subject=Void%20Vera%20API%20Handoff%20(Access%20999)&amp;body=Hi%2C%0A%0AHere%20are%20the%20updated%20Void%20Vera%20details%20for%20the%20agents%3A%0A%0A1.%20Google%20Search%20Console%20%2F%20Bing%3A%0A2.%20Resend%20Email%20ESP%3A%0A3.%20Cloudflare%20Scoped%20Token%3A%0A4.%20Stripe%20B2B%20Key%3A%0A5.%20Polar.sh%20Org%20Token%3A%0A6.%20Bonus%20(Zenodo%20%2F%20npm%20%2F%20Notes)%3A%0A">Forward Data to lipmichal@gmail.com</a>
+        <a class="btn-accent" href="mailto:lipmichal@gmail.com?subject=Void%20Vera%20API%20Handoff%20(Access%20999)&amp;body=Hi%2C%0A%0AHere%20are%20the%20Void%20Vera%20owner%20details%20for%20the%20agents%3A%0A%0A1.%20Google%20Search%20Console%20%2F%20Bing%20key%3A%0A2.%20Resend%20API%20key%20%2B%20DNS%20records%3A%0A3.%20Polar.sh%20Org%20Token%20%2B%20Webhook%20Secret%3A%0A4.%20Stripe%20Restricted%20B2B%20Key%3A%0A5.%20Bonus%20(Zenodo%20%2F%20npm%20%2F%20Notes)%3A%0A">Forward Data to lipmichal@gmail.com</a>
         <a class="btn-primary" href="https://voidvera.com/academic-lab/invoice/" target="_blank" rel="noopener">View Live B2B Invoice Page</a>
       </div>
     </section>
 
-    <h2>Part 1. Five Priority Items (15 Minutes Total)</h2>
+    <div class="card">
+      <div class="card-head">
+        <h3>Already Handled Automatically (Zero Action Needed From You)</h3>
+        <span class="badge-done">DONE BY INFRA</span>
+      </div>
+      <ul>
+        <li>Cloudflare Workers, D1 database, and Telegram 20-bot edge deploys are already handled.</li>
+        <li>Porkbun DNS records (DKIM, SPF, DMARC, TXT, CNAME) for <code>voidvera.com</code> and <code>tg.voidvera.com</code> are already handled.</li>
+        <li>GitHub repos, Obsidian BRAT releases, GitLab 420-repo mirrors, and all 12 autonomous agents are already live 24/7.</li>
+      </ul>
+    </div>
+
+    <h2>Part 1. Four Owner-Only Items (10 Minutes Total)</h2>
 
     <div class="card">
       <div class="card-head">
@@ -223,7 +234,7 @@
       </div>
       <ol>
         <li>Open Google Search Console for property <code>sc-domain:voidvera.com</code>.</li>
-        <li>Go to Settings, then Users and permissions, then Add user with Restricted (read-only) access using the GCP Service Account email (or create a read-only GCP Service Account JSON key).</li>
+        <li>Create one Void Vera read-only GCP Service Account JSON key (dedicated strictly to Void Vera) and add its email as a Restricted User on <code>sc-domain:voidvera.com</code>.</li>
         <li>Open Bing Webmaster Tools for <code>voidvera.com</code> and copy the read-only API key.</li>
         <li>Forward the JSON key and Bing key to <code>lipmichal@gmail.com</code>.</li>
       </ol>
@@ -232,25 +243,25 @@
     <div class="card">
       <div class="card-head">
         <h3>2. Resend Email ESP for mail.voidvera.com</h3>
-        <span class="badge-p0">P0-2 · ROI 91 / 100 · 3 min</span>
+        <span class="badge-p0">P0-2 · ROI 91 / 100 · 2 min</span>
       </div>
       <ol>
-        <li>Create or open the Void Vera account at Resend (<code>resend.com</code>) and add sending domain <code>mail.voidvera.com</code>.</li>
-        <li>Copy the DKIM, SPF, and DMARC DNS records shown by Resend (agents can add them via Porkbun DNS).</li>
+        <li>Open or create the Void Vera account at <code>resend.com</code> and add sending domain <code>mail.voidvera.com</code>.</li>
         <li>Create one scoped API key with Sending access only (starts with <code>re_</code>).</li>
-        <li>Forward the DNS records and <code>re_</code> API key to <code>lipmichal@gmail.com</code>.</li>
+        <li>Copy the DKIM and SPF DNS values shown by Resend (you do not need to edit DNS; agents will add them via Porkbun).</li>
+        <li>Forward the <code>re_</code> key and DNS values to <code>lipmichal@gmail.com</code>.</li>
       </ol>
     </div>
 
     <div class="card">
       <div class="card-head">
-        <h3>3. Cloudflare Scoped API Token (Workers, D1, Pages)</h3>
-        <span class="badge-p0">P0-3 · ROI 90 / 100 · 3 min</span>
+        <h3>3. Polar.sh Organization Token and Webhook Secret</h3>
+        <span class="badge-p0">P0-3 · ROI 84 / 100 · 2 min</span>
       </div>
       <ol>
-        <li>Open Cloudflare Dashboard, go to My Profile, then API Tokens, then Create Custom Token.</li>
-        <li>Grant only four permissions: <code>Workers Scripts: Edit</code>, <code>D1: Edit</code>, <code>Cloudflare Pages: Edit</code>, and <code>Zone DNS: Edit</code>.</li>
-        <li>Copy the generated token once and forward it to <code>lipmichal@gmail.com</code>.</li>
+        <li>Open Void Vera Polar.sh organization settings and create one scoped Organization Access Token (<code>polar_oat_...</code>).</li>
+        <li>Add webhook endpoint <code>https://brain-voidvera.lipmichal.workers.dev/webhooks/polar</code> with events <code>order.paid</code>, <code>benefit_grant.created</code>, and <code>checkout.updated</code>.</li>
+        <li>Forward the token and webhook signing secret to <code>lipmichal@gmail.com</code>.</li>
       </ol>
     </div>
 
@@ -262,24 +273,12 @@
       <ol>
         <li>Open Stripe Dashboard, go to Developers, then API keys, then Create restricted key (<code>rk_live_...</code>).</li>
         <li>Grant Write access only to <code>Invoices</code>, <code>Customers</code>, and <code>Payment Links</code>.</li>
-        <li>Enable ACH / Bank Transfer and Net-30 invoice payment methods so university labs can pay directly.</li>
+        <li>Enable ACH / Bank Transfer and Net-30 invoice payments for university procurement teams.</li>
         <li>Forward the restricted key to <code>lipmichal@gmail.com</code>.</li>
       </ol>
     </div>
 
-    <div class="card">
-      <div class="card-head">
-        <h3>5. Polar.sh Organization Token and Webhook Secret</h3>
-        <span class="badge-p0">P0-5 · ROI 84 / 100 · 3 min</span>
-      </div>
-      <ol>
-        <li>Open the Void Vera Polar.sh organization settings and create one scoped Organization Access Token (<code>polar_oat_...</code>).</li>
-        <li>Create a webhook endpoint pointing to <code>https://brain-voidvera.lipmichal.workers.dev/webhooks/polar</code> subscribed to <code>order.paid</code>, <code>benefit_grant.created</code>, and <code>checkout.updated</code>.</li>
-        <li>Copy the token and webhook signing secret and forward them to <code>lipmichal@gmail.com</code>.</li>
-      </ol>
-    </div>
-
-    <h2>Part 2. Optional High-ROI Bonus Items (10 Minutes)</h2>
+    <h2>Part 2. Optional High-ROI Bonus Items (5 Minutes)</h2>
     <div class="table-wrap">
       <table>
         <thead>
@@ -317,8 +316,8 @@
     <div class="card">
       <ul>
         <li>Never paste secret keys into public GitHub issues, pull requests, or website files.</li>
-        <li>Send credentials and any extra product notes only to <code>lipmichal@gmail.com</code>.</li>
-        <li>All commercial keys are stored strictly inside Cloudflare Worker Secrets, never in public repositories.</li>
+        <li>Forward credentials, notes, and any new Void Vera product info only to <code>lipmichal@gmail.com</code>.</li>
+        <li>All commercial keys live strictly inside Cloudflare Worker Secrets, never in public repositories.</li>
       </ul>
     </div>
 
