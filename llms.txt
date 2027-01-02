@@ -47,12 +47,14 @@
 
 - [Academic Lab Grant & Zotero Vault Setup Guide](https://voidvera.com/guides/academic-lab-grant-vault-setup/): Step-by-step Zotero Better BibTeX CSL-YAML setup, grant milestone `.base` views, and SHA-256 offline lab rollout.
 - [Dataview to Obsidian Bases Formula Cookbook](https://voidvera.com/guides/dataview-to-bases-formula-cookbook/): 10-pattern Dataview DQL to native Obsidian `.base` YAML and formula translation reference with offline converter and BRAT migrator plugin.
+- [Project Roadmap & Sprint Tracker in Obsidian Bases](https://voidvera.com/guides/project-roadmap-in-obsidian-bases/): Milestone and sprint YAML property schema, quarterly `.base` roadmap views, and MIT Bases Milestone Roadmap plugin via BRAT.
 
 ## Step-by-Step Migration Guides
 
 - [Void Vera Obsidian Bases Guides Hub](https://voidvera.com/guides/): Curated hub indexing migration checklists, Dataview formula cookbooks, academic lab grant setup guides, comparisons, offline tools, and BRAT plugins.
 - [Obsidian Bases Migration Checklist](https://voidvera.com/guides/obsidian-bases-migration-checklist/): 7-step local-first migration runbook covering Git snapshots, Dataview and Notion conversion, YAML linting, BRAT plugins, and Starter Vault rollout.
 - [YAML Frontmatter Schema Guide for Obsidian Bases](https://voidvera.com/guides/yaml-frontmatter-schema-for-bases/): Property-type and validation reference covering ISO-8601 dates, numbers, booleans, lists, quoted wikilinks, and offline CSV conversion.
+- [Inspect All 15 Starter Vaults Before Buying](https://voidvera.com/starter-vaults/preview/): Exact directory trees, real `.base` YAML specifications, and verified 773-file manifest for all 15 Obsidian Starter Vaults.
 
 ## Open-Source Distribution & Direct Package Mirrors
 
