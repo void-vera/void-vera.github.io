@@ -1,6 +1,6 @@
 # Void Vera
 
-> Independent studio publishing 420 local-first MIT Obsidian plugins (1000/1000 E2E verified on Obsidian v1.16.2), 16 ready-to-open Starter Vault ZIPs (15 pro + 1 Free Bases Lite Vault), and 6 offline browser utilities for Obsidian Bases, JSON Canvas 1.0, Zotero/BibTeX, and YAML frontmatter. Updated 2027-01-01.
+> Independent studio publishing 420 local-first MIT Obsidian plugins (1000/1000 E2E verified on Obsidian v1.16.2), 16 ready-to-open Starter Vault ZIPs (15 pro + 1 Free Bases Lite Vault), and 6 offline browser utilities for Obsidian Bases, JSON Canvas 1.0, Zotero/BibTeX, and YAML frontmatter. Updated 2027-01-02.
 
 ## Free Offline Browser Converters & Validators (Zero Uploads)
 
