@@ -625,9 +625,7 @@ views:
   <script>
   (function(){
     function convert(raw){
-      var lines=raw.split(/
-?
-/).map(function(l){return l.trim();}).filter(Boolean);
+      var lines=raw.split(/\r?\n/).map(function(l){return l.trim();}).filter(Boolean);
       var cols=["file.name"], filters=[], viewType="table";
       lines.forEach(function(l){
         var u=l.toUpperCase();
@@ -651,8 +649,7 @@ views:
       out.push("    name: Migrated Base View");
       out.push("    order:");
       cols.forEach(function(c){ out.push("      - " + c); });
-      return out.join("
-");
+      return out.join("\n");
     }
     var inp=document.getElementById("dvIn"), outEl=document.getElementById("dvOut");
     var btn=document.getElementById("dvConvertBtn"), cpy=document.getElementById("dvCopyBtn");

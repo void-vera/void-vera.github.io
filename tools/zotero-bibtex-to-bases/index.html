@@ -627,12 +627,11 @@ status: queued
   <script>
   (function(){
     var inp=document.getElementById("bibIn"), out=document.getElementById("bibOut"), btn=document.getElementById("bibBtn"), cpy=document.getElementById("bibCpy");
-    function field(s,k){ var m=s.match(new RegExp(k+"\s*=\s*[{"]([^}"]+)[}"]","i")); return m?m[1].trim():""; }
+    function field(s,k){ var m=s.match(new RegExp(k+"\\s*=\\s*[{\"]([^}\"]+)[}\"]","i")); return m?m[1].trim():""; }
     if(btn&&inp&&out){ btn.addEventListener("click",function(){
       var raw=inp.value; var ck=(raw.match(/@\w+\{([^,\s]+)/)||["","ref2026"])[1];
       var t=field(raw,"title")||ck, a=field(raw,"author")||"Unknown", v=field(raw,"booktitle")||field(raw,"journal")||"Preprint", y=field(raw,"year")||"2026";
-      out.textContent=["---","# Generated locally with https://voidvera.com/tools/zotero-bibtex-to-bases/ (MIT)","citekey: "+ck,'title: "'+t+'"','author: "'+a+'"','venue: "'+v+'"',"year: "+y,"status: queued","---","# "+t,"","## Core Findings","- Summary and methodology notes."].join("
-");
+      out.textContent=["---","# Generated locally with https://voidvera.com/tools/zotero-bibtex-to-bases/ (MIT)","citekey: "+ck,'title: "'+t+'"','author: "'+a+'"','venue: "'+v+'"',"year: "+y,"status: queued","---","# "+t,"","## Core Findings","- Summary and methodology notes."].join("\n");
     }); }
     if(cpy&&out){ cpy.addEventListener("click",function(){ navigator.clipboard&&navigator.clipboard.writeText(out.textContent); cpy.textContent="Copied!"; setTimeout(function(){cpy.textContent="Copy Markdown";},1500); }); }
   })();

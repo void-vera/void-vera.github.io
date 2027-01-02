@@ -626,13 +626,10 @@ views:
   (function(){
     var inp=document.getElementById("notIn"), out=document.getElementById("notOut"), btn=document.getElementById("notBtn"), cpy=document.getElementById("notCpy");
     if(btn&&inp&&out){ btn.addEventListener("click",function(){
-      var cols=inp.value.split(/
-?
-/).map(function(s){return s.trim().toLowerCase().replace(/[^a-z0-9]+/g,"_").replace(/^_|_$/g,"");}).filter(Boolean);
+      var cols=inp.value.split(/\r?\n/).map(function(s){return s.trim().toLowerCase().replace(/[^a-z0-9]+/g,"_").replace(/^_|_$/g,"");}).filter(Boolean);
       var lines=["# Generated locally with https://voidvera.com/tools/notion-to-bases/ (MIT)","filters:","  and:",'    - file.inFolder("01-Notion-Migration")',"views:","  - type: table","    name: Notion Migrated View","    order:","      - file.name"];
       cols.forEach(function(c){ lines.push("      - "+c); });
-      out.textContent=lines.join("
-");
+      out.textContent=lines.join("\n");
     }); }
     if(cpy&&out){ cpy.addEventListener("click",function(){ navigator.clipboard&&navigator.clipboard.writeText(out.textContent); cpy.textContent="Copied!"; setTimeout(function(){cpy.textContent="Copy YAML";},1500); }); }
   })();

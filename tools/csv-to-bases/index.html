@@ -625,13 +625,10 @@ views:
   (function(){
     var inp=document.getElementById("csvIn"), out=document.getElementById("csvOut"), btn=document.getElementById("csvBtn"), cpy=document.getElementById("csvCpy");
     if(btn&&inp&&out){ btn.addEventListener("click",function(){
-      var first=(inp.value.split(/
-?
-/)[0]||"name,status").split(",").map(function(s){return s.trim().replace(/[^A-Za-z0-9_\-]/g,"_");}).filter(Boolean);
+      var first=(inp.value.split(/\r?\n/)[0]||"name,status").split(",").map(function(s){return s.trim().replace(/[^A-Za-z0-9_\-]/g,"_");}).filter(Boolean);
       var lines=["# Generated locally with https://voidvera.com/tools/csv-to-bases/ (MIT)","filters:","  and:",'    - file.inFolder("01-Imports")',"views:","  - type: table","    name: Imported CSV Base","    order:","      - file.name"];
       first.forEach(function(c){ lines.push("      - "+c); });
-      out.textContent=lines.join("
-");
+      out.textContent=lines.join("\n");
     }); }
     if(cpy&&out){ cpy.addEventListener("click",function(){ navigator.clipboard&&navigator.clipboard.writeText(out.textContent); cpy.textContent="Copied!"; setTimeout(function(){cpy.textContent="Copy YAML";},1500); }); }
   })();
