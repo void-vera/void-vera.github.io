@@ -132,7 +132,7 @@
   .crumb a { text-decoration: none; color: var(--vv-text-sec); border-bottom: 1px solid var(--vv-border-strong); }
   .crumb a:hover { color: var(--vv-text); border-color: var(--vv-text); }
 
-  .page-head { margin-bottom: 28px; }
+  .page-head { margin-bottom: 20px; }
   h1 {
     margin: 0 0 12px;
     font-size: clamp(28px, 4vw, 40px);
@@ -146,6 +146,40 @@
     font-size: 16px;
     color: var(--vv-text-sec);
     line-height: 1.6;
+  }
+
+  .spec-strip {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+  .spec-cell {
+    background: var(--vv-surface);
+    border: 1px solid var(--vv-border);
+    border-radius: var(--r-btn);
+    padding: 14px 16px;
+    min-width: 0;
+  }
+  .spec-k {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--vv-text-muted);
+    margin-bottom: 4px;
+  }
+  .spec-v {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--vv-text);
+    line-height: 1.35;
+  }
+  .spec-sub {
+    font-size: 12.5px;
+    color: var(--vv-text-sec);
+    margin-top: 2px;
+    line-height: 1.4;
   }
 
   .inv-grid {
@@ -237,6 +271,35 @@
   .field input:focus { border-color: var(--vv-blue-btn); outline: none; box-shadow: inset 0 0 0 1px var(--vv-blue-btn); }
 
   .action-stack { display: flex; flex-direction: column; gap: 10px; margin-top: 20px; }
+  .print-warn {
+    display: none;
+    padding: 12px 14px;
+    background: var(--vv-bg);
+    border: 1px solid var(--vv-border);
+    border-radius: var(--r-btn);
+    font-size: 13px;
+    color: var(--vv-text);
+    line-height: 1.5;
+  }
+  .print-warn[data-visible="true"] { display: block; }
+  .print-warn p { margin: 0 0 4px; color: var(--vv-text-sec); }
+  .btn-link-plain {
+    display: inline-flex;
+    align-items: center;
+    min-height: 48px;
+    padding: 0;
+    background: transparent;
+    border: none;
+    font-family: var(--font-sans);
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--vv-text);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    text-decoration-color: var(--vv-border-strong);
+    cursor: pointer;
+  }
+  .btn-link-plain:hover { text-decoration-color: var(--vv-text); }
   .btn-ink, .btn-blue {
     display: inline-flex;
     align-items: center;
@@ -323,12 +386,39 @@
     color: var(--vv-text-muted);
     margin-bottom: 4px;
   }
+  .inv-id-row {
+    display: inline-flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
   .inv-id-val {
     font-family: var(--font-mono);
     font-size: 17px;
     font-weight: 600;
     color: var(--vv-text);
     letter-spacing: -0.01em;
+  }
+  .btn-copy-id {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 0 14px;
+    background: var(--vv-surface);
+    border: 1px solid var(--vv-border);
+    border-radius: var(--r-btn);
+    font-family: var(--font-mono);
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--vv-text);
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .btn-copy-id:hover {
+    border-color: var(--vv-border-strong);
+    background: var(--vv-surface-alt);
   }
   .inv-dates {
     margin-top: 8px;
@@ -468,6 +558,44 @@
     line-height: 1.5;
   }
 
+  .remit-box {
+    margin-top: 18px;
+    padding: 16px;
+    background: var(--vv-bg);
+    border: 1px solid var(--vv-border);
+    border-radius: var(--r-btn);
+  }
+  .remit-box h3 {
+    margin: 0 0 10px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--vv-text);
+  }
+  .remit-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px 18px;
+  }
+  .remit-item {
+    font-size: 12.5px;
+    color: var(--vv-text-sec);
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+  }
+  .remit-k {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--vv-text-muted);
+    margin-bottom: 2px;
+  }
+  .remit-v {
+    color: var(--vv-text);
+    font-weight: 500;
+  }
+
   .inv-footer-note {
     margin-top: 18px;
     padding-top: 14px;
@@ -475,6 +603,61 @@
     font-size: 12px;
     color: var(--vv-text-muted);
     line-height: 1.55;
+  }
+
+  .proc-faq {
+    margin-top: 32px;
+    background: var(--vv-surface);
+    border: 1px solid var(--vv-border);
+    border-radius: var(--r-card);
+    padding: 24px;
+  }
+  .proc-faq h2 {
+    margin: 0 0 14px;
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    color: var(--vv-text);
+  }
+  .faq-list details {
+    border-top: 1px solid var(--vv-border);
+  }
+  .faq-list details:first-child {
+    border-top: none;
+  }
+  .faq-list summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    min-height: 48px;
+    padding: 12px 0;
+    font-size: 14.5px;
+    font-weight: 600;
+    color: var(--vv-text);
+    cursor: pointer;
+    list-style: none;
+  }
+  .faq-list summary::-webkit-details-marker {
+    display: none;
+  }
+  .faq-list summary::after {
+    content: "+";
+    font-family: var(--font-mono);
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--vv-text-muted);
+    flex-shrink: 0;
+  }
+  .faq-list details[open] summary::after {
+    content: "-";
+  }
+  .faq-list p {
+    margin: 0 0 14px;
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--vv-text-sec);
+    max-width: 74ch;
   }
 
   footer {
@@ -500,6 +683,7 @@
   @media (max-width: 960px) {
     .inv-grid { grid-template-columns: 1fr; }
     .inv-doc-meta { text-align: left; }
+    .inv-id-row { justify-content: flex-start; }
   }
   @media (max-width: 640px) {
     .gnav-in { padding: 0 14px; min-height: 56px; }
@@ -507,8 +691,8 @@
     .nav-links a.nav-cta { padding: 0 12px; font-size: 13px; margin-left: 4px; min-height: 48px; }
     .nav-links .hide-sm { display: none; }
     .wrap { padding: 24px 16px 56px; }
-    .card, .invoice-sheet { padding: 18px; }
-    .inv-parties, .compliance-grid { grid-template-columns: 1fr; }
+    .card, .invoice-sheet, .proc-faq { padding: 18px; }
+    .spec-strip, .inv-parties, .compliance-grid, .remit-grid { grid-template-columns: 1fr; }
   }
 
   @media print {
@@ -519,7 +703,7 @@
       font-size: 12px;
       line-height: 1.45;
     }
-    .gnav, .crumb, .page-head, .builder-panel, footer { display: none !important; }
+    .gnav, .crumb, .page-head, .spec-strip, .builder-panel, .proc-faq, .btn-copy-id, footer { display: none !important; }
     .wrap { max-width: none; margin: 0; padding: 0; }
     .inv-grid { display: block; }
     .invoice-sheet {
@@ -529,8 +713,8 @@
       background: #FFFFFF !important;
     }
     .inv-table-wrap { overflow: visible; }
-    .comp-box, .inv-totals-box, .sha-line { background: #FFFFFF !important; break-inside: avoid; }
-    .inv-top, .inv-parties, .compliance-grid { break-inside: avoid; }
+    .comp-box, .inv-totals-box, .sha-line, .remit-box { background: #FFFFFF !important; break-inside: avoid; }
+    .inv-top, .inv-parties, .compliance-grid, .remit-box { break-inside: avoid; }
     a { text-decoration: none; color: #111827; }
   }
 </style>
@@ -557,6 +741,24 @@
   <div class="page-head">
     <h1>Lab and Department Invoice Generator</h1>
     <p class="lead">Generate a clean Net-30 PDF quote or grant reimbursement invoice locally in your browser with zero account signup, real-time institutional billing fields, and SHA-256 package verification.</p>
+  </div>
+
+  <div class="spec-strip" aria-label="Procurement specifications">
+    <div class="spec-cell">
+      <div class="spec-k">Merchant of Record</div>
+      <div class="spec-v">Polar.sh</div>
+      <div class="spec-sub">Itemized tax, VAT, and grant-card receipts</div>
+    </div>
+    <div class="spec-cell">
+      <div class="spec-k">Delivery</div>
+      <div class="spec-v">Offline ZIP + SHA-256</div>
+      <div class="spec-sub">15 vaults (773 files) and 420 MIT plugins</div>
+    </div>
+    <div class="spec-cell">
+      <div class="spec-k">Renewal</div>
+      <div class="spec-v">None, one-time perpetual v1.x</div>
+      <div class="spec-sub">$0/yr recurring fees, reassignable lab seats</div>
+    </div>
   </div>
 
   <div class="inv-grid">
@@ -589,8 +791,18 @@
       </div>
 
       <div class="field">
+        <label for="piName">Attention / PI or Department Contact <span class="field-opt">(optional)</span></label>
+        <input id="piName" type="text" autocomplete="name" placeholder="Prof. Jane Doe, Lab Director">
+      </div>
+
+      <div class="field">
         <label for="workEmail">Work Email</label>
         <input id="workEmail" type="email" autocomplete="email" placeholder="procurement@university.edu">
+      </div>
+
+      <div class="field">
+        <label for="billAddress">Institution Billing Address <span class="field-opt">(optional)</span></label>
+        <input id="billAddress" type="text" autocomplete="street-address" placeholder="120 Science Hall, Accounts Payable, City, Postal Code">
       </div>
 
       <div class="field">
@@ -604,6 +816,10 @@
       </div>
 
       <div class="action-stack">
+        <div class="print-warn" id="printWarnNotice" data-visible="false" role="alert">
+          <p id="printWarnMsg">Enter your organization name and work email before exporting so AP receives a complete invoice.</p>
+          <button type="button" id="printBlankAnywayBtn" class="btn-link-plain">Print blank template anyway</button>
+        </div>
         <button type="button" id="printInvoiceBtn" class="btn-ink" data-cta="invoice_download_pdf">Download / Print Net-30 Invoice PDF</button>
         <a id="polarPayBtn" class="btn-blue" href="https://buy.polar.sh/polar_cl_j2Ok5mNEs9OdfbYCrzdcHckHpELBnaUglxWno3YOUFP" target="_blank" rel="noopener" data-cta="invoice_polar_249">Pay $249 Now via Polar Card Checkout</a>
         <p class="action-note" id="tierNote">University Lab tier ($249) selected: save the PDF quote for reimbursement or pay directly by grant card via Polar.</p>
@@ -624,6 +840,7 @@
           </div>
           <div class="inv-vendor-meta">
             <div>Portal: https://voidvera.com</div>
+            <div>Billing Contact: procurement@voidvera.com</div>
             <div>Repositories: github.com/voidvera · gitlab.com/void-vera</div>
             <div>Card Processor: Polar.sh (Merchant of Record)</div>
             <div>Delivery: Offline ZIP Archive + SHA-256 Manifest</div>
@@ -631,10 +848,13 @@
         </div>
         <div class="inv-doc-meta">
           <div class="inv-doc-label">Net-30 Invoice / Procurement Quote</div>
-          <div class="inv-id-val" id="pvInvId">VV-INV-20270102-0001</div>
+          <div class="inv-id-row">
+            <div class="inv-id-val" id="pvInvId">VV-INV-20270102-0001</div>
+            <button type="button" id="copyInvIdBtn" class="btn-copy-id">Copy Invoice ID</button>
+          </div>
           <div class="inv-dates">
             <div>Issue Date: <span id="pvIssueDate">2027-01-02</span></div>
-            <div>Due Date (Net-30): <span id="pvDueDate">2027-01-02</span></div>
+            <div>Due Date (Net-30): <span id="pvDueDate">2027-02-01</span></div>
           </div>
           <span class="status-chip">VALID 30 DAYS</span>
         </div>
@@ -645,7 +865,9 @@
           <div class="inv-party-k">Bill To</div>
           <div class="inv-party-v" id="pvOrg">University / Research Lab (enter organization name)</div>
           <div class="inv-party-sub">
+            <div id="pvPiRow" style="display:none">Attn: <span id="pvPiName"></span></div>
             <div>Billing Contact: <span id="pvEmail">procurement@institution.edu</span></div>
+            <div id="pvBillAddrRow" style="display:none">Billing Address: <span id="pvBillAddr"></span></div>
             <div>Tax / Country: <span id="pvTax">Standard / Tax-Exempt Institution</span></div>
           </div>
         </div>
@@ -718,8 +940,30 @@
           <h3>SHA-256 Verification Note</h3>
           <p>IT security and lab administrators can verify downloaded archives locally with <span class="mono">shasum -a 256 void-vera-*.zip</span> against the checksums published on <a href="https://voidvera.com/starter-vaults/">voidvera.com/starter-vaults/</a>.</p>
           <div class="sha-line">
-            <div>manifest.json: 690ae30a731f42d4af1edbd14ae1e786...</div>
-            <div>academic-research-vault: 683a93f94233418b92368a71dcb4c8e0...</div>
+            <div>manifest.json: 690ae30a731f42d4af1edbd14ae1e7867a13640bf0c1406c90d84ef0f21b0fc2</div>
+            <div>academic-research-vault: 683a93f94233418b92368a71dcb4c8e0d721a81a1989f628b82ac067962374cd</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="remit-box">
+        <h3>Remittance and PO Submission</h3>
+        <div class="remit-grid">
+          <div class="remit-item">
+            <span class="remit-k">Merchant of Record</span>
+            <span class="remit-v">Polar.sh</span> (handles tax compliance, EU/UK VAT, and itemized card receipts)
+          </div>
+          <div class="remit-item">
+            <span class="remit-k">Vendor Billing Contact</span>
+            <span class="remit-v">procurement@voidvera.com</span> (quote reference <span class="mono" id="pvRemitRef">VV-INV-20270102-0001</span>)
+          </div>
+          <div class="remit-item">
+            <span class="remit-k">Accepted Payment Rails</span>
+            Institutional grant card, university P-card, or Net-30 Purchase Order (Workday, Jaggaer, Ariba, Banner compatible)
+          </div>
+          <div class="remit-item">
+            <span class="remit-k">PO Fulfillment</span>
+            Email signed PDF quote or PO to procurement@voidvera.com. Offline ZIP archive and SHA-256 manifest delivered upon confirmation.
           </div>
         </div>
       </div>
@@ -729,6 +973,36 @@
       </div>
     </article>
   </div>
+
+  <section class="proc-faq" aria-label="University procurement questions">
+    <h2>University Procurement FAQ</h2>
+    <div class="faq-list">
+      <details open>
+        <summary>How does billing and tax documentation work for university cards?</summary>
+        <p>Card purchases are processed through Polar.sh as Merchant of Record. Polar issues an itemized receipt immediately after checkout with your institution name, billing address, and tax ID or EU/UK VAT number included for grant reimbursement and university P-card reconciliation.</p>
+      </details>
+      <details>
+        <summary>Do we need a W-9 or vendor onboarding form for a $249 or $490 license?</summary>
+        <p>Most universities allow $249 University Lab purchases on a discretionary grant card or P-card under standard micro-purchase limits without full vendor onboarding. For $490 Department licenses paid by Purchase Order on Net-30 terms, generate the itemized PDF quote above and submit it through your procurement portal; Polar.sh handles tax compliance as Merchant of Record.</p>
+      </details>
+      <details>
+        <summary>How are the 15-seat and 50-seat licenses distributed without cloud accounts?</summary>
+        <p>Void Vera does not use per-seat cloud logins or license servers. After payment or PO confirmation, your lab or department receives the offline ZIP package containing all 15 Obsidian Starter Vaults (773 plain Markdown, native Bases YAML .base, and JSON Canvas .canvas files), the 420 MIT-licensed plugins, and the SHA-256 manifest. Share the archive internally via your lab Git repository, institutional drive, or onboarding folder up to your licensed seat count.</p>
+      </details>
+      <details>
+        <summary>What happens when PhD students or postdocs graduate?</summary>
+        <p>Seats belong to your lab or department, not to individual personal accounts. When a researcher leaves and a new student or postdoc joins, reassign the seat internally with no transfer fees and no recurring annual renewals.</p>
+      </details>
+      <details>
+        <summary>Will this pass university IT security, IRB, and GDPR reviews?</summary>
+        <p>Every starter vault and MIT plugin runs 100% locally on disk with zero telemetry, zero analytics SDKs, zero cloud sync dependencies, and zero Node built-in assumptions. Research IT teams can inspect all 420 plugin repositories on GitHub (github.com/voidvera) and GitLab (gitlab.com/void-vera) and verify archive integrity offline using shasum -a 256.</p>
+      </details>
+      <details>
+        <summary>What is the difference between the $249 Lab tier and the $490 Department tier?</summary>
+        <p>Both tiers include the exact same 15 starter vaults, 420 MIT plugins, Better BibTeX / Zotero and LaTeX schemas, and lifetime v1.x updates with zero recurring fees. The $249 University Lab License covers up to 15 researchers in a single research group, while the $490 Department / Multi-Lab License covers up to 50 seats across multiple labs, cohorts, or teaching workshops with Net-30 PO invoicing.</p>
+      </details>
+    </div>
+  </section>
 </main>
 
 <footer>
@@ -758,6 +1032,10 @@
     }
   };
 
+  var STORAGE_KEY = "vv_b2b_invoice_state_v1";
+  var POLAR_249_URL = "https://buy.polar.sh/polar_cl_j2Ok5mNEs9OdfbYCrzdcHckHpELBnaUglxWno3YOUFP";
+  var PROCUREMENT_EMAIL = "procurement@voidvera.com";
+
   function pad2(n){ return n < 10 ? "0" + n : String(n); }
   function fmtDate(d){
     return d.getFullYear() + "-" + pad2(d.getMonth() + 1) + "-" + pad2(d.getDate());
@@ -778,9 +1056,17 @@
 
   var now = new Date();
   var due = new Date(now.getTime() + 30 * 86400000);
-  var invId = makeInvoiceId(now);
   var issueStr = fmtDate(now);
   var dueStr = fmtDate(due);
+
+  function loadSaved(){
+    try {
+      var raw = localStorage.getItem(STORAGE_KEY);
+      return raw ? JSON.parse(raw) : null;
+    } catch (_) { return null; }
+  }
+  var saved = loadSaved();
+  var invId = (saved && saved.invId && saved.issueDate === issueStr) ? saved.invId : makeInvoiceId(now);
 
   var elInvId = document.getElementById("pvInvId");
   var elIssue = document.getElementById("pvIssueDate");
@@ -788,7 +1074,11 @@
   var elTerms = document.getElementById("pvTerms");
   var elSeats = document.getElementById("pvSeats");
   var elOrg = document.getElementById("pvOrg");
+  var elPiRow = document.getElementById("pvPiRow");
+  var elPiName = document.getElementById("pvPiName");
   var elEmail = document.getElementById("pvEmail");
+  var elBillAddrRow = document.getElementById("pvBillAddrRow");
+  var elBillAddr = document.getElementById("pvBillAddr");
   var elPo = document.getElementById("pvPo");
   var elTax = document.getElementById("pvTax");
   var elLineTitle = document.getElementById("pvLineTitle");
@@ -798,16 +1088,25 @@
   var elSubtotal = document.getElementById("pvSubtotal");
   var elTotal = document.getElementById("pvTotal");
   var elTierNote = document.getElementById("tierNote");
+  var elRemitRef = document.getElementById("pvRemitRef");
 
   var inOrg = document.getElementById("orgName");
+  var inPi = document.getElementById("piName");
   var inEmail = document.getElementById("workEmail");
+  var inBillAddr = document.getElementById("billAddress");
   var inPo = document.getElementById("poNumber");
   var inTax = document.getElementById("taxCountry");
   var printBtn = document.getElementById("printInvoiceBtn");
+  var printWarn = document.getElementById("printWarnNotice");
+  var printWarnMsg = document.getElementById("printWarnMsg");
+  var printBlankBtn = document.getElementById("printBlankAnywayBtn");
+  var polarPayBtn = document.getElementById("polarPayBtn");
+  var copyInvBtn = document.getElementById("copyInvIdBtn");
   var tierLabels = document.querySelectorAll(".tier-opt");
   var radios = document.querySelectorAll('input[name="licenseTier"]');
 
   if (elInvId) elInvId.textContent = invId;
+  if (elRemitRef) elRemitRef.textContent = invId;
   if (elIssue) elIssue.textContent = issueStr;
   if (elDue) elDue.textContent = dueStr;
 
@@ -816,6 +1115,67 @@
       if (radios[i].checked) return radios[i].value;
     }
     return "249";
+  }
+
+  function saveState(){
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify({
+        invId: invId,
+        issueDate: issueStr,
+        tier: selectedTier(),
+        orgName: inOrg ? inOrg.value : "",
+        piName: inPi ? inPi.value : "",
+        workEmail: inEmail ? inEmail.value : "",
+        billAddress: inBillAddr ? inBillAddr.value : "",
+        poNumber: inPo ? inPo.value : "",
+        taxCountry: inTax ? inTax.value : ""
+      }));
+    } catch (_) {}
+  }
+
+  function buildPoMailto(){
+    var orgV = inOrg && inOrg.value.trim() ? inOrg.value.trim() : "[Organization / University Name]";
+    var piV = inPi && inPi.value.trim() ? inPi.value.trim() : "";
+    var emailV = inEmail && inEmail.value.trim() ? inEmail.value.trim() : "[Billing Contact Email]";
+    var addrV = inBillAddr && inBillAddr.value.trim() ? inBillAddr.value.trim() : "";
+    var poV = inPo && inPo.value.trim() ? inPo.value.trim() : "Pending PO";
+    var taxV = inTax && inTax.value.trim() ? inTax.value.trim() : "";
+    var subject = "Net-30 PO Submission (" + invId + ") - $490 Department License";
+    var lines = [
+      "Hello Void Vera Procurement,",
+      "",
+      "Please process our $490 Department / Multi-Lab License (up to 50 seats) under Net-30 PO terms.",
+      "",
+      "Invoice Reference: " + invId,
+      "Organization: " + orgV
+    ];
+    if (piV) lines.push("Attention / PI Contact: " + piV);
+    lines.push("Billing Email: " + emailV);
+    if (addrV) lines.push("Billing Address: " + addrV);
+    lines.push("Grant / PO Number: " + poV);
+    if (taxV) lines.push("Billing Country / Tax ID: " + taxV);
+    lines.push("Amount Due (Net-30): $490.00 USD");
+    lines.push("");
+    lines.push("PDF invoice quote attached.");
+    return "mailto:" + PROCUREMENT_EMAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(lines.join("\n"));
+  }
+
+  function syncPayButton(){
+    if (!polarPayBtn) return;
+    var key = selectedTier();
+    if (key === "490") {
+      polarPayBtn.textContent = "Email $490 Net-30 PO to Procurement";
+      polarPayBtn.setAttribute("href", buildPoMailto());
+      polarPayBtn.removeAttribute("target");
+      polarPayBtn.removeAttribute("rel");
+      polarPayBtn.setAttribute("data-cta", "invoice_po_email_490");
+    } else {
+      polarPayBtn.textContent = "Pay $249 Now via Polar Card Checkout";
+      polarPayBtn.setAttribute("href", POLAR_249_URL);
+      polarPayBtn.setAttribute("target", "_blank");
+      polarPayBtn.setAttribute("rel", "noopener");
+      polarPayBtn.setAttribute("data-cta", "invoice_polar_249");
+    }
   }
 
   function syncTier(){
@@ -833,22 +1193,70 @@
     if (elLineAmt) elLineAmt.textContent = t.priceStr;
     if (elSubtotal) elSubtotal.textContent = t.priceStr;
     if (elTotal) elTotal.textContent = t.priceStr + " USD";
+    syncPayButton();
     if (elTierNote) {
       elTierNote.textContent = key === "490"
-        ? "Department Net-30 PO ($490) selected: print or save the PDF invoice above for AP processing. The card checkout link below opens the $249 single-lab tier."
+        ? "Department Net-30 PO ($490) selected: download the itemized PDF above and email your PO referencing " + invId + " to " + PROCUREMENT_EMAIL + "."
         : "University Lab tier ($249) selected: save the PDF quote for reimbursement or pay directly by grant card via Polar.";
     }
+    saveState();
   }
 
   function syncFields(){
-    var orgV = inOrg && inOrg.value.trim() ? inOrg.value.trim() : "University / Research Lab (enter organization name)";
-    var emailV = inEmail && inEmail.value.trim() ? inEmail.value.trim() : "procurement@institution.edu";
-    var poV = inPo && inPo.value.trim() ? inPo.value.trim() : "Not specified (Net-30 Quote)";
-    var taxV = inTax && inTax.value.trim() ? inTax.value.trim() : "Standard / Tax-Exempt Institution";
+    var orgTrim = inOrg ? inOrg.value.trim() : "";
+    var piTrim = inPi ? inPi.value.trim() : "";
+    var emailTrim = inEmail ? inEmail.value.trim() : "";
+    var addrTrim = inBillAddr ? inBillAddr.value.trim() : "";
+    var poTrim = inPo ? inPo.value.trim() : "";
+    var taxTrim = inTax ? inTax.value.trim() : "";
+
+    var orgV = orgTrim || "University / Research Lab (enter organization name)";
+    var emailV = emailTrim || "procurement@institution.edu";
+    var poV = poTrim || "Not specified (Net-30 Quote)";
+    var taxV = taxTrim || "Standard / Tax-Exempt Institution";
+
     if (elOrg) elOrg.textContent = orgV;
+    if (elPiRow && elPiName) {
+      if (piTrim) {
+        elPiName.textContent = piTrim;
+        elPiRow.style.display = "block";
+      } else {
+        elPiRow.style.display = "none";
+      }
+    }
     if (elEmail) elEmail.textContent = emailV;
+    if (elBillAddrRow && elBillAddr) {
+      if (addrTrim) {
+        elBillAddr.textContent = addrTrim;
+        elBillAddrRow.style.display = "block";
+      } else {
+        elBillAddrRow.style.display = "none";
+      }
+    }
     if (elPo) elPo.textContent = poV;
     if (elTax) elTax.textContent = taxV;
+
+    if (printWarn && orgTrim && emailTrim) {
+      printWarn.setAttribute("data-visible", "false");
+    }
+    if (selectedTier() === "490") {
+      syncPayButton();
+    }
+    saveState();
+  }
+
+  if (saved) {
+    if (inOrg && saved.orgName) inOrg.value = saved.orgName;
+    if (inPi && saved.piName) inPi.value = saved.piName;
+    if (inEmail && saved.workEmail) inEmail.value = saved.workEmail;
+    if (inBillAddr && saved.billAddress) inBillAddr.value = saved.billAddress;
+    if (inPo && saved.poNumber) inPo.value = saved.poNumber;
+    if (inTax && saved.taxCountry) inTax.value = saved.taxCountry;
+    if (saved.tier === "490" || saved.tier === "249") {
+      for (var s = 0; s < radios.length; s++) {
+        radios[s].checked = (radios[s].value === saved.tier);
+      }
+    }
   }
 
   try {
@@ -864,19 +1272,71 @@
   for (var r = 0; r < radios.length; r++) {
     radios[r].addEventListener("change", syncTier);
   }
-  [inOrg, inEmail, inPo, inTax].forEach(function(el){
+  [inOrg, inPi, inEmail, inBillAddr, inPo, inTax].forEach(function(el){
     if (el) el.addEventListener("input", syncFields);
   });
 
+  function executePrint(){
+    var origTitle = document.title;
+    document.title = invId + "-Void-Vera-Invoice";
+    if (typeof gtag === "function") {
+      gtag("event", "invoice_print_pdf", { tier: selectedTier(), invoice_id: invId });
+    }
+    window.print();
+    setTimeout(function(){ document.title = origTitle; }, 1200);
+  }
+
   if (printBtn) {
     printBtn.addEventListener("click", function(){
-      var origTitle = document.title;
-      document.title = invId + "-Void-Vera-Invoice";
-      if (typeof gtag === "function") {
-        gtag("event", "invoice_print_pdf", { tier: selectedTier(), invoice_id: invId });
+      var orgEmpty = !inOrg || !inOrg.value.trim();
+      var emailEmpty = !inEmail || !inEmail.value.trim();
+      if (orgEmpty || emailEmpty) {
+        if (printWarnMsg) {
+          if (orgEmpty && emailEmpty) {
+            printWarnMsg.textContent = "Enter your organization name and work email before exporting so AP receives a complete invoice.";
+          } else if (orgEmpty) {
+            printWarnMsg.textContent = "Enter your organization or university name before exporting the PDF.";
+          } else {
+            printWarnMsg.textContent = "Enter your billing or work email before exporting the PDF.";
+          }
+        }
+        if (printWarn) printWarn.setAttribute("data-visible", "true");
+        var targetInput = orgEmpty ? inOrg : inEmail;
+        if (targetInput) targetInput.focus();
+        return;
       }
-      window.print();
-      setTimeout(function(){ document.title = origTitle; }, 1200);
+      if (printWarn) printWarn.setAttribute("data-visible", "false");
+      executePrint();
+    });
+  }
+
+  if (printBlankBtn) {
+    printBlankBtn.addEventListener("click", function(){
+      if (printWarn) printWarn.setAttribute("data-visible", "false");
+      executePrint();
+    });
+  }
+
+  if (copyInvBtn) {
+    copyInvBtn.addEventListener("click", function(){
+      var done = function(){
+        copyInvBtn.textContent = "Copied";
+        setTimeout(function(){ copyInvBtn.textContent = "Copy Invoice ID"; }, 1800);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(invId).then(done, function(){ done(); });
+      } else {
+        var ta = document.createElement("textarea");
+        ta.value = invId;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "absolute";
+        ta.style.left = "-9999px";
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand("copy"); } catch (_) {}
+        document.body.removeChild(ta);
+        done();
+      }
     });
   }
 
