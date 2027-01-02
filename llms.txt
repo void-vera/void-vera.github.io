@@ -25,6 +25,7 @@
 - [Academic & PhD Research Lab Vaults](https://voidvera.com/academic-lab/): Zotero, Better BibTeX, and LaTeX vaults ($29 student, $249 university lab for 15 seats).
 - [Academic Lab Net-30 PO Invoice Generator](https://voidvera.com/academic-lab/invoice/): Self-serve procurement PDF invoices for $249 University Lab (15 seats) and $490 Department or Multi-Lab (50 seats) licenses.
 - [Academic Lab Net-30 PO & Vendor Info Packet](https://voidvera.com/academic-lab/po-packet/): Print-ready W-9, vendor onboarding, security checklist, and Net-30 PO packet for university procurement teams.
+- [Academic Lab Workflows & 3-Year ROI](https://voidvera.com/academic-lab/workflows/): Offline Zotero Better BibTeX literature review, grant milestone, and citation graph workflows with 3-year ROI math for 15-seat ($249) and 50-seat ($490) licenses.
 
 ## Technical Comparisons
 
@@ -32,6 +33,7 @@
 - [Obsidian Bases vs Notion Databases Comparison](https://voidvera.com/compare/obsidian-bases-vs-notion/): Side-by-side local-first comparison of Obsidian Bases and Notion Databases with offline CSV migration and lab PO pricing.
 - [Obsidian Bases vs Dataview Comparison](https://voidvera.com/compare/obsidian-bases-vs-dataview/): Query-speed, syntax, and mobile cold-start comparison of native Obsidian Bases and Dataview DQL with offline converter and BRAT migrator plugin.
 - [Obsidian Bases vs Airtable Comparison](https://voidvera.com/compare/obsidian-bases-vs-airtable/): Per-seat pricing, row limits, offline local Markdown ownership, and zero-upload CSV migration from Airtable to Obsidian Bases.
+- [Obsidian Bases vs Excel & Google Sheets Comparison](https://voidvera.com/compare/obsidian-bases-vs-excel-sheets/): Offline Markdown ownership, Git diffs, formula tradeoffs, and browser-local CSV migration from Excel and Google Sheets to Obsidian Bases.
 
 ## Research & Outliner Migration Guides
 

@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Academic Lab Workflows and ROI ($249 Lab / $490 Dept) | Void Vera</title>
+<meta name="description" content="Offline Zotero and Obsidian Bases literature review, grant milestone, and citation graph workflows with 3-year ROI math for 15-seat labs ($249) and 50-seat departments ($490).">
+<link rel="canonical" href="https://voidvera.com/academic-lab/workflows/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Void Vera">
+<meta property="og:title" content="Academic Lab Workflows and ROI ($249 Lab / $490 Dept) | Void Vera">
+<meta property="og:description" content="Offline Zotero and Obsidian Bases literature review, grant milestone, and citation graph workflows for 15-seat labs ($249) and 50-seat departments ($490).">
+<meta property="og:url" content="https://voidvera.com/academic-lab/workflows/">
+<meta property="og:image" content="https://voidvera.com/assets/og/home.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Academic Lab Workflows and ROI ($249 Lab / $490 Dept) | Void Vera">
+<meta name="twitter:description" content="Offline Zotero and Obsidian Bases literature review, grant milestone, and citation graph workflows for 15-seat labs ($249) and 50-seat departments ($490).">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23111827'/%3E%3Cpath d='M7.5 9h4.3l4.2 11.2L20.2 9h4.3l-6.8 15h-3.4L7.5 9z' fill='%23FFFFFF'/%3E%3C/svg%3E">
+<link rel="alternate" type="application/atom+xml" title="Void Vera Atom Feed" href="https://voidvera.com/feed.xml">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PN06YXVC2F"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-PN06YXVC2F");</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"Academic Lab Workflows and ROI | Void Vera","url":"https://voidvera.com/academic-lab/workflows/","description":"Offline Zotero and Obsidian Bases literature review, grant milestone, and citation graph workflows for 15-seat labs ($249) and 50-seat departments ($490).","dateModified":"2027-01-02","publisher":{"@type":"Organization","name":"Void Vera Studio","url":"https://voidvera.com/"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much does a 15-seat lab save compared to cloud note SaaS over 3 years?","acceptedAnswer":{"@type":"Answer","text":"A 15-seat team paying $12 per seat per month spends $6,480 over 36 months. The Void Vera University Lab License is $249 one time with $0 annual renewals, saving $6,231 over 3 years."}},{"@type":"Question","name":"How are Zotero Better BibTeX libraries connected to Obsidian Bases offline?","acceptedAnswer":{"@type":"Answer","text":"Researchers export a .bib file from Zotero Better BibTeX and convert it client-side at https://voidvera.com/tools/zotero-bibtex-to-bases/ into native .base YAML views and citekey-aligned Markdown notes with zero file uploads."}},{"@type":"Question","name":"Can a department purchase 50 seats via Net-30 Purchase Order?","acceptedAnswer":{"@type":"Answer","text":"Yes. Departments can generate a self-serve $490 Net-30 PO invoice PDF at https://voidvera.com/academic-lab/invoice/ and attach the vendor onboarding and IT security summary from https://voidvera.com/academic-lab/po-packet/."}}]}]}</script>
+<style>
+  :root {
+    --vv-bg: #FAFAFA;
+    --vv-surface: #FFFFFF;
+    --vv-surface-alt: #F4F4F5;
+    --vv-text: #111827;
+    --vv-text-sec: #4B5563;
+    --vv-text-muted: #6B7280;
+    --vv-border: #E5E7EB;
+    --vv-border-strong: #D1D5DB;
+    --vv-ink: #111827;
+    --vv-ink-hover: #1F2937;
+    --vv-blue: #2563EB;
+    --vv-blue-hover: #1D4ED8;
+    --font-sans: "Geist", Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    --r-card: 12px;
+    --r-btn: 8px;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; overflow-x: hidden; }
+  body {
+    margin: 0;
+    background: var(--vv-bg);
+    color: var(--vv-text);
+    font-family: var(--font-sans);
+    font-size: 15px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+    font-variant-numeric: tabular-nums;
+  }
+  h1, h2, h3, .brand { font-family: var(--font-sans); color: var(--vv-text); }
+  .mono, .num, .kpi-v, td, th { font-variant-numeric: tabular-nums; }
+  .mono { font-family: var(--font-mono); }
+  a { color: inherit; }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--vv-blue); outline-offset: 2px; }
+
+  .gnav {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: var(--vv-surface);
+    border-bottom: 1px solid var(--vv-border);
+  }
+  .gnav-in {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 24px;
+    min-height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    letter-spacing: -0.02em;
+    min-height: 48px;
+    color: var(--vv-text);
+    flex-shrink: 0;
+  }
+  .brand-mark { width: 24px; height: 24px; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .nav-links { display: flex; align-items: center; gap: 2px; }
+  .nav-links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 48px;
+    padding: 0 12px;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--vv-text-sec);
+    text-decoration: none;
+    border-radius: var(--r-btn);
+  }
+  .nav-links a:hover { color: var(--vv-text); background: var(--vv-surface-alt); }
+  .nav-links a.nav-cta {
+    margin-left: 8px;
+    min-height: 48px;
+    padding: 0 16px;
+    background: var(--vv-ink);
+    color: #FFFFFF;
+    font-weight: 600;
+    border-radius: var(--r-btn);
+  }
+  .nav-links a.nav-cta:hover { background: var(--vv-ink-hover); color: #FFFFFF; }
+
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 40px 24px 88px; }
+  .crumb {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    color: var(--vv-text-muted);
+    margin-bottom: 18px;
+  }
+  .crumb a { text-decoration: none; color: var(--vv-text-sec); border-bottom: 1px solid var(--vv-border-strong); }
+  .crumb a:hover { color: var(--vv-text); border-color: var(--vv-text); }
+
+  h1 {
+    margin: 0 0 14px;
+    font-size: clamp(30px, 4.2vw, 42px);
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+  }
+  h2 {
+    margin: 48px 0 14px;
+    font-size: clamp(21px, 2.6vw, 26px);
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -0.025em;
+  }
+  h3 {
+    margin: 0 0 8px;
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    line-height: 1.3;
+  }
+  .lead {
+    margin: 0 0 24px;
+    max-width: 68ch;
+    font-size: 16px;
+    color: var(--vv-text-sec);
+    line-height: 1.62;
+  }
+
+  .cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 28px; align-items: center; }
+  .btn-ink, .btn-blue, .btn-ghost {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 0 18px;
+    border-radius: var(--r-btn);
+    border: 1px solid transparent;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    line-height: 1.3;
+  }
+  .btn-ink { background: var(--vv-ink); border-color: var(--vv-ink); color: #FFFFFF; }
+  .btn-ink:hover { background: var(--vv-ink-hover); border-color: var(--vv-ink-hover); }
+  .btn-blue { background: var(--vv-blue); border-color: var(--vv-blue); color: #FFFFFF; }
+  .btn-blue:hover { background: var(--vv-blue-hover); border-color: var(--vv-blue-hover); }
+  .btn-ghost { background: var(--vv-surface); border-color: var(--vv-border-strong); color: var(--vv-text); }
+  .btn-ghost:hover { background: var(--vv-surface-alt); border-color: var(--vv-text); }
+
+  .kpis {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    border: 1px solid var(--vv-border);
+    border-radius: var(--r-card);
+    overflow: hidden;
+    background: var(--vv-surface);
+    margin: 0 0 36px;
+  }
+  .kpi { padding: 18px 20px; border-right: 1px solid var(--vv-border); }
+  .kpi:last-child { border-right: none; }
+  .kpi-v { font-family: var(--font-mono); font-size: 22px; font-weight: 600; color: var(--vv-text); letter-spacing: -0.02em; }
+  .kpi-l { font-size: 12.5px; color: var(--vv-text-muted); margin-top: 4px; }
+
+  .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .card {
+    background: var(--vv-surface);
+    border: 1px solid var(--vv-border);
+    border-radius: var(--r-card);
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 14px;
+    min-width: 0;
+  }
+  .eyebrow {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--vv-text-muted);
+    margin-bottom: 6px;
+  }
+  .card p { margin: 0; font-size: 14px; color: var(--vv-text-sec); line-height: 1.58; }
+  .step-list { margin: 10px 0 0; padding-left: 18px; color: var(--vv-text-sec); font-size: 13.5px; }
+  .step-list li { margin-bottom: 6px; }
+  .card-foot {
+    padding-top: 12px;
+    border-top: 1px solid var(--vv-border);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+  }
+  .text-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 48px;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--vv-text);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    text-decoration-color: var(--vv-border-strong);
+  }
+  .text-link:hover { text-decoration-color: var(--vv-text); }
+
+  .table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid var(--vv-border);
+    border-radius: var(--r-card);
+    background: var(--vv-surface);
+  }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; background: var(--vv-surface); }
+  th {
+    text-align: left;
+    font-family: var(--font-mono);
+    font-size: 11.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--vv-text-muted);
+    background: var(--vv-surface-alt);
+    padding: 12px 14px;
+    border-bottom: 1px solid var(--vv-border);
+  }
+  td { padding: 13px 14px; border-bottom: 1px solid var(--vv-border); vertical-align: top; color: var(--vv-text); }
+  tbody tr:last-child td { border-bottom: none; }
+  .num-col { text-align: right; white-space: nowrap; font-family: var(--font-mono); }
+
+  .cta-panel {
+    margin-top: 44px;
+    background: var(--vv-surface);
+    border: 1px solid var(--vv-border-strong);
+    border-radius: var(--r-card);
+    padding: 28px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+  }
+  .cta-panel h2 { margin: 0 0 8px; font-size: 22px; }
+  .cta-panel p { margin: 0; max-width: 58ch; font-size: 14.5px; color: var(--vv-text-sec); }
+
+  footer {
+    background: var(--vv-surface);
+    border-top: 1px solid var(--vv-border);
+    padding: 36px 24px;
+    font-size: 13px;
+    color: var(--vv-text-muted);
+  }
+  .foot-in {
+    max-width: 1120px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 14px;
+  }
+  footer a { color: var(--vv-text-sec); text-decoration: none; }
+  footer a:hover { color: var(--vv-text); text-decoration: underline; }
+  .foot-cta { font-weight: 600; color: var(--vv-text); text-decoration: underline; text-underline-offset: 3px; }
+
+  @media (max-width: 900px) {
+    .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .kpi:nth-child(2) { border-right: none; }
+    .kpi:nth-child(1), .kpi:nth-child(2) { border-bottom: 1px solid var(--vv-border); }
+    .grid-3, .grid-2 { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 640px) {
+    .gnav-in { padding: 0 14px; min-height: 56px; }
+    .nav-links a { padding: 0 8px; font-size: 13px; min-height: 48px; }
+    .nav-links a.nav-cta { padding: 0 12px; font-size: 13px; margin-left: 4px; min-height: 48px; }
+    .nav-links .hide-sm { display: none; }
+    .wrap { padding: 26px 16px 64px; }
+    .card, .cta-panel { padding: 20px; }
+  }
+</style>
+</head>
+<body>
+<header class="gnav">
+  <div class="gnav-in">
+    <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="32" height="32" rx="6" fill="#111827"/><path d="M7.5 9h4.3l4.2 11.2L20.2 9h4.3l-6.8 15h-3.4L7.5 9z" fill="#FFFFFF"/></svg></span><span>Void Vera</span></a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="/#directory">Plugins</a>
+      <a href="/tools/">Tools</a>
+      <a href="/oss/">OSS</a>
+      <a href="/guides/">Guides</a>
+      <a class="hide-sm" href="/methodology/">Methodology</a>
+      <a class="hide-sm" href="/changelog/">Changelog</a>
+      <a class="nav-cta" href="/starter-vaults/" data-cta="header_get_vaults">Get Vaults</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="crumb"><a href="/">Home</a> / <a href="/academic-lab/">Academic Lab</a> / Workflows and ROI</div>
+
+  <h1>Academic Lab Workflows and 3-Year ROI</h1>
+  <p class="lead">Standardize Zotero Better BibTeX literature reviews, grant milestone tracking, and local citation graphs across your lab or department with zero recurring SaaS fees and zero cloud lock-in.</p>
+
+  <div class="cta-row">
+    <a class="btn-ink" href="/academic-lab/invoice/" data-cta="acwf_generate_invoice">Generate $249 / $490 Net-30 Invoice PDF</a>
+    <a class="btn-blue" href="/tools/zotero-bibtex-to-bases/" data-cta="acwf_zotero_converter">Try Free Offline Zotero Converter</a>
+    <a class="btn-ghost" href="/academic-lab/po-packet/" data-cta="acwf_po_packet">Download Lab PO and IT Packet</a>
+  </div>
+
+  <div class="kpis" aria-label="License and ROI summary">
+    <div class="kpi">
+      <div class="kpi-v">$249</div>
+      <div class="kpi-l">15-seat Lab License (one time)</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-v">$490</div>
+      <div class="kpi-l">50-seat Dept License (Net-30 PO)</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-v">$0 / yr</div>
+      <div class="kpi-l">Recurring renewals or seat transfers</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-v">100%</div>
+      <div class="kpi-l">Offline Markdown, YAML, and SHA-256</div>
+    </div>
+  </div>
+
+  <h2>Three Core University Research Workflows</h2>
+  <p class="lead">Every workflow runs on plain local files stored inside your lab Git repository or institutional drive, surviving PhD graduations and postdoc rotations intact.</p>
+
+  <div class="grid-3">
+    <article class="card">
+      <div>
+        <div class="eyebrow">Workflow 01</div>
+        <h3>Zotero to Obsidian Bases Literature Matrix</h3>
+        <p>Keep Zotero as the PDF and citation source of truth while structuring group reading tables in native Obsidian 1.13+ Bases.</p>
+        <ol class="step-list">
+          <li>Export your group library from Zotero Better BibTeX as a `.bib` file.</li>
+          <li>Convert `.bib` entries locally in the browser into `.base` YAML views and citekey-aligned Markdown notes.</li>
+          <li>Commit the literature matrix to your lab Git repository with zero cloud accounts.</li>
+        </ol>
+      </div>
+      <div class="card-foot">
+        <a class="text-link" href="/tools/zotero-bibtex-to-bases/" data-cta="acwf_card_zotero">Open BibTeX-to-Bases Converter</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div>
+        <div class="eyebrow">Workflow 02</div>
+        <h3>Grant Milestone and Cohort Tracking</h3>
+        <p>Track NSF, NIH, or Horizon deliverables, IRB protocol checkpoints, and paper submission deadlines directly from note frontmatter.</p>
+        <ol class="step-list">
+          <li>Attach start dates, due dates, and owner properties to milestone notes inside the shared vault.</li>
+          <li>Render horizontal timelines and schedule slack with the MIT Bases Milestone Roadmap plugin.</li>
+          <li>Export clean Markdown status summaries for quarterly sponsor reports.</li>
+        </ol>
+      </div>
+      <div class="card-foot">
+        <a class="text-link" href="/academic-lab/po-packet/" data-cta="acwf_card_po_packet">Review IT and IRB Security Packet</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div>
+        <div class="eyebrow">Workflow 03</div>
+        <h3>Local Citation Graph and LaTeX Export</h3>
+        <p>Audit internal `@citekey` links across literature notes and manuscript outlines before compiling final `.tex` drafts.</p>
+        <ol class="step-list">
+          <li>Run Academic Citation Graph locally to surface foundational papers and uncited drafts.</li>
+          <li>Verify DOI metadata and clean duplicate keys with BibTeX Dedupe and DOI Enricher.</li>
+          <li>Export Bases tables directly to LaTeX with Table LaTeX Export.</li>
+        </ol>
+      </div>
+      <div class="card-foot">
+        <a class="text-link" href="/academic-lab/invoice/" data-cta="acwf_card_invoice">Request 15-Seat or 50-Seat Quote</a>
+      </div>
+    </article>
+  </div>
+
+  <h2>3-Year Institutional ROI Math ($249 Lab vs $490 Department)</h2>
+  <p class="lead">Comparison against typical cloud workspace tools billed at $12 per researcher per month (36-month grant cycle).</p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Deployment Tier</th>
+          <th class="num-col">Licensed Seats</th>
+          <th class="num-col">Cloud SaaS (36 mo)</th>
+          <th class="num-col">Void Vera (One Time)</th>
+          <th class="num-col">3-Year Grant Savings</th>
+          <th>Procurement Rail</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>University Lab License</td>
+          <td class="num-col">Up to 15</td>
+          <td class="num-col">$6,480</td>
+          <td class="num-col">$249</td>
+          <td class="num-col">$6,231</td>
+          <td>Grant card / P-card or Net-30 quote</td>
+        </tr>
+        <tr>
+          <td>Department / Multi-Lab License</td>
+          <td class="num-col">Up to 50</td>
+          <td class="num-col">$21,600</td>
+          <td class="num-col">$490</td>
+          <td class="num-col">$21,110</td>
+          <td>Net-30 PO (Workday, Jaggaer, Ariba, Banner)</td>
+        </tr>
+        <tr>
+          <td>Individual Researcher Bundle</td>
+          <td class="num-col">1</td>
+          <td class="num-col">$432</td>
+          <td class="num-col">$79</td>
+          <td class="num-col">$353</td>
+          <td>Instant Polar checkout (<a href="/starter-vaults/">Starter Vaults</a>)</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Procurement and IT Review Readiness</h2>
+  <div class="grid-2">
+    <div class="card">
+      <div>
+        <div class="eyebrow">15-Seat Lab Tier ($249)</div>
+        <h3>Micro-Purchase Friendly Grant Card</h3>
+        <p>Fits under standard university P-card and discretionary grant micro-purchase thresholds. Polar.sh acts as Merchant of Record and issues an immediate itemized tax or VAT receipt upon checkout.</p>
+      </div>
+      <div class="card-foot">
+        <a class="text-link" href="/academic-lab/invoice/?tier=249" data-cta="acwf_tier_249">Open $249 Lab Invoice</a>
+      </div>
+    </div>
+    <div class="card">
+      <div>
+        <div class="eyebrow">50-Seat Department Tier ($490)</div>
+        <h3>Self-Serve Net-30 PO and Security Packet</h3>
+        <p>Generate a dated Net-30 PDF invoice carrying your institution billing address, PO number, and full 64-character SHA-256 package hashes. Pair it with our one-page IT security and vendor onboarding packet.</p>
+      </div>
+      <div class="card-foot">
+        <a class="text-link" href="/academic-lab/invoice/?tier=490" data-cta="acwf_tier_490">Open $490 Department Invoice</a>
+        <a class="text-link" href="/academic-lab/po-packet/" data-cta="acwf_tier_po_packet">Open PO and IT Packet</a>
+      </div>
+    </div>
+  </div>
+
+  <section class="cta-panel" aria-label="Next procurement steps">
+    <div>
+      <h2>Ready to deploy across your lab or department?</h2>
+      <p>Start with the free offline Zotero converter or generate an itemized Net-30 PDF invoice for $249 (15 seats) or $490 (50 seats) with zero recurring fees.</p>
+    </div>
+    <div class="cta-row" style="margin:0">
+      <a class="btn-ink" href="/academic-lab/invoice/" data-cta="acwf_bottom_invoice">Generate Net-30 Invoice</a>
+      <a class="btn-blue" href="/academic-lab/po-packet/" data-cta="acwf_bottom_po_packet">View PO Packet</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="foot-in">
+    <span>Void Vera Studio. Offline MIT Obsidian plugins and verified starter vaults. <a class="foot-cta" href="/starter-vaults/" data-cta="footer_get_vaults">Get 15 Starter Vaults, $79 once</a></span>
+    <span><a href="/">Home</a> · <a href="/starter-vaults/">Vaults</a> · <a href="/academic-lab/">Academic Lab</a> · <a href="/academic-lab/invoice/">Invoice</a> · <a href="/academic-lab/po-packet/">PO Packet</a> · <a href="/tools/zotero-bibtex-to-bases/">Zotero Tool</a> · <a href="https://github.com/voidvera">GitHub Org</a></span>
+  </div>
+</footer>
+
+<script>document.addEventListener("click",function(e){var el=e.target.closest("[data-cta]");if(!el)return;var id=el.getAttribute("data-cta");try{sessionStorage.setItem("vv_last_cta",id);}catch(_){}if(typeof gtag==="function"){gtag("event","cta_click",{cta_id:id,page_path:location.pathname});}});</script>
+<script defer src="/assets/js/vv-utm-telemetry-module.js"></script>
+</body>
+</html>
